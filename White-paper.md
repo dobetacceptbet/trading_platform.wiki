@@ -7,6 +7,23 @@ Crypto currency options exist and are also exposed to the risk of "non-payment u
 What DoBETacceptBET intends to provide is an option of a new kind, a changed stock option on its basis structure and with a guarantee of payments to its owner so that the conclusion of the contract occurs through a decentralized trading platform.
 
 We do not try to change the financial system, which took many years, we want to supplement it. With the advent of blocking technology and the ability to write tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. By introducing elements of simplifying obligations trade and decentralization, that is, simplifying the option itself and withdrawing the bidder from under a single central control. Closing the interests of players on each other on the principle "Nobody trusts anyone."
+
+### Content
+[Introduction to options and the existing concept](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#introduction-to-options-and-the-existing-concept)
+[History](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#history)
+[Solution](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#solution)
+[Barrier Options DoBETacceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#barrier-options-dobetacceptbet)
+[Obligations and rights of the Buyer and the Seller of options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#obligations-and-rights-of-the-buyer-and-the-seller-of-options)
+[What is the difference between option UP and DOWN.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#what-is-the-difference-between-option-up-and-down)
+[Basic concepts and calculation formulas](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#basic-concepts-and-calculation-formulas)
+* * [In-the-Money Option (ITM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#in-the-money-option-itm---options-that-can-be-expired-at-a-profit)
+* * [At-the-money (ATM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#at-the-money-atm---the-current-price-for-the-underlying-asset-b--a-is-next-to-the-strike-at-the-time-of-expiration-the-buyer-of-the-option-will-lose-the-amount-that-he-paid-the-strike-price-and-the-current-price-of-the-underlying-asset-are-the-same-but-you-can-buy-option-up--down-in-the-hope-of-changing-the-price-of-the-b--a-with-an-increased-ratio)
+
+
+
+
+
+
 ## Introduction to options and the existing concept
 ### History
 500 years ago, when the first stock exchanges appeared, traders did not know anything about crypto-currencies. But they knew what stocks, bonds, futures, forwards, options were. They were professional traders and were able to speculate, hedge risks, conduct arbitrage transactions. Earned on everything. Access to exchange trades was available to people with wealth and knowledge about the principles of trade. These people always had a fundamental analysis of what they were trading in, then they came up with technical analysis.
@@ -97,13 +114,15 @@ Features Of Options
 * At-the-money (ATM) options) 
 * Out-of-the-Money Out-of-the-Money (OTM) options
 ### In-the-Money Option (ITM) - options that can be expired at a profit.
-These are called because the strike price is lower for Option UP (Option UP price = current price-strike price) and higher for Option DOWN (price Option DOWN = strike price-current price). Options on money 
-### At-the-money (ATM) - the current price for the underlying asset (b / a), is next to the strike. At the time of expiration, the buyer of the option will lose the amount that he paid. The strike price and the current price of the underlying asset are the same, but you can buy Option UP / DOWN in the hope of changing the price of the b / a, with an increased Ratio.
+These are called because the strike price is lower for Option UP (Option UP price = current price-strike price) and higher for Option DOWN (price Option DOWN = strike price-current price). 
+### Options on money At-the-money (ATM) - the current price for the underlying asset (b / a), is next to the strike. 
+At the time of expiration, the buyer of the option will lose the amount that he paid. The strike price and the current price of the underlying asset are the same, but you can buy Option UP / DOWN in the hope of changing the price of the b / a, with an increased Ratio.
 ### Options out of money Out-of-the-Money (OTM) - which can not be expired with a profit.
 The so-called because the strike price is higher for Option UP and lower for Option DOWN. At the time of expiration, the buyer of the option will lose the amount that he paid. If at the moment the price of the b / a is lower (for Option UP) of the current strike price, then you are hoping for a sharp increase, you are paying an amount with an increased Ratio coefficient for this hope, in case of an increase in the b / a you can get an increased profit.
-### Ratio reflects the inverse ratio of the probability of an event. The settlement value determined by the Exchange on the basis of the price and volatility of the b / a Option during the Trades. The procedure for calculating the Ratio Ratio is approved by the Fund DoBETacceptBET and published on the DoBETacceptBEt website;
+### Ratio reflects the inverse ratio of the probability of an event.
+The settlement value determined by the Exchange on the basis of the price and volatility of the b / a Option during the Trades. The procedure for calculating the Ratio Ratio is approved by the Fund DoBETacceptBET and published on the DoBETacceptBEt website;
 
-Pricing of Ratio according to Black-Scholes Model (OPM)
+### Pricing of Ratio according to Black-Scholes Model (OPM)
 1.Implying the volatility of the bid (implied volatility of the underlying asset of the option, for the relevant bid) is determined based on the bid price in accordance with the black-Scholes model for European options in pairs with a zero interest rate, taking into account the assumption that the movement of prices in the market of the underlying asset is determined by a stochastic process based on the normal distribution function N(x) with
 ![formula](https://user-images.githubusercontent.com/36295395/45357913-7ffe5700-b5d0-11e8-86eb-d81c775bb8db.jpg)
 
@@ -121,8 +140,7 @@ The option Board consists of strikes closest to the price of the underlying asse
 
 > Situation: At the current BTC/USD price of $ 6741 and the expiration date of April 1, 2018, the Participant made a bet that the BTC/USD price will be above $8000 through the purchase of the up Option. The participant spent 100 coins and plan to get 100*3,27 (ratio UP)
 ![chat1](https://user-images.githubusercontent.com/36295395/45361120-0ec3a180-b5da-11e8-8686-2a94914cfbfb.jpg)
-
-> If 1 April 2018g. the price will not go up to $ 8000 the Participant's loss is the bet of 100 coins, but if the price is above $8000, the Participant will receive a profit of 227 coins (=+327-100)
+If 1 April 2018g. the price will not go up to $ 8000 the Participant's loss is the bet of 100 coins, but if the price is above $8000, the Participant will receive a profit of 227 coins (=+327-100)
 ## THE RULE OF PARITY
 N(U)*K(U) - N(D)*K(D)=0
  
