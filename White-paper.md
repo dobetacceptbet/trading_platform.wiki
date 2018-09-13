@@ -222,7 +222,97 @@ You can insure the bookmaker's bet made by Outer bookmakers. More information in
 The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information in the chapter "Links".
 5. Investors in crypto funds can insure their risks*****.
 Any contributor to the crypto fund wants to receive a guaranteed income on the deposit and he can insure himself through the trading platform. More information in the chapter "Links".
- 
+## Trading platform
+The trading platform is a web-application. Mutual settlements for all operations are carried out by a smart contract. The human factor for payment of obligations is absolutely excluded. We use a dynamic system for changing the Ratio coefficient, which depends on the volatility of the b / a and the time until the end of the event. Trading platform does not take commission for input and output of funds, which does not impose unreasonable expenses on Traders. The commission is imposed only on the participants who have made a profit. The commission fee is floating and is declared separately on the site. There is an end-to-end delivery of DCA tokens (200,000,000), which are intended for distribution to users and within the Trading Platform continuously. It is not expected that DCA will be 0000canceled on the Ethereum block, and therefore coins will act mainly as a reusable "trading platform currency." The goal is to create an internal economy within the framework of the Trade Platform, according to which the DCA will be an integral part of this ecosystem. DCA will constantly circulate within the Trade Ecosystem and Trading Platform, moving from one user to another as a means of securing obligations to fulfill the roles important to the operation of the Trading Platform.
+## Key Functions and Objectives of the Trading Platform
+### 1.DCA is used as a transaction for the purchase and sale of options.
+Users can purchase DCA directly from the exchange terminal via ETH exchange without leaving the trading platform. The exchange terminal provides security, versatility and ease of use. The participant can easily change the user settings.
+### 2. Structure of the trading platform:
+The platform consists of two components
+Clearing Center. Data processing center. The clearing center receives and processes the data received from the user's terminal (s).
+Terminal for users. The terminal accepts data entered by the participants and sends it to the clearing center. Receives data from the clearing center and passes it to users.
+### 3. Brokerage on the platform
+FundDoBETacceptBET offers the possibility of cooperation with traders within the framework of broker relations on a mutually beneficial basis. FundDoBETacceptBET we provide the terminal to all willing users (brokers) satisfying the following conditions: the presence of the amount of DCA on the user's account is not less than the amount established by FundDoBETacceptBET.
+### a) Accounting for brokers
+The identification number of the broker is the number of the Ethereum purse, on which DCA coins are listed.
+### b) Brokerage Terms and Conditions
+The broker's terminal has its own administration system. Custom settings relate to setting the level of the commission (with a win, with a loss of participants or a commission from each transaction). Connection of robotized programs for arbitration operations, market-making programs. Autosearch.
+### c) Submission of applications with preconditions
+* Stop with a related bid;
+* Take-profit;
+* Stop the execution of the application ;;
+* Take-profit on execution;
+* Take-profit and stop-limit;
+* Take-profit and stop-limit on the execution of the application.
+### d) Platform Commission
+By default, the terminal includes a platform commission, in the amount set by FundDoBETacceptBET
+### e) Referral brokers program
+A system of referrals is built into the broker's terminal. Allows the broker to attract referrals by setting a percentage of the reward and / or additional conditions. The broker himself chooses referrals and working conditions with them.
+### g) Analytics
+The platform broadcasts the latest news and educational channels. Users can connect and disconnect news and educational channels.
+### h) Chat
+The platform is not supposed to have chat!
+### i) Support
+Support on the platform works around the clock. Your request is sent to the mail support@dobet.info and sent to all employees who are interested in resolving the issue. In the next version of the platform, we will write the solution of the issues through the creation of a ticker issue.
+### j) API.
+In the next version of the platform, all the tools traded on the platform will be prescribed the API (application programming interface, application programming interface). Any participant will be able to write applications through the API, interacting with data from the platform.
+### k) The responsibility of the parties to the brokerage;
+FundDoBETacceptBET is not responsible for the actions of the broker. The broker is not responsible for the actions of FundDoBETacceptBET.
+### Participants of the trading platform have advantages:
+* guarantees of payment of a prize are provided by the rules prescribed in the smart contract and are protected from attempts to manipulate settlement terms from any of the participants, as well as third parties
+* all transactions are carried out exclusively in the crypto currency, which allows you to limit the impact of any national or international legislation on the activities of bidders
+* the ability to enter and display any amount
+* the ability to conduct your own analytics based on the accumulated data of the trading system for the forthcoming event, apply financial, exchange and mathematical analysis tools to assess the risk of making decisions
+* To insure their open positions on crypto-exchange exchanges without having a professional financial education
+* A participant can act as an insurance company, accepting a premium for the risk taken.
+## Technical aspects of the Trading Platform
+Formation of an application on DoBETacceptBET platform
+Procedure for filing, registration and processing of applications for transactions
+Submission to the Trading system of applications for transactions is carried out by introducing the relevant Applications in the trading platform DoBETacceptBET. Applications are submitted through the web application in the browser during the Auction. Two Active requests are considered counter (one Active request is counter to the other Active request) if the following conditions are met for them at the same time:
+•	both Active applications are filed under the Option contract with the same code
+•	one Active application is an application to purchase, and the other Active application is an application form for sale
+•	Ratio of Active purchase requisition is greater than or equal to ratio of Active sales requisition
+The best Active order for purchase is considered Active order on the purchase requisition that contains the smallest Ratio, and in the presence of several such Active orders announced earlier.
+The best Active sales order requisition is considered to be the Active sales requisition that contains the highest Ratio, and if there are multiple Active order requisitions, the one declared earlier.
+The application submitted to the Trading system must contain an indication of the category:
+•	limited Application - an Application that provides for a transaction with Ratio specified in the Application, or for the best ratio and allows partial execution. The non-executed part of the Order remains in the queue as a separate Active order with preservation of time parameters of its initial statement in the queue of Active orders
+•	market Entry, allowing partial execution, - an Application that is executed at the time of announcement by Ratio specified in the Application, or by a better ratio in the volume of the Application (if the volume of the Application is less than or equal to the total volume of counter-Active applications with ratio Ratio Ratio is not worse than ratio specified in the Application) or in the volume of these Active applications (if the volume of the Application exceeds the volume of these Active applications). The outstanding part of the Order is immediately deleted by the trading platform
+The bid submitted by the bidder to the Trading platform must contain the following information:
+
+Application for conclusion of Option contracts:
+* Identifier of the bidder
+* code (designation) of the option contract (in case of submitting purchase Requisitions or orders for the sale)
+* offer type (buy or sell)
+* Ratio
+* volume of DCA tokens for the conclusion of Option contracts (the volume of the offer).
+
+The offers for the conclusion of Option contracts contained in the application for the conclusion of Option contracts are considered to be sent on the terms of this Application, the Specification of this Option contract.
+Offers contained in Applications are considered to be directed on the condition that the withdrawal of an Active application means the simultaneous withdrawal of all offers contained therein.
+Trading platform provides the fixation of all the information received from bidders of the Bids (hereinafter – register of transactions). The register of transactions is formed in electronic form after the end of trading. The register of transaction contains the following information:
+* the unique code of the Application
+* date and time Of application registration
+* Application status (registered, not registered)
+* the reason for the refusal of registration of the Application in the Registry of applications
+* other information that the Trading platform reflects when fixing the Application
+
+At the request of a trading Participant, the Exchange shall provide to such trading Participant an extract from the register of transactions sent to the Trading system by this trading participant in the manner and terms specified by the requirements of Fund DoBETacceptBET.
+Received Applications are registered by the Trading platform In the register of applications (considered to be announced).Filed order is not registered Trading platform in the orders Register if the token balance of the DCA is insufficient for the conclusion of the option contract.
+
+The register of the applications contains the following information:
+* the Application ID number
+* the unique code of the Application in the register of transactions
+* Option contract code (designation)
+* ID of the bidder
+* terms and conditions of the Application, including the amount of Option contracts for which the Application is declared
+* date and time of Application registration
+* date and time of execution (withdrawal, cancellation (removal)) of the Application
+* result of the announcement of the Application (execution, partially executed, executed, revoked, canceled (deleted), etc.)
+* reason for cancellation
+
+The bidder may submit new Bids, withdraw and modify previously announced Active bids during the Bidding process. Changes to the previously announced Application shall be considered as withdrawal of the previously announced Application and submission of a new Application.
+The trading platform provides trading Participants with the opportunity to withdraw Active orders before the resumption of Trading in case Of trading suspension.
+
+
 
 
 
