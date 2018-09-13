@@ -501,13 +501,13 @@ We do not try to change the systems that have developed over the decades, we wan
 
 ## References
 
-* - https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit
-** - https://vk.com/@doption-sekret-strahovki-kriptozaimov
-	https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put
-	https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down
-*** - https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
-**** - https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-mainingu
-***** - https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov
+* * - https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit
+* ** - https://vk.com/@doption-sekret-strahovki-kriptozaimov
+* 	https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put
+* 	https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down
+* *** - https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
+* **** - https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-mainingu
+* ***** - https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov
 
 
 
