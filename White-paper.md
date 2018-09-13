@@ -42,9 +42,12 @@ We do not try to change the financial system, which took many years, we want to 
 * [Transaction](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#transaction)
 * [Formation of profit on the trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#formation-of-profit-on-the-trading-platform)
 * [DCA Token](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#dca-token)
-
-
-
+* [Assignment of hold options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#assignment-of-hold-options)
+* [Enter DCA coins on the Trading platform through hold options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#enter-dca-coins-on-the-trading-platform-through-hold-options)
+* [ICO](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#ico)
+* [Our team](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#our-team)
+* [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#risk-factors)
+* [References](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#references)
 
 
 ## Introduction to options and the existing concept
