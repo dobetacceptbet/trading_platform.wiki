@@ -9,13 +9,13 @@ What DoBETacceptBET intends to provide is an option of a new kind, a changed sto
 We do not try to change the financial system, which took many years, we want to supplement it. With the advent of blocking technology and the ability to write tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. By introducing elements of simplifying obligations trade and decentralization, that is, simplifying the option itself and withdrawing the bidder from under a single central control. Closing the interests of players on each other on the principle "Nobody trusts anyone."
 
 ### Content
-[Introduction to options and the existing concept](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#introduction-to-options-and-the-existing-concept)
-[History](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#history)
-[Solution](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#solution)
-[Barrier Options DoBETacceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#barrier-options-dobetacceptbet)
-[Obligations and rights of the Buyer and the Seller of options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#obligations-and-rights-of-the-buyer-and-the-seller-of-options)
-[What is the difference between option UP and DOWN.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#what-is-the-difference-between-option-up-and-down)
-[Basic concepts and calculation formulas](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#basic-concepts-and-calculation-formulas)
+* [Introduction to options and the existing concept](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#introduction-to-options-and-the-existing-concept)
+* [History](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#history)
+* [Solution](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#solution)
+* [Barrier Options DoBETacceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#barrier-options-dobetacceptbet)
+* [Obligations and rights of the Buyer and the Seller of options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#obligations-and-rights-of-the-buyer-and-the-seller-of-options)
+* [What is the difference between option UP and DOWN.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#what-is-the-difference-between-option-up-and-down)
+* [Basic concepts and calculation formulas](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#basic-concepts-and-calculation-formulas)
 * * [In-the-Money Option (ITM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#in-the-money-option-itm---options-that-can-be-expired-at-a-profit)
 * * [At-the-money (ATM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#at-the-money-atm---the-current-price-for-the-underlying-asset-b--a-is-next-to-the-strike-at-the-time-of-expiration-the-buyer-of-the-option-will-lose-the-amount-that-he-paid-the-strike-price-and-the-current-price-of-the-underlying-asset-are-the-same-but-you-can-buy-option-up--down-in-the-hope-of-changing-the-price-of-the-b--a-with-an-increased-ratio)
 
