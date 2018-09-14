@@ -10,8 +10,8 @@ We do not try to change the financial system, which took many years, we want to 
 
 ### Content
 * [Introduction to options and the existing concept](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#introduction-to-options-and-the-existing-concept)
-* [History](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#history)
-* [Solution](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#solution)
+  * [History](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#history)
+  * [Solution](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#solution)
 * [Barrier Options DoBETacceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#barrier-options-dobetacceptbet)
 * [Obligations and rights of the Buyer and the Seller of options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#obligations-and-rights-of-the-buyer-and-the-seller-of-options)
 * [What is the difference between option UP and DOWN.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#what-is-the-difference-between-option-up-and-down)
