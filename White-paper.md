@@ -263,7 +263,7 @@ These are the participants who are looking for inconsistencies in the applicatio
 1. Hedging sold puts on the trading platform Deribit.
 More information [[11]](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
 2. Insure loans issued in the crypto currency.
-The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
+The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113) [[14]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b)
 3. Insurance of betting
 You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
 4. Insurance profitability on mining
@@ -565,7 +565,7 @@ Additional sources of information
 
 [13] Insure loans issued in the crypto currency part 2  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113)
 
-[14] Insure loans issued in the crypto currency part 3  https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down
+[14] Insure loans issued in the crypto currency part 3  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b)
 
 [15] Insurance of betting  https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
 
