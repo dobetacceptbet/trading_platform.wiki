@@ -261,7 +261,7 @@ Any participant can use the option purchase to insure his position open on the c
 These are the participants who are looking for inconsistencies in the applications of other participants. And instantly smooth out these discrepancies, receiving instant profit with minimal risks. More details are described here for purchase. And for sale
 ### Exotic using service.
 1. Hedging sold puts on the trading platform Deribit.
-More information [[11]](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
+More information [[11]](https://medium.com/@doBETacceptBET/hedge-of-sold-option-puts-btc-usd-on-deribit-19766b318844).
 2. Insure loans issued in the crypto currency.
 The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113) [[14]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b)
 3. Insurance of betting
@@ -559,7 +559,7 @@ Additional sources of information
 
 [10] Ethereum white paper https://github.com/ethereum/wiki/wiki/White-Paper#history
 
-[11] Hedging sold puts on the trading platform Deribit  https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit
+[11] Hedging sold puts on the trading platform Deribit  [https://medium.com/@doBETacceptBET/hedge-of-sold-option-puts-btc-usd-on-deribit-19766b318844](https://medium.com/@doBETacceptBET/hedge-of-sold-option-puts-btc-usd-on-deribit-19766b318844)
 
 [12] Insure loans issued in the crypto currency part 1  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4)
 
