@@ -534,6 +534,7 @@ We do not try to change the systems that have developed over the decades, we wan
 
 ## References
 Additional sources of information
+
 [1] Project website: https://dobet.info/
 
 [2] What is an option: https://utmagazine.ru/posts/4148-chto-takoe-opcion.html
