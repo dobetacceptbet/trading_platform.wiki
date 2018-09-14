@@ -488,6 +488,7 @@ Student mathematician
 Ilya studies mathematics, programming at the Faculty of Mathematics and Informatics. He learned the programming language Go! especially for the DoBETacceptBET project and mastered it within a week. It is also important that in 2015, in Montenegro, at the symposium [NEC2015](http://indico-new.jinr.ru/conferenceDisplay.py?confId=60), he took the first place in the presentation of works, for which he was marked on the portal [Pride of Russia](http://priderussia.ru/nauka/iljya-vorchuk-predstavil-unikalnyj-metod-diagnostiki-serdechnoj-aritmii).
 > Ilya: "I'm writing under Android and Java, also in HTML / CSS / PHP and a little bit in web design, a big project is always interesting. I think that the crypto industry is the future!"
 
+
 We do not try to change the systems that have developed over the decades, we want to supplement them. With the advent of blocking technology and the ability to write tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. Adding elements of decentralization and withdrawal of the bidder from under the central administration. Closing the interests of players on each other on the principle "Nobody trusts anyone."
 ## Current development and roadmap
 * October 2017 the development of a trading platform with the circulation of internal crypto currency
