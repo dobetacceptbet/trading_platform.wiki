@@ -49,7 +49,7 @@ We do not try to change the financial system, which took many years, we want to 
 * [Our team](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#our-team)
 * [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#risk-factors)
 * [References](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#references)
-* [Conclusion](
+* [Conclusion](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#conclusion)
 
 
 ## Introduction to options and the existing concept
