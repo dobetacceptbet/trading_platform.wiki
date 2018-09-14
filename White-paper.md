@@ -267,7 +267,7 @@ The lending market in the crypt is growing, but the lack of insurance is holding
 3. Insurance of betting
 You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
 4. Insurance profitability on mining
-The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information [[16]](https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-maining).
+The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information [[16]](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0).
 5. Investors in crypto funds can insure their risks.
 Any contributor to the crypto fund wants to receive a guaranteed income on the deposit and he can insure himself through the trading platform. More information [[17]](https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov).
 ## Trading platform
@@ -569,7 +569,7 @@ Additional sources of information
 
 [15] Insurance of betting  https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
 
-[16] Insurance profitability on mining  https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-mainingu
+[16] Insurance profitability on mining  [https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0)
 
 [17] Investors in crypto funds can insure their risks  https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov
 
