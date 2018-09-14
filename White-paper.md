@@ -265,7 +265,7 @@ More information [[11]](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-
 2. Insure loans issued in the crypto currency.
 The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113) [[14]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b)
 3. Insurance of betting
-You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
+You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://medium.com/@doBETacceptBET/dca-like-the-insurance-of-betting-odds-20a758373f9c).
 4. Insurance profitability on mining
 The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information [[16]](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0).
 5. Investors in crypto funds can insure their risks.
@@ -567,7 +567,7 @@ Additional sources of information
 
 [14] Insure loans issued in the crypto currency part 3  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b)
 
-[15] Insurance of betting  https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
+[15] Insurance of betting  [https://medium.com/@doBETacceptBET/dca-like-the-insurance-of-betting-odds-20a758373f9c](https://medium.com/@doBETacceptBET/dca-like-the-insurance-of-betting-odds-20a758373f9c)
 
 [16] Insurance profitability on mining  [https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0)
 
