@@ -16,28 +16,28 @@ We do not try to change the financial system, which took many years, we want to 
 * [Obligations and rights of the Buyer and the Seller of options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#obligations-and-rights-of-the-buyer-and-the-seller-of-options)
 * [What is the difference between option UP and DOWN.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#what-is-the-difference-between-option-up-and-down)
 * [Basic concepts and calculation formulas](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#basic-concepts-and-calculation-formulas)
-* * [In-the-Money Option (ITM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#in-the-money-option-itm---options-that-can-be-expired-at-a-profit)
-* * [At-the-money (ATM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#at-the-money-atm---the-current-price-for-the-underlying-asset-b--a-is-next-to-the-strike-at-the-time-of-expiration-the-buyer-of-the-option-will-lose-the-amount-that-he-paid-the-strike-price-and-the-current-price-of-the-underlying-asset-are-the-same-but-you-can-buy-option-up--down-in-the-hope-of-changing-the-price-of-the-b--a-with-an-increased-ratio)
-* * [Out-of-the-Money (OTM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#options-out-of-money-out-of-the-money-otm---which-can-not-be-expired-with-a-profit)
-* * [Ratio reflects](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#ratio-reflects-the-inverse-ratio-of-the-probability-of-an-event)
-* * [Pricing of Ratio](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#pricing-of-ratio-according-to-black-scholes-model-opm)
+  * [In-the-Money Option (ITM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#in-the-money-option-itm---options-that-can-be-expired-at-a-profit)
+  * [At-the-money (ATM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#at-the-money-atm---the-current-price-for-the-underlying-asset-b--a-is-next-to-the-strike-at-the-time-of-expiration-the-buyer-of-the-option-will-lose-the-amount-that-he-paid-the-strike-price-and-the-current-price-of-the-underlying-asset-are-the-same-but-you-can-buy-option-up--down-in-the-hope-of-changing-the-price-of-the-b--a-with-an-increased-ratio)
+  * [Out-of-the-Money (OTM)](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#options-out-of-money-out-of-the-money-otm---which-can-not-be-expired-with-a-profit)
+  * [Ratio reflects](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#ratio-reflects-the-inverse-ratio-of-the-probability-of-an-event)
+  * [Pricing of Ratio](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#pricing-of-ratio-according-to-black-scholes-model-opm)
 * [THE RULE OF PARITY](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#the-rule-of-parity)
 * [Optional calculator](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#optional-calculator)
 * [Option strategies trading on the platform DoBETAcceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-strategies-trading-on-the-platform-dobetacceptbet)
-* * [1. Hedging line items.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-hedging-line-items)
-* * [Option position with limited risks](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-position-with-limited-risks)
-* * [Buying a straddle](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#buying-a-straddle)
+  * [1. Hedging line items.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-hedging-line-items)
+  * [Option position with limited risks](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-position-with-limited-risks)
+  * [Buying a straddle](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#buying-a-straddle)
 * [Classification of bidders.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#classification-of-bidders)
-* * [Speculators with options.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-speculators-with-options)
-* * [Traders are hedgers.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#2-traders-are-hedgers)
-* * [Arbitration](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#3-arbitration)
+  * [Speculators with options.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-speculators-with-options)
+  * [Traders are hedgers.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#2-traders-are-hedgers)
+  * [Arbitration](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#3-arbitration)
 * [Exotic using service.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#exotic-using-service)
 * [Trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#trading-platform)
 * [Key Functions and Objectives of the Trading Platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#key-functions-and-objectives-of-the-trading-platform)
-* * [DCA is used as a transaction for the purchase and sale of options.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1dca-is-used-as-a-transaction-for-the-purchase-and-sale-of-options)
-* * [Structure of the trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#2-structure-of-the-trading-platform)
-* * [Brokerage on the platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#3-brokerage-on-the-platform)
-* * [Participants of the trading platform have advantages](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#participants-of-the-trading-platform-have-advantages)
+  * [DCA is used as a transaction for the purchase and sale of options.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1dca-is-used-as-a-transaction-for-the-purchase-and-sale-of-options)
+  * [Structure of the trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#2-structure-of-the-trading-platform)
+  * [Brokerage on the platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#3-brokerage-on-the-platform)
+  * [Participants of the trading platform have advantages](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#participants-of-the-trading-platform-have-advantages)
 * [Technical aspects of the Trading Platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#technical-aspects-of-the-trading-platform)
 * [Transaction](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#transaction)
 * [Formation of profit on the trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#formation-of-profit-on-the-trading-platform)
@@ -185,7 +185,8 @@ Position Profit / Loss on sold Option DOWN is absolutely identical to the purcha
 
 Use of the parity Rule by bidders
 The parity rule allows arbitrators to make a profit regardless of the outcome of events. Arbitration fills the market with liquidity. Thanks to the arbitrators, any participant will be able to enter the market, " giving the prize to the market"
-## Optional calculator
+## MVP Trading platform DoBETacceptBET
+### Optional calculator
 Optional calculator is available at [https://doption.ru/](https://doption.ru/).
 
 The service is designed to build portfolios consisting of combinations OF up and DOWN options and calculation of profit or loss of the built portfolio, which is especially important, for example, to open hedging positions. First you need to select the "Portfolio" icon, add a portfolio by entering your own name and click " Finish»
@@ -211,7 +212,7 @@ Situation: The trader bought a BTC/USD pair for the price of $ 7000 on the crypt
 
 ![btc1](https://user-images.githubusercontent.com/36295395/45361769-b8eff900-b5db-11e8-8012-bb865e9df5bb.jpg)
 
-Development of strategies before start of trading on the platform is available at [https://doption.ru/#](https://doption.ru/#)
+_Development of strategies before start of trading on the platform is available at [https://doption.ru/#](https://doption.ru/#)_
 
 The profitable area of the Trader is Above $ 7000. The loss zone is anything below $ 7000. By purchasing Option DOWN the participant is insured against falling in the part of the amount of winnings that he will pay the one who took his bet.
 took his bet. When the BTC/USD price increases, the loss on the option position is limited by the amount of the bet that the participant spent on buying the option.
@@ -221,13 +222,13 @@ The trader buys UP Option with the strike price of 9000 with odds of 4.40 for 20
 
 ![btc2_4 4](https://user-images.githubusercontent.com/36295395/45361840-e6d53d80-b5db-11e8-8a1a-65124f05b940.jpg)
 
-Development of strategies before start of trading on the platform is available at [https://doption.ru/#](https://doption.ru/#)
+_Development of strategies before start of trading on the platform is available at [https://doption.ru/#](https://doption.ru/#)_
 
 The trader sells the Option with a strike price of 10000 UP with the ratio of 7.90 for 1000 DCA
 
 ![btc2_4 4_7 9](https://user-images.githubusercontent.com/36295395/45361877-079d9300-b5dc-11e8-8645-3f0d90f117b4.jpg)
 
-Development of strategies before start of trading on the platform is available at [https://doption.ru/#](https://doption.ru/#)
+_Development of strategies before start of trading on the platform is available at [https://doption.ru/#](https://doption.ru/#)_
 
 If the price at the time of expiration is:
 * below 000 the Trader has a loss 1000 DCA
@@ -241,7 +242,7 @@ Buys a DOWN Option with a strike of $6,000 with a coefficient of 4.54 in quantit
 
 ![btc2_4 54](https://user-images.githubusercontent.com/36295395/45361918-28fe7f00-b5dc-11e8-8351-d8e28a39d5be.jpg)
 
-Development of the strategies before start of trading on the platform is available at [https://doption.ru/](https://doption.ru/)
+_Development of the strategies before start of trading on the platform is available at [https://doption.ru/](https://doption.ru/)_
 
 If the price at the moment of expiration is:
 * below $ 6000 the trader gains 2540 DCA
@@ -256,16 +257,16 @@ Any participant can use the option purchase to insure his position open on the c
 ### 3. Arbitration
 These are the participants who are looking for inconsistencies in the applications of other participants. And instantly smooth out these discrepancies, receiving instant profit with minimal risks. More details are described here for purchase. And for sale
 ### Exotic using service.
-1. Hedging sold puts on the trading platform Deribit*.
-More information in the chapter "Links".
-2. Insure loans issued in the crypto currency**.
-The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information in the chapter "Links"
-3. Insurance of betting***
-You can insure the bookmaker's bet made by Outer bookmakers. More information in the chapter "Links".
-4. Insurance profitability on mining ****
-The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information in the chapter "Links".
-5. Investors in crypto funds can insure their risks*****.
-Any contributor to the crypto fund wants to receive a guaranteed income on the deposit and he can insure himself through the trading platform. More information in the chapter "Links".
+1. Hedging sold puts on the trading platform Deribit.
+More information [https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
+2. Insure loans issued in the crypto currency.
+The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [12](https://vk.com/@doption-sekret-strahovki-kriptozaimov) [[13]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
+3. Insurance of betting
+You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
+4. Insurance profitability on mining
+The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information [[16]](https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-maining).
+5. Investors in crypto funds can insure their risks.
+Any contributor to the crypto fund wants to receive a guaranteed income on the deposit and he can insure himself through the trading platform. More information [[17]](https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov).
 ## Trading platform
 The trading platform is a web-application. Mutual settlements for all operations are carried out by a smart contract. The human factor for payment of obligations is absolutely excluded. We use a dynamic system for changing the Ratio coefficient, which depends on the volatility of the b / a and the time until the end of the event. Trading platform does not take commission for input and output of funds, which does not impose unreasonable expenses on Traders. The commission is imposed only on the participants who have made a profit. The commission fee is floating and is declared separately on the site. There is an end-to-end delivery of DCA tokens (200,000,000), which are intended for distribution to users and within the Trading Platform continuously. It is not expected that DCA will be 0000canceled on the Ethereum block, and therefore coins will act mainly as a reusable "trading platform currency." The goal is to create an internal economy within the framework of the Trade Platform, according to which the DCA will be an integral part of this ecosystem. DCA will constantly circulate within the Trade Ecosystem and Trading Platform, moving from one user to another as a means of securing obligations to fulfill the roles important to the operation of the Trading Platform.
 ## Key Functions and Objectives of the Trading Platform
@@ -484,7 +485,13 @@ Student mathematician
 Ilya studies mathematics, programming at the Faculty of Mathematics and Informatics. He learned the programming language Go! especially for the DoBETacceptBET project and mastered it within a week. It is also important that in 2015, in Montenegro, at the symposium NEC2015, he took the first place in the presentation of works, for which he was marked on the portal Pride of Russia.
 
 We do not try to change the systems that have developed over the decades, we want to supplement them. With the advent of blocking technology and the ability to write tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. Adding elements of decentralization and withdrawal of the bidder from under the central administration. Closing the interests of players on each other on the principle "Nobody trusts anyone."
-
+## Current development and roadmap
+* October 2017 the development of a trading platform with the circulation of internal crypto currency
+* January 2018 release of the token ERC 20 DCA
+* January 2018 - June 2018: ICO doBETacceptBET
+* February 2018 - launch of a marketing campaign
+* August 2018 - October 2018: test launch of the trading platform with circulation of the domestic currency DCA
+* Q1 2019: Completion of testing of a decentralized trading platform
 ## RISK FACTORS 
 
 1. Risk of software weaknesses: because DCA, the Smart Contract System and the Trading Platform are based on the Ethereum protocol, any malfunction, breakdown or abandonment of the Ethereum protocol may have a material adverse effect on DCA, the Smart Contract System and/or the Trading Platform. Moreover, advances in cryptography, or technical advances such as the development of quantum computing, could present risks to the DCA (including the utility of DCA for obtaining services), the Smart Contract System and/or the Trading Platform, by rendering ineffective the cryptographic consensus mechanism that underpins the Ethereum protocol. The Smart Contract System concept, the underlying software application and software platform (i.e. the Ethereum blockchain) is still in an early development stage and unproven. There is no warranty or assurance that the process for creating DCA will be uninterrupted or error-free and why there is an inherent risk that the software could contain defects, weaknesses, vulnerabilities, viruses or bugs causing, inter alia, the complete loss of contributions and/or DCA.
@@ -526,14 +533,40 @@ We do not try to change the systems that have developed over the decades, we wan
 20. Unanticipated Risks: cryptographic tokens such as DCA are a new and untested technology. In addition to the risks set out in this Schedule 3, there are other risks associated with your acquisition, storage, transfer and use of DCA, including those that Company may not be able to anticipate. Such risks may further materialize as unanticipated variations or combinations.
 
 ## References
+Additional sources of information
+[1] Project website: https://dobet.info/
 
-* * - https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit
-* ** - https://vk.com/@doption-sekret-strahovki-kriptozaimov
-* 	https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put
-* 	https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down
-* *** - https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
-* **** - https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-mainingu
-* ***** - https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov
+[2] What is an option: https://utmagazine.ru/posts/4148-chto-takoe-opcion.html
+
+[3] Options: the most understandable explanation on the example of car insurance: https://smart-lab.ru/blog/153526.php
+
+[4] The Black-Scholes option pricing model: http://investocks.ru/model-cenoobrazovaniya-opcionov-bleka-shoulza-black-scholes-option-pricing-model/
+
+[5] Options on the Moscow Stock Exchange: https://www.moex.com/s204
+
+[6] Optional calculator: https://doption.ru/
+
+[7] DoBETacceptBET strategies description https://vk.com/dobetvk
+
+[8] Smart contract DoBETacceptBEt: https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416
+
+[9] Bitcoin white paper https://bitcoin.org/bitcoin.pdf
+
+[10] Ethereum white paper https://github.com/ethereum/wiki/wiki/White-Paper#history
+
+[11] Hedging sold puts on the trading platform Deribit  https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit
+
+[12] Insure loans issued in the crypto currency part 1  https://vk.com/@doption-sekret-strahovki-kriptozaimov
+
+[13] Insure loans issued in the crypto currency part 2  https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put
+
+[14] Insure loans issued in the crypto currency part 3  https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down
+
+[15] Insurance of betting  https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok
+
+[16] Insurance profitability on mining  https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-mainingu
+
+[17] Investors in crypto funds can insure their risks  https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov
 
 
 
