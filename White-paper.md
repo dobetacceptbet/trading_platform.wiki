@@ -269,7 +269,7 @@ You can insure the bookmaker's bet made by Outer bookmakers. More information [[
 4. Insurance profitability on mining
 The profitability of the mining is very variable and difficult to calculate. We can make a board of options and allow participants to insure their risks themselves. More information [[16]](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0).
 5. Investors in crypto funds can insure their risks.
-Any contributor to the crypto fund wants to receive a guaranteed income on the deposit and he can insure himself through the trading platform. More information [[17]](https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov).
+Any contributor to the crypto fund wants to receive a guaranteed income on the deposit and he can insure himself through the trading platform. More information [[17]](https://medium.com/@doBETacceptBET/dca-insurance-of-profitability-to-depositors-of-crypto-funds-59b3aec9f903).
 ## Trading platform
 The trading platform is a web-application. Mutual settlements for all operations are carried out by a smart contract. The human factor for payment of obligations is absolutely excluded. We use a dynamic system for changing the Ratio coefficient, which depends on the volatility of the b / a and the time until the end of the event. Trading platform does not take commission for input and output of funds, which does not impose unreasonable expenses on Traders. The commission is imposed only on the participants who have made a profit. The commission fee is floating and is declared separately on the site. There is an end-to-end delivery of DCA tokens (200,000,000), which are intended for distribution to users and within the Trading Platform continuously. It is not expected that DCA will be 0000canceled on the Ethereum block, and therefore coins will act mainly as a reusable "trading platform currency." The goal is to create an internal economy within the framework of the Trade Platform, according to which the DCA will be an integral part of this ecosystem. DCA will constantly circulate within the Trade Ecosystem and Trading Platform, moving from one user to another as a means of securing obligations to fulfill the roles important to the operation of the Trading Platform.
 ## Key Functions and Objectives of the Trading Platform
@@ -571,7 +571,7 @@ Additional sources of information
 
 [16] Insurance profitability on mining  [https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0)
 
-[17] Investors in crypto funds can insure their risks  https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov
+[17] Investors in crypto funds can insure their risks  [https://medium.com/@doBETacceptBET/dca-insurance-of-profitability-to-depositors-of-crypto-funds-59b3aec9f903](https://medium.com/@doBETacceptBET/dca-insurance-of-profitability-to-depositors-of-crypto-funds-59b3aec9f903)
 
 
 
