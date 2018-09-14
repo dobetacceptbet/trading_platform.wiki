@@ -168,7 +168,8 @@ The option Board consists of strikes closest to the price of the underlying asse
 
 > Situation: At the current BTC/USD price of $ 6741 and the expiration date of April 1, 2018, the Participant made a bet that the BTC/USD price will be above $8000 through the purchase of the up Option. The participant spent 100 coins and plan to get 100*3,27 (ratio UP)
 ![chat1](https://user-images.githubusercontent.com/36295395/45361120-0ec3a180-b5da-11e8-8686-2a94914cfbfb.jpg)
-If 1 April 2018g. the price will not go up to $ 8000 the Participant's loss is the bet of 100 coins, but if the price is above $8000, the Participant will receive a profit of 227 coins (=+327-100)
+
+> If 1 April 2018g. the price will not go up to $ 8000 the Participant's loss is the bet of 100 coins, but if the price is above $8000, the Participant will receive a profit of 227 coins (=+327-100)
 ## THE RULE OF PARITY
 N(U)*K(U) - N(D)*K(D)=0
  
@@ -262,7 +263,7 @@ These are the participants who are looking for inconsistencies in the applicatio
 1. Hedging sold puts on the trading platform Deribit.
 More information [[11]](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
 2. Insure loans issued in the crypto currency.
-The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
+The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
 3. Insurance of betting
 You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
 4. Insurance profitability on mining
@@ -562,7 +563,7 @@ Additional sources of information
 
 [12] Insure loans issued in the crypto currency part 1  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4)
 
-[13] Insure loans issued in the crypto currency part 2  https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put
+[13] Insure loans issued in the crypto currency part 2  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113)
 
 [14] Insure loans issued in the crypto currency part 3  https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down
 
