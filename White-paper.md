@@ -258,9 +258,9 @@ Any participant can use the option purchase to insure his position open on the c
 These are the participants who are looking for inconsistencies in the applications of other participants. And instantly smooth out these discrepancies, receiving instant profit with minimal risks. More details are described here for purchase. And for sale
 ### Exotic using service.
 1. Hedging sold puts on the trading platform Deribit.
-More information [https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
+More information [[11]](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
 2. Insure loans issued in the crypto currency.
-The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [12](https://vk.com/@doption-sekret-strahovki-kriptozaimov) [[13]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
+The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://vk.com/@doption-sekret-strahovki-kriptozaimov) [[13]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
 3. Insurance of betting
 You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
 4. Insurance profitability on mining
