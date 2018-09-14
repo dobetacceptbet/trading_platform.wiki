@@ -49,6 +49,7 @@ We do not try to change the financial system, which took many years, we want to 
 * [Our team](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#our-team)
 * [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#risk-factors)
 * [References](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#references)
+* [Conclusion](
 
 
 ## Introduction to options and the existing concept
@@ -532,7 +533,8 @@ We do not try to change the systems that have developed over the decades, we wan
 19. Risk of Competing Platforms: It is possible that alternative platforms could be established that utilize the same open source code and protocol underlying the Trading Platform and attempt to facilitate services that are materially similar to the services offered by or within the Trading Platform. The Trading Platform may compete with these alternatives, which could negatively impact the Trading Platform and DCA, including the utility of the DCA for obtaining services offered by or within the Trading Platform.
 
 20. Unanticipated Risks: cryptographic tokens such as DCA are a new and untested technology. In addition to the risks set out in this Schedule 3, there are other risks associated with your acquisition, storage, transfer and use of DCA, including those that Company may not be able to anticipate. Such risks may further materialize as unanticipated variations or combinations.
-
+## Conclusion
+The DoBETacceptBET Barrier Options were originally conceived as a simplified version of stock options and current barrier options, providing access to their use by traders who are non-professionals in the trade of classic exchange or barrier options. Our brokerage concept provides a trading platform with a unique potential, instead of being a closed-end crypto exchange, we give everyone a chance to use the potential of the trading platform to have their own earnings. DoBETacceptBET is open for all constructive proposals for the development of the trading platform.
 ## References
 Additional sources of information
 
