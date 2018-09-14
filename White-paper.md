@@ -22,6 +22,7 @@ We do not try to change the financial system, which took many years, we want to 
   * [Ratio reflects](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#ratio-reflects-the-inverse-ratio-of-the-probability-of-an-event)
   * [Pricing of Ratio](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#pricing-of-ratio-according-to-black-scholes-model-opm)
 * [THE RULE OF PARITY](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#the-rule-of-parity)
+* [MVP Trading platform DoBETacceptBET]
 * [Optional calculator](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#optional-calculator)
 * [Option strategies trading on the platform DoBETAcceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-strategies-trading-on-the-platform-dobetacceptbet)
   * [1. Hedging line items.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-hedging-line-items)
