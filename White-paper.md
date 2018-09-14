@@ -262,7 +262,7 @@ These are the participants who are looking for inconsistencies in the applicatio
 1. Hedging sold puts on the trading platform Deribit.
 More information [[11]](https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit).
 2. Insure loans issued in the crypto currency.
-The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://vk.com/@doption-sekret-strahovki-kriptozaimov) [[13]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
+The lending market in the crypt is growing, but the lack of insurance is holding back. The trading platform will solve this problem. More information [[12]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[13]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put) [[14]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down)
 3. Insurance of betting
 You can insure the bookmaker's bet made by Outer bookmakers. More information [[15]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok).
 4. Insurance profitability on mining
@@ -560,7 +560,7 @@ Additional sources of information
 
 [11] Hedging sold puts on the trading platform Deribit  https://vk.com/@doption-hedzh-prodannyh-putov-btcusd-na-deribit
 
-[12] Insure loans issued in the crypto currency part 1  https://vk.com/@doption-sekret-strahovki-kriptozaimov
+[12] Insure loans issued in the crypto currency part 1  [https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4)
 
 [13] Insure loans issued in the crypto currency part 2  https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put
 
