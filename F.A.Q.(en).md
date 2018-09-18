@@ -1,3 +1,22 @@
+Content
+* [What is the barrier option DoBETacceptBET?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-barrier-option-dobetacceptbet)
+* [What are options UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-up)
+* [What are options DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-down)
+* [What is the Ratio?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-ratio)
+* [What is a options desk?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-a-options-desk)
+* [Why Do Barrier Options DoBETacceptBET?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#why-do-barrier-options-dobetacceptbet)
+* [How do we use blocking in the project?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#how-do-we-use-blocking-in-the-project)
+* [What payment is charged to bidders?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-payment-is-charged-to-bidders)
+* [Can I deposit currency fiat, for example USD, EUR, etc.?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#can-i-deposit-currency-fiat-for-example-usd-eur-etc)
+* [Can I trade Bitcoin or Ether on the DoBETacceptBET trading platform?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#can-i-trade-bitcoin-or-ether-on-the-dobetacceptbet-trading-platform)
+* [What liquidity will be on the exchange? Why do you think that there will be willing to take risks on payments with an increased ratio?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-liquidity-will-be-on-the-exchange-why-do-you-think-that-there-will-be-willing-to-take-risks-on-payments-with-an-increased-ratio)
+* [If I lost two-factor authentication (2FA), how can I access my account?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#if-i-lost-two-factor-authentication-2fa-how-can-i-access-my-account)
+* [Is trading open 24 hours a day and 7 days a week?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#is-trading-open-24-hours-a-day-and-7-days-a-week)
+* [If I want to delete my account, can I do this?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#if-i-want-to-delete-my-account-can-i-do-this)
+* [What do you mean by Brokerage?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-do-you-mean-by-brokerage)
+
+
+
 ## What is the barrier option DoBETacceptBET?
 Barrier options DoBETacceptBET - are options, payments on which depend on the achievement of the price of the underlying asset that occurred during the existence of the option.
 
