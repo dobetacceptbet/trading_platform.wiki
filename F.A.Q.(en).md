@@ -20,3 +20,23 @@ This is a complete analog of the stock option, but,
 * No variation margin.
 * With an understandable, unchanged Warranty.
 * With maximum protection on the principle of "Nobody - does not trust anyone."
+## How do we use blocking in the project?
+Not all bids submitted and not all transactions are recorded in the block. Because it is very expensive for bidders. We plan to clear twice a day (24 hours). Information on the blocking of coins DCA for each participant is changed in a blockage twice a day.
+## What payment is charged to bidders?
+The fee for using the service is collected only from the participant who has received a profit from trading options. And it is from 3% of the profit amount.
+## Can I deposit currency fiat, for example USD, EUR, etc.?
+No, on the platform it is possible to trade only with the domestic currency of the [DCA](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416) exchange. You can buy it on the exchange or inside your personal cabinet. When we can receive cash, it will be announced later.
+## Can I trade Bitcoin or Ether on the DoBETacceptBET trading platform?
+No. Trade takes place only in the inner coin of [DCA](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416)
+## What liquidity will be on the exchange? Why do you think that there will be willing to take risks on payments with an increased ratio?
+At the initial stage, FundDoBETacceptBET will keep bids for the sale of options in an amount sufficient to meet the needs of customers. And this is not a gesture of charity. We have enough tools to hedge positions in the open market.
+
+In the future, other participants will be selling the marshalling options.
+## If I lost two-factor authentication (2FA), how can I access my account?
+Send an email to support@dobet.info, and we will begin the procedure.
+## Is trading open 24 hours a day and 7 days a week?
+Yes. Options trading will occur on 24/7. So, as part of the information is processed on the servers, we do not exclude short-term failures in the work, and the work will be stopped during the system update.
+## If I want to delete my account, can I do this?
+No. Since your account is tied to your e-wallet ETH, we can not delete accounts, but we can put your account in a "lock" state so that trading and withdrawals are impossible. Please send us an e-mail at support@dobet.info if you want to block your account.
+## What do you mean by Brokerage?
+Brokerage is an opportunity for each participant to receive additional profit through a dedicated terminal. By signing an agreement with FundDoBETacceptBET and receiving a terminal (web application), the participant becomes a broker. The broker, connecting bidders, through the terminal provided by FundDoBETacceptBET, may issue a commission of its own that will be collected from the bidders connected to this Broker. The commission is exposed in percentage of profit, loss, from the turnover of bidders. Commission Exchange is already built into the terminal, its broker can not change. And also, the broker has the opportunity to conduct his own referral programs, assigning referrals an agreed percentage of profits, thereby increasing the number of bidders.
