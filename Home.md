@@ -1,4 +1,5 @@
 > DoBETacceptBET wiki covering all things related to trading options
+
 This is a community-supported wiki that covers all types of information on the DoBETacceptBET trading platform for trading a new type of barrier options created by the DoBETacceptBET Foundation.
 
 ## Beginning
