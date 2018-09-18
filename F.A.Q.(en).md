@@ -14,3 +14,9 @@ Option DOWN is a type of Option in which the payoff depends on the price of the 
 The settlement value determined by the Exchange on the basis of the price and volatility of the b / a Option during the Trades. The procedure for calculating the Ratio Ratio is approved by the Fund DoBETacceptBET and published on the DoBETacceptBEt website;
 ## What is a options desk?
 The option Board consists of strikes closest to the price of the underlying asset. 
+![desk](https://user-images.githubusercontent.com/36295395/45690328-a71fd000-bb5e-11e8-8545-2882bc50e1d6.jpg)
+## Why Do Barrier Options DoBETacceptBET?
+This is a complete analog of the stock option, but,
+* No variation margin.
+* With an understandable, unchanged Warranty.
+* With maximum protection on the principle of "Nobody - does not trust anyone."
