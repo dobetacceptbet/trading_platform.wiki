@@ -1,4 +1,9 @@
-Content
+## Content
+* [In which field of application is your project located?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#in-which-field-of-application-is-your-project-located)
+* [What is your business model of the project?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-your-business-model-of-the-project)
+* [What is your project about?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-your-project-about)
+* [What problem should your project solve?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-problem-should-your-project-solve)
+* [What is the target audience for your project?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-target-audience-for-your-project)
 * [What is the barrier option DoBETacceptBET?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-barrier-option-dobetacceptbet)
 * [What are options UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-up)
 * [What are options DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-down)
