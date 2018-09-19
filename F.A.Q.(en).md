@@ -16,7 +16,25 @@ Content
 * [What do you mean by Brokerage?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-do-you-mean-by-brokerage)
 
 
+## In which field of application is your project located?
+Financial Technologies. We create a new, simplified type of barrier option that any trader can trade.
+## What is your business model of the project?
+We create a trading platform P2P. In which participants buy and sell options. Our task is to guarantee the fulfillment of the obligations of all participants. Because this is a futures market and when participants trade options, obligations arise when a certain date comes.
+## What is your project about?
+We create a unique service. Our trading platform is created for trading promises / commitments or in the financial world it is called Options. Each participant can buy or sell an option. By selling an option, the participant promises something, that is, assumes the obligation. The buyer of the option pays coins for this promise. In the financial world, any commitment, anything to do - is worth the money. The daily trading of stock options on world markets is trillions of dollars and it has more than 35-year history of active trading. Derivativam on Crypto currency is only a few years old, but they are already actively traded. And with the introduction of options on CME, the volumes will grow exponentially. We do not offer a classic stock option, but its simplified version. In fact, according to the calculations of the premium, etc., it is the same exchange option, but it is transformed so that any trader can understand and trade it.
+## What problem should your project solve?
+The problem is that the trading of stock options requires exceptional professional qualities. The pricing of stock options has a multidimensional nonlinearity.
 
+We offer the market a complete analog of the stock option, but,
+* No variation margin.
+* With an understandable, unchanged Warranty.
+* With maximum protection on the principle of "Nobody - does not trust anyone."
+
+We propose to perceive the option not as a price in dollars or bitcoins for the right to demand fulfillment of the obligation to buy or sell the underlying asset, but as a ratio Ratio to which you must multiply the invested amount in the option to receive your profit after the option conditions are met. And most importantly, By conducting a clearing in a decentralized manner through a smart contract, we guarantee payment to all bidders. It is the guarantee of payments that is the key to the liquidity of our Trading platform. Every commitment must be fulfilled!
+## What is the target audience for your project?
+Basically, these are traders who trade crypto currency. It is they who need to hedge their open positions in the open market. Also these are speculators who can trade on our platform in a directional manner, but with a limited loss. And naturally, arbitrageurs are traders who make a profit at any outcome of an event. For companies that issue loans in the crypto currency, this is the most elegant solution to protect the loan against a depreciation of the value of a crypto currency [[1]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-6b924a6307d4) [[2]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-option-put-e77de1c80113) [[3]](https://medium.com/@doBETacceptBET/dca-as-a-crypto-insurance-down-option-995a153ee44b).
+
+We can offer the market an exotic application of the service. In the form of an option board for the profitability of mining. In this case, owners of equipment for mining can hedge their risks to reduce the profitability of mining. [[4]](https://medium.com/@doBETacceptBET/in-war-all-methods-or-dca-as-insurance-for-mining-54a1e00168d0) Thus, the service can be used by miners, those who bet on sports [[5]](https://medium.com/@doBETacceptBET/dca-like-the-insurance-of-betting-odds-20a758373f9c), investors in crypto funds [[6]](https://medium.com/@doBETacceptBET/dca-insurance-of-profitability-to-depositors-of-crypto-funds-59b3aec9f903)
 ## What is the barrier option DoBETacceptBET?
 Barrier options DoBETacceptBET - are options, payments on which depend on the achievement of the price of the underlying asset that occurred during the existence of the option.
 
