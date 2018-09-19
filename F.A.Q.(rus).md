@@ -42,7 +42,7 @@
 И естественно, арбитражеры - это трейдеры получающие прибыль при любом исходе события. Для компаний выдающих кредиты в криптовалюте - это самое элегантное решение защиты кредита от падение курса стоимости криптовалюты [[1]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov)[[2]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-put)[[3]](https://vk.com/@dobetvk-dca-kak-strahovka-kriptozaimov-opcion-down).
 
 Мы можем предложить рынку экзотическое применение сервиса. В виде построении опционной доски на доходность майнинга. В этом случае, владельцы оборудования для майнинга могут захеджировать свои риски по снижению доходности майнинга. [[4]](https://vk.com/@dobetvk-na-voine-vse-metody-ili-dca-kak-strahovka-po-mainingu)
-Таким образом сервисом могут пользоваться, майнеры, те кто делает ставки на спорт [[5]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok), вкладчики в криптофонды [[6]](https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov)    
+Таким образом сервисом могут пользоваться, майнеры, те кто делает ставки на спорт [[5]](https://vk.com/@dobetvk-dca-kak-strahovka-bukmekerskih-stavok), вкладчики в криптофонды [[6]](https://vk.com/@dobetvk-dca-strahovka-dohodnosti-vkladchikam-kriptofondov)
 ## Что такое барьерный опцион DoBETacceptBET?
 Барьерные опционы DoBETacceptBET — представляют собой опционы, выплаты по которым зависят от достижения ценой базисного актива, произошедшего за время существования опциона.
 
