@@ -6,6 +6,7 @@
 * [What is the target audience for your project?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-target-audience-for-your-project)
 * [What are the existing solutions to the problem?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-the-existing-solutions-to-the-problem)
 * [Name your competitors](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#name-your-competitors)
+
 * [What is the barrier option DoBETacceptBET?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-barrier-option-dobetacceptbet)
 * [What are options UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-up)
 * [What are options DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-down)
@@ -46,6 +47,15 @@ We can offer the market an exotic application of the service. In the form of an 
 The problem is one, a trader can not insure his open positions in the market. There are no insurance companies here. There are only stock options. But in order to hedge against falling, you need to select and build a certain construction from options, and for this you need the appropriate professional qualities of the trader. We offer a ready-made solution for a trader, an option without a variation margin, with an understandable guarantee and a guarantee of making a profit in the event that the option is exercised.
 ## Name your competitors
 We always stand for competition in any kind of business. But in our case, our service complements financial technologies and our competitors are essentially our partners. We see the main partners in the Deribit options trading platform. They offer traders to trade stock options. On our platform, you can insure open positions on the Deribit platform. Thus, customers trading on the Deribit site will buy or sell options on our platform and vice versa.
+## What are your advantages?
+First: we create a simplified view of the exchange option. It can be called a barrier, but it is not a classic barrier option. This is an option of a new type. They can trade absolutely any trader who does not understand anything in stock options. Our option will perform absolutely the same functions as the stock option: insure open positions, speculation and arbitration.
+
+Secondly: on our site, payments to all bidders are guaranteed. Because all transactions are conducted through the blockchain. We close the interests of players on each other on the principle "Nobody trusts anyone".
+## Why is your product better?
+Our product is a simplified option. It is better than an exchange option on the following characteristics:
+* no variation margin
+* The guarantee provision is understandable and it does not change with time
+* Each participant, if his option is executed, regardless of what gets his profit
 ## What is the barrier option DoBETacceptBET?
 Barrier options DoBETacceptBET - are options, payments on which depend on the achievement of the price of the underlying asset that occurred during the existence of the option.
 
