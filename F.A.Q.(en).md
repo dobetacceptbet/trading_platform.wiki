@@ -4,6 +4,8 @@
 * [What is your project about?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-your-project-about)
 * [What problem should your project solve?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-problem-should-your-project-solve)
 * [What is the target audience for your project?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-target-audience-for-your-project)
+* [What are the existing solutions to the problem?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-the-existing-solutions-to-the-problem)
+* [Name your competitors](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#name-your-competitors)
 * [What is the barrier option DoBETacceptBET?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-barrier-option-dobetacceptbet)
 * [What are options UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-up)
 * [What are options DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-down)
