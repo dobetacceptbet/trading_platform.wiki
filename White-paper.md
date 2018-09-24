@@ -42,6 +42,7 @@ We do not try to change the financial system, which took many years, we want to 
 * [Technical aspects of the Trading Platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#technical-aspects-of-the-trading-platform)
 * [Transaction](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#transaction)
 * [Formation of profit on the trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#formation-of-profit-on-the-trading-platform)
+* * [Estimated cost of the project]
 * [DCA Token](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#dca-token)
 * [Assignment of hold options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#assignment-of-hold-options)
 * [Enter DCA coins on the Trading platform through hold options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#enter-dca-coins-on-the-trading-platform-through-hold-options)
@@ -388,6 +389,28 @@ At the initial stage it is planned to introduce about 500 events. Events change 
 
 It should be understood that market-maker programs at the initial stages can lead to some losses, with a turnover of 10 million per month, the loss can be up to 1%.
 Thus, the platform's monthly profit at the inception stage will be 150,000 DCA coins, or translating into dollars 15,000 US dollars. This is sufficient for the development and maintenance of back-office with round-the-clock platform support.
+### Estimated cost of the project.
+Taking into account risks:
+* Unexpected risks
+* The risk of competing platforms
+* Risks related to the development and maintenance of the Trading Platform
+* Risks arising in the market on which the Trading Platform operates
+* Risks related to the lack of management rights
+* Risk of dissolution of the Company or network
+* The risk of adverse fluctuations in the value of Ethereum and other currencies
+* Risks arising from taxation
+* The risk of uninsured losses
+* Rigid Fork Risk
+* Risk of attacking the network Ethereum
+* The risk of theft
+* Risks related to DCA markets
+* The risk associated with other applications
+* Risk of failure / lack of success
+* Risks related to undefined rules and compulsory actions
+* Regulatory risk
+* Risk of software defects
+
+Monthly Profit for the medium term in Five years, estimate at 300,000 DCA. With a minimum rate of the DCA coin at $ 0.01, calculate the cost of the project. P = [(300000 * 0.01) 125] /0.15= 1 200 000 $ Thus, the cost of the project for an investor with a yield of 15% per annum is 1200000 (One million two hundred thousand) dollars.
 ## DCA Token
 DCA Token is created on the platform Ethereum ERC20 contract number: [0x386Faa4703a34a7Fdb19Bec2e14Fd427C9638416 ](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416)
 
