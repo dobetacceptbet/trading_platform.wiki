@@ -388,7 +388,7 @@ Our company is not a bookmaker and we are not the organizers of binary options. 
 At the initial stage it is planned to introduce about 500 events. Events change every month. For trade, you will need about 15 million DCA coins. We plan that 30% of the turnover amount within one event will be accounted for by speculators, the remaining 70% by hedgers. Speculators are different in that they trade short trends and increase the speed of circulation of coins on the platform. Hedgers, enter once and exit only at the moment when the event is over. At any outcome of an event, the trading platform receives a profit as a percentage of the participant's profit. The profit depends on how much the players risk, buying or selling options. Take the worst option, when participants do not speculate, and once a month enter the position. With an average odds of 2.0, with a change of events once a month, and with a commission of 5%, we can roughly calculate the platform's profit: P = 10000000 / 2.0 * 0.05 = 375000DCA
 
 It should be understood that market-maker programs at the initial stages can lead to some losses, with a turnover of 10 million per month, the loss can be up to 1%.
-Thus, the platform's monthly profit at the inception stage will be 150,000 DCA coins, or translating into dollars 3,500 US dollars. This is sufficient for the development and maintenance of back-office with round-the-clock platform support.
+Thus, the platform's monthly profit at the inception stage will be 350,000 DCA coins, or translating into dollars 3,500 US dollars. This is sufficient for the development and maintenance of back-office with round-the-clock platform support.
 ### Estimated cost of the project.
 Taking into account risks:
 * Unexpected risks
