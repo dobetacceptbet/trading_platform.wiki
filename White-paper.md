@@ -42,7 +42,7 @@ We do not try to change the financial system, which took many years, we want to 
 * [Technical aspects of the Trading Platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#technical-aspects-of-the-trading-platform)
 * [Transaction](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#transaction)
 * [Formation of profit on the trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#formation-of-profit-on-the-trading-platform)
-* * [Estimated cost of the project]
+* * [Estimated cost of the project](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#estimated-cost-of-the-project)
 * [DCA Token](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#dca-token)
 * [Assignment of hold options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#assignment-of-hold-options)
 * [Enter DCA coins on the Trading platform through hold options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#enter-dca-coins-on-the-trading-platform-through-hold-options)
