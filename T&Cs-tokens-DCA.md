@@ -29,11 +29,11 @@ If you have any questions about these questions and answers, please contact us a
 or (ii) such other time as Company posts a notice of conclusion of the Token Sale on DoBETacceptBETwebsite (the “Completion Conditions”).
 ### 2.2 Contributor shall be required to check the doBETacceptBET website in order to ensure that any contribution is made prior to the conclusion of the Contribution Period. Contributors who send their contribution following the conclusion of the Contribution Period as notified by Company under this clause 2, risk losing their entire contribution and we shall not be responsible or liable for recovering or returning any such contributions to the Contributor nor shall we be responsible or liable for any losses incurred by the Contributor in this respect.
 ## 3. Creating and issuing DCA through Smart Contract
-### 3.1 The company has deployed a system of intellectual contracts ("Smart Contract System") on the Ethereum block chain for the purposes of creating a DCA and issuing such a DCA to the participant's Etherarium purse. The DCA must be based on the ERC20 marker standard and must have the functionality specified in Appendix 1.
-### 3.2. The Smart Contract System should be available to receive contributions during the deposit period.
-### 3.3 The maximum amount of DCA available during the deposit period should be 20,000,000 DCA.
-### 3.4. After satisfying any of the termination conditions described in clause 2.1, any DCA not sold out of the amount allocated for the sale of the tokens described in clause 3.3 will be retained by the Company.
-### 3.5 The total number of DCA created by the Company should be 200,000,000 DCA ("Token Offer"), of which:
+* 3.1 The company has deployed a system of intellectual contracts ("Smart Contract System") on the Ethereum block chain for the purposes of creating a DCA and issuing such a DCA to the participant's Etherarium purse. The DCA must be based on the ERC20 marker standard and must have the functionality specified in Appendix 1.
+* 3.2. The Smart Contract System should be available to receive contributions during the deposit period.
+* 3.3 The maximum amount of DCA available during the deposit period should be 20,000,000 DCA.
+* 3.4. After satisfying any of the termination conditions described in clause 2.1, any DCA not sold out of the amount allocated for the sale of the tokens described in clause 3.3 will be retained by the Company.
+* 3.5 The total number of DCA created by the Company should be 200,000,000 DCA ("Token Offer"), of which:
 a) DCA 20,000,000 should be available during the deposit period
 b) The company retains 180,000,000 DCA and it will be frozen by creating a separate smart option Hold option.
 
