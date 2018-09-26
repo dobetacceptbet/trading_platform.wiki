@@ -21,6 +21,8 @@ A more detailed description of the trading platform can be found in:
 * FAQ on doBETacceptBET (copy of which is located at: [F.A.Q.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)))
 The information contained in the Technical Paper and on the doBETacceptBET website is descriptive, not mandatory.
 If you have any questions about these questions and answers, please contact us at support@dobet.info
+
+## Content
 * [1. Scope of T&Cs](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#1-scope-of-tcs)
 * [2. Contribution Period](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#2-contribution-period)
 * [3. Creating and issuing DCA through Smart Contract](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#3-creating-and-issuing-dca-through-smart-contract)
