@@ -100,7 +100,7 @@ Company’s discretion, the date on which the contribution is received by the Co
 ## 7. Token Functionality
 * 7.1 Ownership of DCA carries no rights, whether express or implied, other than a limited potential future right or expectation to use and interact with the Trading Platform as may be made available from time to time, (as further described in Schedule 1), if and to the extent the Trading Platform is successfully developed and deployed. Any potential future right or expectation relating to the provision and receipt of services on the Trading Platform shall be subject to any restrictions and limitations set out in these T&Cs and/or the Platform Terms (as applicable).
 * 7.2 You acknowledge and accept that DCA do not represent or constitute:
-a) any ownership right or stake, share, equity, security, commodity, bond, debt instrument or any other financial instrument or investment carrying equivalent rights;
+  * a) any ownership right or stake, share, equity, security, commodity, bond, debt instrument or any other financial instrument or investment carrying equivalent rights;
   * b) any right to receive future revenues, shares or any other form of participation or
 governance right from, in or relating to Company, and/or the Trading Platform ;
   * c) any form of money or legal tender in any jurisdiction, nor do they constitute any
