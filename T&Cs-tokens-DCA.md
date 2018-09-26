@@ -21,6 +21,34 @@ A more detailed description of the trading platform can be found in:
 * FAQ on doBETacceptBET (copy of which is located at: [F.A.Q.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)))
 The information contained in the Technical Paper and on the doBETacceptBET website is descriptive, not mandatory.
 If you have any questions about these questions and answers, please contact us at support@dobet.info
+* [1. Scope of T&Cs](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#1-scope-of-tcs)
+* [2. Contribution Period](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#2-contribution-period)
+* [3. Creating and issuing DCA through Smart Contract](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#3-creating-and-issuing-dca-through-smart-contract)
+* [4. Method of payment](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#4-method-of-payment)
+* [5. DCA Price](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#5-dca-price)
+* [6. Refusal, suspension and termination of contributions](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#6-refusal-suspension-and-termination-of-contributions)
+* [7. Token Functionality](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#7-token-functionality)
+* [8. Contributor’s Representations and Warranties](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#8-contributors-representations-and-warranties)
+* [9. Risks](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#9-risks)
+* [10. Audit of the Smart Contract System](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#10-audit-of-the-smart-contract-system)
+* [11. Security](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#11-security)
+* [12. Right to Request Information(KYC)](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#12-right-to-request-informationkyc)
+* [13. Anti-Money Laundering, Economic Sanctions, Anti-Bribery And Anti-Boycott](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#13-anti-money-laundering-economic-sanctions-anti-bribery-and-anti-boycott)
+* [14. Indemnity](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#14-indemnity)
+* [15. Intellectual Property](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#15-intellectual-property)
+* [16. Disclaimers](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#16-disclaimers)
+* [17. Limitation of Liability](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#17-limitation-of-liability)
+* [18. Taxation](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#18-taxation)
+* [19. Dispute Resolution by Arbitration](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#19-dispute-resolution-by-arbitration)
+* [20. Miscellaneous](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#20-miscellaneous)
+* [SCHEDULE 1](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#schedule-1)
+  * [INTENDED FUNCTIONALITY OF DCA ON TRADING PLATFORM](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#intended-functionality-of-dca-on-trading-platform)
+    * [DCA will have the following key functions and objectives](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#dca-will-have-the-following-key-functions-and-objectives)
+* [SCHEDULE 2](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#schedule-2)
+  * [Contributor Representations and Warranties](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#contributor-representations-and-warranties)
+
+
+
 ## 1. Scope of T&Cs
 * 1.1 Save as otherwise set out in these T&Cs, these T&Cs (including any terms incorporated herein by reference) govern only your contribution to the Company for the purchase of DCA during the Contribution Period (as such term is defined in clause 3.1 below).
 * 1.2 Any potential future use of DCA in connection with the provision or receipt of services on the Trading Platform, shall be subject to and governed by such other applicable terms, conditions and policies relating to the use of the Trading Platform. Such Platform Terms will be made available to Trading Platform users, if and when the Trading Platform is successfully developed and deployed.
