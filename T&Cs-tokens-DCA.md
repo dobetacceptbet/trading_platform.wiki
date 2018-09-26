@@ -36,7 +36,14 @@ or (ii) such other time as Company posts a notice of conclusion of the Token Sal
 * 3.5 The total number of DCA created by the Company should be 200,000,000 DCA ("Token Offer"), of which:
   * a) DCA 20,000,000 should be available during the deposit period
   * b) The company retains 180,000,000 DCA and it will be frozen by creating a separate smart option Hold option.
-
+## 4. Method of payment
+* 4.1 You can contribute to the Company during the sale of the token on the air ("ETH") in accordance with clause 4.2. The creation and release of the DCA is initiated by the Participant transferring the amount of ETH ("Deposit Amount") during the deposit period in the order described in this Section 4.
+* 4.2. Contributions that must be paid into the ETH must be sent from the Ethereum purse for which you can identify your secret key and must be sent exclusively to the Smart Contract system address indicated on the token sales website in accordance with this clause 4.2 . Your ETH address must confirm your contribution to the Company and allow the Company to issue a DCA to you through the Smart Contract system (as described in section 3 below).
+* 4.3 To the extent that any third-party website, service or smart contract proposes to receive contributions and issue DCA or facilitates the distribution or transfer of the DCA in any way during the deposit period, such third-party websites or services, unless stated in these Terms and referred to on the Website of the Trading Platform not authorized by the Company and they do not have any legal or commercial relationship with the Company, the Trading Platform or the DCA.
+* 4.4 To receive DCA, Contributors must have an Ethereum purse that supports the ERC20 marker standard (in other words, the member's purse must have a technical infrastructure compatible with the receipt, storage and transfer of DCA, which are tokens that are created based on the ERC20 marker standard) . The Company reserves the right to prescribe additional conditions related to the specific requirements of the wallet, at any time, acting in its sole and absolute discretion.
+* 4.5. In accordance with the foregoing provisions of this clause 4, the delivery of the DCA to the Participant's Ethereum is effected automatically using the Smart Contract system during or after the expiry of the deposit period, subject to compliance with 4
+  * a) the risks associated with mining, as indicated in these documents; and
+  * b) the usual waiting periods for the ERC20 token chain in the Ethereum block chain, provided that when it is not possible to transfer the DCA to the address of the member's purse at the time specified in this clause 4.5, the Company must make reasonable efforts to ensure that delivery within a reasonable period after the expiry of the deposit period.
 
 
 
