@@ -48,6 +48,8 @@ If you have any questions about these questions and answers, please contact us a
     * [DCA will have the following key functions and objectives](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#dca-will-have-the-following-key-functions-and-objectives)
 * [SCHEDULE 2](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#schedule-2)
   * [Contributor Representations and Warranties](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#contributor-representations-and-warranties)
+* [SCHEDULE 3](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#schedule-3)
+  * [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#risk-factors)
 
 
 
