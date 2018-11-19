@@ -475,6 +475,15 @@ For the ICO, 10,000,000 DCA tokens were reserved. ICO started from 08:00:00 UTC 
 The period of the ICO is from 08:00:00 UTC on 22/01/2018. until 08:00:00 UTC on 01/07/2018. price 0.000027ETH
 We sold 12,500,000 tokens for a total of $ 161,000. 2 500 000 tokens were sold out of the number reserved for the exchange.
 For investors for more than 10% of the total ICO we offered a separate discount of 25%.
+## Road map
+* October 2017 the beginning of the development of a trading platform with the circulation of internal cryptocurrency
+* January 2018 ERC 20 DCA token release
+* January 2018 - June 2018 .: ICO doBETacceptBET
+* February 2018 - launch a marketing campaign
+* November 2018 - rebranding. DoBEtacceptBET project name change
+* December 2018 - launch of the demo version of the trading platform
+* 4th quarter, 2018 - development of a trading platform with circulation of local currency DCA
+* Quarter 1 2019: Completion of Testing the Options Trading Platform
 ## Our team
 A team of professional traders who manage the financial markets. We are sometimes bulls, sometimes bears, but we always trade! Having many years of experience in successful portfolio management and investing in the derivatives market, we daily analyze tools that are inherently non-linear and poorly predictable. Building our strategies is our job.
 
