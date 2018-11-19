@@ -4,14 +4,14 @@ Last updated: 26 september 2018
 
 ## PROHIBITION ON US AND CHINESE CONTRIBUTORS
 Due to legal and regulatory uncertainty in the United States of America and China, citizens, residents and/or green card holders of and persons residing in the United States of America or China are prohibited from making contributions to INVESTMENT CENTER and participating in the Token Sale. Persons from the United States of America or China that participate in the Token Sale by providing false or inaccurate information about their citizenship, residency and/or nationality shall be in breach of these T&Cs and shall be required to indemnify Winding Tree Limited in respect of any damages and/or losses suffered due to this breach in accordance with the indemnification provisions set out in these T&Cs.
-## INVESTMENT CENTER 
-is a registered company in the Russian Federation with registration number 1162366057116
+## TEBET DOO BEOGRAD-NOVI BEOGRAD 
+is a registered company in the REPUBLIC OF SERBIA with registration number 111054371
 and is the creator of his own proprietary token known as "DoBETacceptBET" ("DCA"),
 ("Company"), and references in these documents to "Company", "We", "Our" or "We" should be
-INVESTMENT CENTER and its legal successors in the interests and successors.
+TEBET DOO and its legal successors in the interests and successors.
 References in these documents to the "Participant", "your" or "you" belong to the person / entities who accept these
-The Investment Center, and agrees and contributes to the Company, as specified and
-Investment center. You, personally and the Company, call the "Parties" and refer to the "Party".
+The TEBET DOO, and agrees and contributes to the Company, as specified and
+TEBET DOO. You, personally and the Company, call the "Parties" and refer to the "Party".
 ## The DoBETacceptBET platform
 doBETacceptBET is a decentralized platform for trading options (the "Trading Platform"). The purpose of the trading platform is to use force of the block chain.
 The trading platform of the options market is an alternative choice and the first fully-fledged trading system that allows buying and selling options based on blockchain technology, which offers a set of solutions for the largest segment of Trade in the Crypto.
