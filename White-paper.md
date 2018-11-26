@@ -575,7 +575,7 @@ We do not try to change the systems that have developed over the decades, we wan
 
 20. Unanticipated Risks: cryptographic tokens such as DCA are a new and untested technology. In addition to the risks set out in this Schedule 3, there are other risks associated with your acquisition, storage, transfer and use of DCA, including those that Company may not be able to anticipate. Such risks may further materialize as unanticipated variations or combinations.
 ## Conclusion
-The DoBETacceptBET Barrier Options were originally conceived as a simplified version of stock options and current barrier options, providing access to their use by traders who are non-professionals in the trade of classic exchange or barrier options. Our brokerage concept provides a trading platform with a unique potential, instead of being a closed-end crypto exchange, we give everyone a chance to use the potential of the trading platform to have their own earnings. DoBETacceptBET is open for all constructive proposals for the development of the trading platform.
+The STIGAMMA Barrier Options were originally conceived as a simplified version of stock options and current barrier options, providing access to their use by traders who are non-professionals in the trade of classic exchange or barrier options. Our brokerage concept provides a trading platform with a unique potential, instead of being a closed-end crypto exchange, we give everyone a chance to use the potential of the trading platform to have their own earnings. STIGAMMA is open for all constructive proposals for the development of the trading platform.
 ## References
 Additional sources of information
 
@@ -591,9 +591,9 @@ Additional sources of information
 
 [6] Optional calculator: https://doption.ru/
 
-[7] DoBETacceptBET strategies description https://vk.com/dobetvk
+[7] STIGAMMA strategies description https://vk.com/dobetvk
 
-[8] Smart contract DoBETacceptBEt: https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416
+[8] Smart contract STIGAMMA: https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416
 
 [9] Bitcoin white paper https://bitcoin.org/bitcoin.pdf
 
