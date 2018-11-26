@@ -2,7 +2,7 @@ Due to the fact that our service is not in any way the organizer of gambling, we
 ### STIGAMMA - the name of our project.
 
 Therefore, we changed the name in all documents.
-All commitments and offers made from the old name remain valid.
+All commitments and offers made from the old name DoBETacceptBET remain valid.
 > STIGAMMA wiki covering all things related to trading options
 
 This is a community-supported wiki that covers all types of information on the STIGAMMA trading platform for trading a new type of barrier options created by the STIGAMMA Foundation.
