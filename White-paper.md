@@ -1,7 +1,7 @@
 ## Decentralized exchange for options trading of a new type
 >Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and change the name of our project.
->### STIGAMMA - the name of our project.
-Therefore, we changed the name in all documents. All commitments and offers made from the old name DoBETacceptBET remain valid.
+>### **STIGAMMA - the name of our project.**
+>Therefore, we changed the name in all documents. All commitments and offers made from the old name DoBETacceptBET remain valid.
 > An introductory paper to STIGAMMA, introduced before launch, which is maintained.
 
 Options, at an early stage, were perceived as a radical development in finance, being the first example of trading promises / commitments for money. In the financial world, any commitment is worth the money. The main difficulty is how to guarantee their execution. With the arrival of stock exchanges, a controller / guarantor has appeared that controls the fulfillment by participants of their obligations. The higher the volume of options trading, the more reliable is the institution of guaranteed payments to all participants. Options have been transformed, and today - options pricing has a multidimensional nonlinearity.
