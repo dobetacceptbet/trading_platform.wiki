@@ -1,12 +1,12 @@
 # TERMS AND CONDITIONS RELATING TO TOKEN SALE DCA
 Last updated: 26 september 2018 
-> PLEASE READ THESE TERMS AND CONDITIONS (“T&Cs”) CAREFULLY. BY MAKING A CONTRIBUTION TO DOBETACCEPTBET FOR THE PURCHASE OF DoBETacceptBET TOKENS (“DCA”) DURING THE TOKEN SALE, YOU WILL BE BOUND BY THESE T&Cs AND ALL TERMS INCORPORATED HEREIN BY REFERENCE. BY ACCEPTING THESE T&CS, YOU WILL BE ENTERING INTO A BINDING AGREEMENT WITH TEBET DOO. THESE T&Cs CONTAIN PROVISIONS WHICH AFFECT YOUR LEGAL RIGHTS. NOTE THAT CLAUSE 19 CONTAINS A BINDING ARBITRATION CLAUSE. IF YOU DO NOT AGREE TO THESE T&Cs, DO NOT MAKE A CONTRIBUTION FOR THE PURCHASE OF DCA AND NAVIGATE AWAY FROM THE TOKEN SALE WEBSITE.
+> PLEASE READ THESE TERMS AND CONDITIONS (“T&Cs”) CAREFULLY. BY MAKING A CONTRIBUTION TO DOBETACCEPTBET FOR THE PURCHASE OF STIGAMMA TOKENS (“DCA token ERC20 Contract  0x386Faa4703a34a7Fdb19Bec2e14Fd427C9638416”) DURING THE TOKEN SALE, YOU WILL BE BOUND BY THESE T&Cs AND ALL TERMS INCORPORATED HEREIN BY REFERENCE. BY ACCEPTING THESE T&CS, YOU WILL BE ENTERING INTO A BINDING AGREEMENT WITH TEBET DOO. THESE T&Cs CONTAIN PROVISIONS WHICH AFFECT YOUR LEGAL RIGHTS. NOTE THAT CLAUSE 19 CONTAINS A BINDING ARBITRATION CLAUSE. IF YOU DO NOT AGREE TO THESE T&Cs, DO NOT MAKE A CONTRIBUTION FOR THE PURCHASE OF DCA AND NAVIGATE AWAY FROM THE TOKEN SALE WEBSITE.
 
 ## PROHIBITION ON US AND CHINESE CONTRIBUTORS
 Due to legal and regulatory uncertainty in the United States of America and China, citizens, residents and/or green card holders of and persons residing in the United States of America or China are prohibited from making contributions to TEBET DOO and participating in the Token Sale. Persons from the United States of America or China that participate in the Token Sale by providing false or inaccurate information about their citizenship, residency and/or nationality shall be in breach of these T&Cs and shall be required to indemnify Winding Tree Limited in respect of any damages and/or losses suffered due to this breach in accordance with the indemnification provisions set out in these T&Cs.
 ## TEBET DOO BEOGRAD-NOVI BEOGRAD 
 is a registered company in the REPUBLIC OF SERBIA with registration number 111054371
-and is the creator of his own proprietary token known as "DoBETacceptBET" ("DCA"),
+and is the creator of his own proprietary token known as "STIGAMMA" ("DCA token ERC20 Contract  0x386Faa4703a34a7Fdb19Bec2e14Fd427C9638416"),
 ("Company"), and references in these documents to "Company", "We", "Our" or "We" should be
 TEBET DOO and its legal successors in the interests and successors.
 References in these documents to the "Participant", "your" or "you" belong to the person / entities who accept these
