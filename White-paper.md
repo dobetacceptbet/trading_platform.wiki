@@ -28,7 +28,7 @@ We do not try to change the financial system, which took many years, we want to 
 * [THE RULE OF PARITY](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#the-rule-of-parity)
 * [MVP Trading platform STIGAMMA](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#mvp-trading-platform-dobetacceptbet)
   * [Optional calculator](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#optional-calculator)
-  * [Option strategies trading on the platform DoBETAcceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-strategies-trading-on-the-platform-dobetacceptbet)
+  * [Option strategies trading on the platform STIGAMMA](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-strategies-trading-on-the-platform-dobetacceptbet)
     * [1. Hedging line items.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-hedging-line-items)
     * [Option position with limited risks](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-position-with-limited-risks)
     * [Buying a straddle](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#buying-a-straddle)
