@@ -8,7 +8,7 @@
 * [Name your competitors](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#name-your-competitors)
 * [What are your advantages?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-your-advantages)
 * [Why is your product better?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#why-is-your-product-better)
-* [What is the barrier option DoBETacceptBET?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-barrier-option-dobetacceptbet)
+* [What is the barrier option STIGAMMA?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-barrier-option-dobetacceptbet)
 * [What are options UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-up)
 * [What are options DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-down)
 * [What is the Ratio?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-ratio)
