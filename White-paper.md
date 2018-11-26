@@ -1,5 +1,5 @@
 ## Decentralized exchange for options trading of a new type
-> An introductory paper to DoBETacceptBET, introduced before launch, which is maintained.
+> An introductory paper to STIGAMMA, introduced before launch, which is maintained.
 
 Options, at an early stage, were perceived as a radical development in finance, being the first example of trading promises / commitments for money. In the financial world, any commitment is worth the money. The main difficulty is how to guarantee their execution. With the arrival of stock exchanges, a controller / guarantor has appeared that controls the fulfillment by participants of their obligations. The higher the volume of options trading, the more reliable is the institution of guaranteed payments to all participants. Options have been transformed, and today - options pricing has a multidimensional nonlinearity.
 
@@ -12,7 +12,7 @@ We do not try to change the financial system, which took many years, we want to 
 * [Introduction to options and the existing concept](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#introduction-to-options-and-the-existing-concept)
   * [History](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#history)
   * [Solution](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#solution)
-* [Barrier Options DoBETacceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#barrier-options-dobetacceptbet)
+* [Barrier Options STIGAMMA](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#barrier-options-dobetacceptbet)
 * [Obligations and rights of the Buyer and the Seller of options](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#obligations-and-rights-of-the-buyer-and-the-seller-of-options)
 * [What is the difference between option UP and DOWN.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#what-is-the-difference-between-option-up-and-down)
 * [Basic concepts and calculation formulas](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#basic-concepts-and-calculation-formulas)
@@ -22,7 +22,7 @@ We do not try to change the financial system, which took many years, we want to 
   * [Ratio reflects](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#ratio-reflects-the-inverse-ratio-of-the-probability-of-an-event)
   * [Pricing of Ratio](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#pricing-of-ratio-according-to-black-scholes-model-opm)
 * [THE RULE OF PARITY](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#the-rule-of-parity)
-* [MVP Trading platform DoBETacceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#mvp-trading-platform-dobetacceptbet)
+* [MVP Trading platform STIGAMMA](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#mvp-trading-platform-dobetacceptbet)
   * [Optional calculator](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#optional-calculator)
   * [Option strategies trading on the platform DoBETAcceptBET](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#option-strategies-trading-on-the-platform-dobetacceptbet)
     * [1. Hedging line items.](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#1-hedging-line-items)
@@ -84,7 +84,7 @@ The guarantee security for each participant is clear, for the buyer it is the am
 
 Carrying out clearing through a smart contract, we guarantee payment to all bidders. It is the guarantee of payments that is the key to the liquidity of our Trading platform.
 Centralized software, the way is even a large option-crypto-exchange, can not guarantee payment to all participants, even with a guarantee fund.
-## Barrier Options DoBETacceptBET
+## Barrier Options STIGAMMA
 Barrier Options - are options, payments on which depend on the achievement of the price of the underlying asset that occurred during the existence of the option.
 
 A barrier option is a contract that gives the buyer:
@@ -101,7 +101,7 @@ The seller of the option, in the event of the fulfillment of the conditions of t
 More information about the expiration date.
 
 The expiration date is the day when the option conditions are fixed.
-Either the buyer of the option receives the amount spent on the purchase multiplied by the Ratio(if the price of the b / a closed above the strike price when buying the optionUP, or below the strike price optionDOWN), or the option buyer does not have the right to demand anything (the option burns out).
+Either the buyer of the option receives the amount spent on the purchase multiplied by the Ratio(if the price of the b / a closed above the strike price when buying the optionUP, or below the strike price option DOWN), or the option buyer does not have the right to demand anything (the option burns out).
 
 This is the most important and important feature of barrier options DoBETacceptBET.
 Every day, while BTCUSD stands still, the Ratio increases at the edges. And the closer to the expiration date, the higher the Ratio.
@@ -189,7 +189,7 @@ Position Profit / Loss on sold Option DOWN is absolutely identical to the purcha
 
 Use of the parity Rule by bidders
 The parity rule allows arbitrators to make a profit regardless of the outcome of events. Arbitration fills the market with liquidity. Thanks to the arbitrators, any participant will be able to enter the market, " giving the prize to the market"
-## MVP Trading platform DoBETacceptBET
+## MVP Trading platform STIGAMMA
 ### Optional calculator
 Optional calculator is available at [https://doption.ru/](https://doption.ru/).
 
@@ -209,7 +209,7 @@ Choice of the options can be carried out by sequentially selecting the desired.
 * Type (BUY/SELL)
 * Number
 The Ratio field is filled in automatically. If to insert its value the Ratio field, the calculations will use the Ratio option of the user. It is possible to add any number of new portfolios and positions in them, as well as to delete both individual components and portfolios as a whole. In addition, portfolios can be minimized and expanded. In the future you will be able to save portfolios, open saved, print them, as well as set the data refresh period and refresh the data manually. Schedules for the portfolio are based on the expiration time. You can now compare the portfolios for one underlying asset and to plot graphs in DCA.
-### Option strategies trading on the platform DoBETAcceptBET.
+### Option strategies trading on the platform STIGAMMA.
 The advantage of options is restricted loss. Lack of options is limited profit. The main use of Options is hedging of linear positions.
 ### 1. Hedging line items. 
 Situation: The trader bought a BTC/USD pair for the price of $ 7000 on the crypto currency. The trader bought Option DOWN with a strike 6000.
@@ -281,7 +281,7 @@ The platform consists of two components
 Clearing Center. Data processing center. The clearing center receives and processes the data received from the user's terminal (s).
 Terminal for users. The terminal accepts data entered by the participants and sends it to the clearing center. Receives data from the clearing center and passes it to users.
 ### 3. Brokerage on the platform
-FundDoBETacceptBET offers the possibility of cooperation with traders within the framework of broker relations on a mutually beneficial basis. FundDoBETacceptBET we provide the terminal to all willing users (brokers) satisfying the following conditions: the presence of the amount of DCA on the user's account is not less than the amount established by FundDoBETacceptBET.
+FundSTIGAMMA offers the possibility of cooperation with traders within the framework of broker relations on a mutually beneficial basis. FundSTIGAMMA we provide the terminal to all willing users (brokers) satisfying the following conditions: the presence of the amount of DCA on the user's account is not less than the amount established by FundDoBETacceptBET.
 ### a) Accounting for brokers
 The identification number of the broker is the number of the Ethereum purse, on which DCA coins are listed.
 ### b) Brokerage Terms and Conditions
@@ -306,7 +306,7 @@ Support on the platform works around the clock. Your request is sent to the mail
 ### j) API.
 In the next version of the platform, all the tools traded on the platform will be prescribed the API (application programming interface, application programming interface). Any participant will be able to write applications through the API, interacting with data from the platform.
 ### k) The responsibility of the parties to the brokerage;
-FundDoBETacceptBET is not responsible for the actions of the broker. The broker is not responsible for the actions of FundDoBETacceptBET.
+FundSTIGAMMA is not responsible for the actions of the broker. The broker is not responsible for the actions of FundSTIGAMMA.
 ### Participants of the trading platform have advantages:
 * guarantees of payment of a prize are provided by the rules prescribed in the smart contract and are protected from attempts to manipulate settlement terms from any of the participants, as well as third parties
 * all transactions are carried out exclusively in the crypto currency, which allows you to limit the impact of any national or international legislation on the activities of bidders
@@ -315,11 +315,11 @@ FundDoBETacceptBET is not responsible for the actions of the broker. The broker 
 * To insure their open positions on crypto-exchange exchanges without having a professional financial education
 * A participant can act as an insurance company, accepting a premium for the risk taken.
 ## Technical aspects of the Trading Platform
-Formation of an application on DoBETacceptBET platform
+Formation of an application on STIGAMMA platform
 
 Procedure for filing, registration and processing of applications for transactions
 
-Submission to the Trading system of applications for transactions is carried out by introducing the relevant Applications in the trading platform DoBETacceptBET. Applications are submitted through the web application in the browser during the Auction. Two Active requests are considered counter (one Active request is counter to the other Active request) if the following conditions are met for them at the same time:
+Submission to the Trading system of applications for transactions is carried out by introducing the relevant Applications in the trading platform STIGAMMA. Applications are submitted through the web application in the browser during the Auction. Two Active requests are considered counter (one Active request is counter to the other Active request) if the following conditions are met for them at the same time:
 * both Active applications are filed under the Option contract with the same code
 * one Active application is an application to purchase, and the other Active application is an application form for sale
 * Ratio of Active purchase requisition is greater than or equal to ratio of Active sales requisition
@@ -433,13 +433,13 @@ Token Holder: [0x7dbb125435e98518154804911a42d8f8771ca5cd](https://etherscan.io/
 ![diagramma](https://user-images.githubusercontent.com/36295395/45422310-86f09c80-b698-11e8-81a1-081587fceb34.jpg)
 
 At the time when the hold option expires in time, all non-purchased DCA tokens are returned to the contract holder.
-FundDoBETacceptBET within three days produces a new hold option with the following characteristics:
+FundSTIGAMMA within three days produces a new hold option with the following characteristics:
 * Quantity - all DCA tokens not purchased for burned hold option
 * Date of option opening - date of issue hold option
 * Date of option burning - 60 days after issue date
 * Strike Price - the strike price of the burned hold option plus the strike price of the next strike option divided by half.
 ## Assignment of hold options
-The purpose of the hold option program is to reward project participants for the promotion of the project (including the project team). FundDoBETacceptBET is not an advocate of rewarding DCA tokens. And there is an explanation for this. At a time when tokens are beginning to trade on the exchange it is tokens that are distributed as bounties or airdrop, the first enter the market, and usually affect the price, significantly reducing the price. The main damage is received by primary investors, who bought tokens at the ICO.
+The purpose of the hold option program is to reward project participants for the promotion of the project (including the project team). FundSTIGAMMA is not an advocate of rewarding DCA tokens. And there is an explanation for this. At a time when tokens are beginning to trade on the exchange it is tokens that are distributed as bounties or airdrop, the first enter the market, and usually affect the price, significantly reducing the price. The main damage is received by primary investors, who bought tokens at the ICO.
  
 Our task is to protect primary investors. Therefore, we issued a special token - hold option. This is a separate token on the Ethereum ERC20 platform, which has the following characteristics: Hold option gives the right to buy DCA coins at a price higher than the current price. For the strike price. Inside a smart contract, as many DCA coins are reserved as many hold options hold. The option has two dates.
 
@@ -467,9 +467,9 @@ Our priority task is to keep constant balance of supply and demand of DCA tokens
 
 The repayment is carried out from Holder DCA.
  
-The mechanism for redemption of the DCA token allows the Holder to introduce additional DCA tokens to the platform through the market maker and other programs aimed at maintaining liquidity on the DCA platform. Thus, introducing additional number of DCA coins into the DoBETacceptBET trading platform.
- We create a system of market entry of coins on the DoBETacceptBET platform, in which the creators of the DoBETacceptBET platform can not artificially influence the coin's value. The number of DCA coins will be regulated by the demand caused by the increase in the number of bidders on the DoBETacceptBET platform.
- At the time when the demand for the DoBETacceptBET platform decreases due to a decrease in the overall attractiveness of the world's crypto currency or other factors, FundDoBETacceptBET reserves the right to destroy surplus coins withdrawn through a fee for trading on the DoBETacceptBET platform or for a buy option. Coins reserved and not redeemed under the hold option will not be burned. The mechanism for the further distribution of the non-purchased coin hold option is described in the chapter "DCA Tokens".
+The mechanism for redemption of the DCA token allows the Holder to introduce additional DCA tokens to the platform through the market maker and other programs aimed at maintaining liquidity on the DCA platform. Thus, introducing additional number of DCA coins into the STIGAMMA trading platform.
+ We create a system of market entry of coins on the STIGAMMA platform, in which the creators of the DoBETacceptBET platform can not artificially influence the coin's value. The number of DCA coins will be regulated by the demand caused by the increase in the number of bidders on the DoBETacceptBET platform.
+ At the time when the demand for the DoBETacceptBET platform decreases due to a decrease in the overall attractiveness of the world's crypto currency or other factors, FundSTIGAMMA reserves the right to destroy surplus coins withdrawn through a fee for trading on the STIGAMMA platform or for a buy option. Coins reserved and not redeemed under the hold option will not be burned. The mechanism for the further distribution of the non-purchased coin hold option is described in the chapter "DCA Tokens".
 ## ICO
 For the ICO, 10,000,000 DCA tokens were reserved. ICO started from 08:00:00 UTC on 22/01/2018. and ended 08:00:00 on 01/01/2018.
 The period of the ICO is from 08:00:00 UTC on 22/01/2018. until 08:00:00 UTC on 01/07/2018. price 0.000027ETH
@@ -492,7 +492,7 @@ A team of professional traders who manage the financial markets. We are sometime
 ### CEO:  Dmitry Shikhalev
 Bitcoin enthusiast – option trader of the Moscow stock exchange since 2009
 
-Dmitry is a structural specialist in the exchange of options; He heard about Bitcoin for the first time in the winter of 2013 and was immediately hooked. He started buying some bitcoin and trading them on several exchanges. Not much later in early 2017, the idea arose to create a platform for trading in futures and options with crypto-currencies. But he understood that crypto-currencies give the opportunity to introduce changed forms of options. He met Igor (see below), and immediately realized that it was technically possible to create a new barrier type option. This turned into a project called DoBETacceptBET.
+Dmitry is a structural specialist in the exchange of options; He heard about Bitcoin for the first time in the winter of 2013 and was immediately hooked. He started buying some bitcoin and trading them on several exchanges. Not much later in early 2017, the idea arose to create a platform for trading in futures and options with crypto-currencies. But he understood that crypto-currencies give the opportunity to introduce changed forms of options. He met Igor (see below), and immediately realized that it was technically possible to create a new barrier type option. This turned into a project called STIGAMMA.
 
 > Dmitry: "The market needs a new option, without a variation margin and with a permanent guarantee. Maximum protection of the interests of bidders "
 
@@ -501,7 +501,7 @@ Dmitry is a structural specialist in the exchange of options; He heard about Bit
 ### Lead Developer:  Igor Titov
 Programmer - Cryptographic enthusiast
 
-Igor challenges complex tasks and has already gotten worked out the most complicated programs based on neural networks before he was dragged into the DoBETacceptBET project. It is entirely devoted to the development of the DoBETacceptBET Trading platform.
+Igor challenges complex tasks and has already gotten worked out the most complicated programs based on neural networks before he was dragged into the STIGAMMA project. It is entirely devoted to the development of the STIGAMMA Trading platform.
 
 > Igor: "Cryptography and, in particular, cryptoconversion, are increasingly promoting modern world progress. Crypto enthusiasts are changing the history of the derivatives market. "
 
@@ -510,14 +510,14 @@ Igor challenges complex tasks and has already gotten worked out the most complic
 ### CMO:  Alexey Tarabanov
 CryptoEnthusiast - Crypto trader
 
-He was interested in Bitcoin in 2016, and soon after that he started trading on crypto currency exchanges. While many of his friends, trading on classic exchanges, Alexey daily traded crypto-currencies in early 2017. Mainly the market and arbitration. At the same time he taught the course of trading in crypto currency. As an experienced crypto trader, Alexey is closely connected with the development of the trading platform. In 2017, he joined the DoBETakseptBET.
+He was interested in Bitcoin in 2016, and soon after that he started trading on crypto currency exchanges. While many of his friends, trading on classic exchanges, Alexey daily traded crypto-currencies in early 2017. Mainly the market and arbitration. At the same time he taught the course of trading in crypto currency. As an experienced crypto trader, Alexey is closely connected with the development of the trading platform. In 2017, he joined the STIGAMMA.
 
 > Alexey: "I really like to work on this project, we do everything differently compared to other exchanges, and it's really interesting to see how this will evolve, I can not wait to see how the trading platform will work!" We propose a new financial tool to the entire community of bitcoin traders around the world "
 
 ![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/45427753-557fcd00-b6a8-11e8-9af5-47a3da4adee5.png)
 
 ### CTO:  Ilya Varchuk
-Student mathematician
+Mathematician
 
 Ilya studies mathematics, programming at the Faculty of Mathematics and Informatics. He learned the programming language Go! especially for the DoBETacceptBET project and mastered it within a week. It is also important that in 2015, in Montenegro, at the symposium [NEC2015](http://indico-new.jinr.ru/conferenceDisplay.py?confId=60), he took the first place in the presentation of works, for which he was marked on the portal [Pride of Russia](http://priderussia.ru/nauka/iljya-vorchuk-predstavil-unikalnyj-metod-diagnostiki-serdechnoj-aritmii).
 > Ilya: "I'm writing under Android and Java, also in HTML / CSS / PHP and a little bit in web design, a big project is always interesting. I think that the crypto industry is the future!"
