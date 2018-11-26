@@ -1,7 +1,7 @@
 ## Decentralized exchange for options trading of a new type
 >Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and change the name of our project.
 >### **STIGAMMA - the name of our project.**
->Therefore, we changed the name in all documents. All commitments and offers made from the old name DoBETacceptBET remain valid.
+>Therefore, we changed the name in all documents. All commitments and offers made from the old name STIGAMMA remain valid.
 
 > An introductory paper to STIGAMMA, introduced before launch, which is maintained.
 
