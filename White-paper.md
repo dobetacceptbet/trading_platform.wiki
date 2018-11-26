@@ -8,7 +8,7 @@
 Options, at an early stage, were perceived as a radical development in finance, being the first example of trading promises / commitments for money. In the financial world, any commitment is worth the money. The main difficulty is how to guarantee their execution. With the arrival of stock exchanges, a controller / guarantor has appeared that controls the fulfillment by participants of their obligations. The higher the volume of options trading, the more reliable is the institution of guaranteed payments to all participants. Options have been transformed, and today - options pricing has a multidimensional nonlinearity.
 
 Crypto currency options exist and are also exposed to the risk of "non-payment under existing obligations".
-What DoBETacceptBET intends to provide is an option of a new kind, a changed stock option on its basis structure and with a guarantee of payments to its owner so that the conclusion of the contract occurs through a decentralized trading platform.
+What STIGAMMA intends to provide is an option of a new kind, a changed stock option on its basis structure and with a guarantee of payments to its owner so that the conclusion of the contract occurs through a decentralized trading platform.
 
 We do not try to change the financial system, which took many years, we want to supplement it. With the advent of blocking technology and the ability to write tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. By introducing elements of simplifying obligations trade and decentralization, that is, simplifying the option itself and withdrawing the bidder from under a single central control. Closing the interests of players on each other on the principle "Nobody trusts anyone."
 
@@ -153,7 +153,7 @@ At the time of expiration, the buyer of the option will lose the amount that he 
 ### Options out of money Out-of-the-Money (OTM) - which can not be expired with a profit.
 The so-called because the strike price is higher for Option UP and lower for Option DOWN. At the time of expiration, the buyer of the option will lose the amount that he paid. If at the moment the price of the b / a is lower (for Option UP) of the current strike price, then you are hoping for a sharp increase, you are paying an amount with an increased Ratio coefficient for this hope, in case of an increase in the b / a you can get an increased profit.
 ### Ratio reflects the inverse ratio of the probability of an event.
-The settlement value determined by the Exchange on the basis of the price and volatility of the b / a Option during the Trades. The procedure for calculating the Ratio Ratio is approved by the Fund DoBETacceptBET and published on the DoBETacceptBEt website;
+The settlement value determined by the Exchange on the basis of the price and volatility of the b / a Option during the Trades. The procedure for calculating the Ratio Ratio is approved by the Fund STIGAMMA and published on the STIGAMMA website;
 
 ### Pricing of Ratio according to Black-Scholes Model (OPM)
 1.Implying the volatility of the bid (implied volatility of the underlying asset of the option, for the relevant bid) is determined based on the bid price in accordance with the black-Scholes model for European options in pairs with a zero interest rate, taking into account the assumption that the movement of prices in the market of the underlying asset is determined by a stochastic process based on the normal distribution function N(x) with
