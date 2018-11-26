@@ -373,7 +373,7 @@ The trading platform provides trading Participants with the opportunity to withd
 The condition of the transaction is the presence of counter-Active orders, which are respectively the best Bid for the purchase and the best Bid for the sale. When making a transaction on the basis of counter-Active applications ratio Ratio Ratio ratio is considered to be equal Ratio specified in the counter Active application announced earlier, and the number of Option contracts is considered to be less than the number of offers contained in counter Active applications.
 When making a transaction on the basis of one Active application Ratio is considered to be equal to Ratio specified in the Active application, and the number of Option contracts is considered to be less than the number specified in the Active application.
 
-All transactions made at the Auction shall be deemed entered in the place of registration of the Fund DoBETacceptBET.
+All transactions made at the Auction shall be deemed entered in the place of registration of the Fund STIGAMMA.
 All transactions made during the Trading day are registered by the platform in the contract Register. The contract register contains the following information:
 * identification numbers of Applications on the basis of which the transaction was made
 * identification number of the transaction
