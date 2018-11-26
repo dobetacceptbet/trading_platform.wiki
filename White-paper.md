@@ -285,7 +285,7 @@ The platform consists of two components
 Clearing Center. Data processing center. The clearing center receives and processes the data received from the user's terminal (s).
 Terminal for users. The terminal accepts data entered by the participants and sends it to the clearing center. Receives data from the clearing center and passes it to users.
 ### 3. Brokerage on the platform
-FundSTIGAMMA offers the possibility of cooperation with traders within the framework of broker relations on a mutually beneficial basis. FundSTIGAMMA we provide the terminal to all willing users (brokers) satisfying the following conditions: the presence of the amount of DCA on the user's account is not less than the amount established by FundDoBETacceptBET.
+FundSTIGAMMA offers the possibility of cooperation with traders within the framework of broker relations on a mutually beneficial basis. FundSTIGAMMA we provide the terminal to all willing users (brokers) satisfying the following conditions: the presence of the amount of DCA on the user's account is not less than the amount established by FundSTIGAMMA.
 ### a) Accounting for brokers
 The identification number of the broker is the number of the Ethereum purse, on which DCA coins are listed.
 ### b) Brokerage Terms and Conditions
@@ -298,7 +298,7 @@ The broker's terminal has its own administration system. Custom settings relate 
 * Take-profit and stop-limit;
 * Take-profit and stop-limit on the execution of the application.
 ### d) Platform Commission
-By default, the terminal includes a platform commission, in the amount set by FundDoBETacceptBET
+By default, the terminal includes a platform commission, in the amount set by FundSTIGAMMA
 ### e) Referral brokers program
 A system of referrals is built into the broker's terminal. Allows the broker to attract referrals by setting a percentage of the reward and / or additional conditions. The broker himself chooses referrals and working conditions with them.
 ### g) Analytics
@@ -466,14 +466,14 @@ Goals of the tokens hold option:
 * Hold option can be bought on a separate tab in the personal cabinet of the owner of DCA tokens. The price will be calculated daily. The calculation is based on the formula of Black Scholes*****(more in the chapter "References").
 We do not limit the trading of hold option outside our trading platform.
 ## Enter DCA coins on the Trading platform through hold options
-Our priority task is to keep constant balance of supply and demand of DCA tokens on the DoBETacceptBET trading platform. At our disposal is information on the number of events involved. At the initial stage, for each event we pledge no less than 10,000 DCA for the participants and at least 20,000 DCA for the market maker program. The number of events in the initial stage is not less than 500.
- The required amount of DCA in the initial stage is 30000 * 500 = 15000000 DCA For the initial stage, the Fund DoBETacceptBET has reserved 10mln. DCA. The remaining coins will be transferred to the reserve under the hold option. And hold options will be given to the team and distributed for reward to the project participants. In the initial stage of trading on the DoBETacceptBET platform, the number of events and the number of participants will increase, increasing the need for buying a DCA coin. As soon as all 10mln. DCA will switch to the use of participants, the market will generate a deficit of DCA tokens. The deficit will push the price of DCA tokens up. As soon as the price reaches the strike option and will be higher than the strike price, the hold option has a surplus. Having the right to buy DCA tokens below the current price, the owner of hold option will use it and thereby equalize the price of DCA near the strike price.
+Our priority task is to keep constant balance of supply and demand of DCA tokens on the STIGAMMA trading platform. At our disposal is information on the number of events involved. At the initial stage, for each event we pledge no less than 10,000 DCA for the participants and at least 20,000 DCA for the market maker program. The number of events in the initial stage is not less than 500.
+ The required amount of DCA in the initial stage is 30000 * 500 = 15000000 DCA For the initial stage, the Fund STIGAMMA has reserved 10mln. DCA. The remaining coins will be transferred to the reserve under the hold option. And hold options will be given to the team and distributed for reward to the project participants. In the initial stage of trading on the STIGAMMA platform, the number of events and the number of participants will increase, increasing the need for buying a DCA coin. As soon as all 10mln. DCA will switch to the use of participants, the market will generate a deficit of DCA tokens. The deficit will push the price of DCA tokens up. As soon as the price reaches the strike option and will be higher than the strike price, the hold option has a surplus. Having the right to buy DCA tokens below the current price, the owner of hold option will use it and thereby equalize the price of DCA near the strike price.
 
 The repayment is carried out from Holder DCA.
  
 The mechanism for redemption of the DCA token allows the Holder to introduce additional DCA tokens to the platform through the market maker and other programs aimed at maintaining liquidity on the DCA platform. Thus, introducing additional number of DCA coins into the STIGAMMA trading platform.
- We create a system of market entry of coins on the STIGAMMA platform, in which the creators of the DoBETacceptBET platform can not artificially influence the coin's value. The number of DCA coins will be regulated by the demand caused by the increase in the number of bidders on the DoBETacceptBET platform.
- At the time when the demand for the DoBETacceptBET platform decreases due to a decrease in the overall attractiveness of the world's crypto currency or other factors, FundSTIGAMMA reserves the right to destroy surplus coins withdrawn through a fee for trading on the STIGAMMA platform or for a buy option. Coins reserved and not redeemed under the hold option will not be burned. The mechanism for the further distribution of the non-purchased coin hold option is described in the chapter "DCA Tokens".
+ We create a system of market entry of coins on the STIGAMMA platform, in which the creators of the DoBETacceptBET platform can not artificially influence the coin's value. The number of DCA coins will be regulated by the demand caused by the increase in the number of bidders on the STIGAMMA platform.
+ At the time when the demand for the STIGAMMA platform decreases due to a decrease in the overall attractiveness of the world's crypto currency or other factors, FundSTIGAMMA reserves the right to destroy surplus coins withdrawn through a fee for trading on the STIGAMMA platform or for a buy option. Coins reserved and not redeemed under the hold option will not be burned. The mechanism for the further distribution of the non-purchased coin hold option is described in the chapter "DCA Tokens".
 ## ICO
 For the ICO, 10,000,000 DCA tokens were reserved. ICO started from 08:00:00 UTC on 22/01/2018. and ended 08:00:00 on 01/01/2018.
 The period of the ICO is from 08:00:00 UTC on 22/01/2018. until 08:00:00 UTC on 01/07/2018. price 0.000027ETH
