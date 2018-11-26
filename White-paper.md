@@ -107,7 +107,7 @@ More information about the expiration date.
 The expiration date is the day when the option conditions are fixed.
 Either the buyer of the option receives the amount spent on the purchase multiplied by the Ratio(if the price of the b / a closed above the strike price when buying the optionUP, or below the strike price option DOWN), or the option buyer does not have the right to demand anything (the option burns out).
 
-This is the most important and important feature of barrier options DoBETacceptBET.
+This is the most important and important feature of barrier options STIGAMMA.
 Every day, while BTCUSD stands still, the Ratio increases at the edges. And the closer to the expiration date, the higher the Ratio.
 
 Options are traded with weekly, monthly, annual and more expiration dates.
