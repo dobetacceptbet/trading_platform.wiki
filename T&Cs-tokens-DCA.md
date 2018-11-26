@@ -12,14 +12,14 @@ TEBET DOO and its legal successors in the interests and successors.
 References in these documents to the "Participant", "your" or "you" belong to the person / entities who accept these
 The TEBET DOO, and agrees and contributes to the Company, as specified and
 TEBET DOO. You, personally and the Company, call the "Parties" and refer to the "Party".
-## The DoBETacceptBET platform
+## The STIGAMMA platform
 doBETacceptBET is a decentralized platform for trading options (the "Trading Platform"). The purpose of the trading platform is to use force of the block chain.
 The trading platform of the options market is an alternative choice and the first fully-fledged trading system that allows buying and selling options based on blockchain technology, which offers a set of solutions for the largest segment of Trade in the Crypto.
 A more detailed description of the trading platform can be found in:
-* on the site [https://dobetacceptbet.com](https://dobetacceptbet.com);
+* on the site [https://stigamma.com](https://dobetacceptbet.com);
 * a technical document (a copy of which can be found at: [White Paper](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper); and
-* FAQ on doBETacceptBET (copy of which is located at: [F.A.Q.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)))
-The information contained in the Technical Paper and on the doBETacceptBET website is descriptive, not mandatory.
+* FAQ on STIGAMMA (copy of which is located at: [F.A.Q.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)))
+The information contained in the Technical Paper and on the STIGAMMA website is descriptive, not mandatory.
 If you have any questions about these questions and answers, please contact us at support@dobet.info
 
 ## Content
@@ -59,7 +59,7 @@ If you have any questions about these questions and answers, please contact us a
 ## 2. Contribution Period
 * 2.1 Contributions may be made during a defined period of time (“Contribution Period”). The Contribution Period shall commence on 08:00:00 UTC 22.01.2018 to 08:00:00 UTC 01.01.2019;
 or (ii) such other time as Company posts a notice of conclusion of the Token Sale on DoBETacceptBETwebsite (the “Completion Conditions”).
-* 2.2 Contributor shall be required to check the doBETacceptBET website in order to ensure that any contribution is made prior to the conclusion of the Contribution Period. Contributors who send their contribution following the conclusion of the Contribution Period as notified by Company under this clause 2, risk losing their entire contribution and we shall not be responsible or liable for recovering or returning any such contributions to the Contributor nor shall we be responsible or liable for any losses incurred by the Contributor in this respect.
+* 2.2 Contributor shall be required to check the STIGAMMA website in order to ensure that any contribution is made prior to the conclusion of the Contribution Period. Contributors who send their contribution following the conclusion of the Contribution Period as notified by Company under this clause 2, risk losing their entire contribution and we shall not be responsible or liable for recovering or returning any such contributions to the Contributor nor shall we be responsible or liable for any losses incurred by the Contributor in this respect.
 ## 3. Creating and issuing DCA through Smart Contract
 * 3.1 The company has deployed a system of intellectual contracts ("Smart Contract System") on the Ethereum block chain for the purposes of creating a DCA and issuing such a DCA to the participant's Etherarium purse. The DCA must be based on the ERC20 marker standard and must have the functionality specified in Appendix 1.
 * 3.2. The Smart Contract System should be available to receive contributions during the deposit period.
