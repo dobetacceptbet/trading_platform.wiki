@@ -5,8 +5,8 @@ Old name - DoBETacceptBET
 New name - STIGAMMA
 
 We continue to implement everything that was stated earlier. And this will not affect our work.
-We assure all DCA tokens holders that DCA will be the local currency of the STIGAMMA trading platform.
-We do this for the opportunity to scale our project. and thank you for being with us.
+We assure all DCA tokens holders that DCA is the domestic currency of the STIGAMMA options trading platform.
+We do this for the opportunity to scale our project, and are grateful that you are with us.
 
 CEO STIGAMMA
 
