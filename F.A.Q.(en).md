@@ -98,7 +98,7 @@ At the initial stage, FundSTIGAMMA will keep bids for the sale of options in an 
 
 In the future, other participants will be selling the marshalling options.
 ## If I lost two-factor authentication (2FA), how can I access my account?
-Send an email to support@dobet.info, and we will begin the procedure.
+Send an email to support@stigamma.com, and we will begin the procedure.
 ## Is trading open 24 hours a day and 7 days a week?
 Yes. Options trading will occur on 24/7. So, as part of the information is processed on the servers, we do not exclude short-term failures in the work, and the work will be stopped during the system update.
 ## If I want to delete my account, can I do this?
