@@ -16,11 +16,11 @@ TEBET DOO. You, personally and the Company, call the "Parties" and refer to the 
 STIGAMMA is a decentralized platform for trading options (the "Trading Platform"). The purpose of the trading platform is to use force of the block chain.
 The trading platform of the options market is an alternative choice and the first fully-fledged trading system that allows buying and selling options based on blockchain technology, which offers a set of solutions for the largest segment of Trade in the Crypto.
 A more detailed description of the trading platform can be found in:
-* on the site [https://stigamma.com](https://dobetacceptbet.com);
+* on the site [https://stigamma.com](https://stigamma.com);
 * a technical document (a copy of which can be found at: [White Paper](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper); and
 * FAQ on STIGAMMA (copy of which is located at: [F.A.Q.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)))
 The information contained in the Technical Paper and on the STIGAMMA website is descriptive, not mandatory.
-If you have any questions about these questions and answers, please contact us at support@dobet.info
+If you have any questions about these questions and answers, please contact us at support@stigamma.com
 
 ## Content
 * [1. Scope of T&Cs](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA#1-scope-of-tcs)
