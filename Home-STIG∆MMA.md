@@ -1,3 +1,4 @@
+![logopng](https://user-images.githubusercontent.com/36295395/50108286-e507bf80-0245-11e9-8e50-3505593f3a36.png)
 Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))
 ### **STIGAMMA - the name of our project.**
 Therefore, we changed the name in all documents. All commitments and offers made from the old name DoBETacceptBET remain valid.
