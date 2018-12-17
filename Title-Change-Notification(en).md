@@ -1,4 +1,5 @@
 26.11.2018г.
+
 DoBETacceptBET notifies you that due to the fact that our project is not aimed at organizing gambling and we are not an organizer of gambling, It was decided to change the name of the project.
 
 Old name - DoBETacceptBET
