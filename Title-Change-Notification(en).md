@@ -15,5 +15,9 @@ CEO STIGAMMA
 Shikhalev Dmitry
 
 Post in social networks:
-https://www.facebook.com/groups/stigamma/permalink/218045009108048/
-https://vk.com/dobetvk
+
+[https://www.facebook.com/groups/stigamma/permalink/218045009108048/](https://www.facebook.com/groups/stigamma/permalink/218045009108048/)
+
+[https://vk.com/dobetvk](https://vk.com/dobetvk)
+
+[https://www.reddit.com/user/doBETacceptBET/comments/a7nk3l/attention_rebranding/?utm_content=post&utm_medium=twitter&utm_source=share&utm_name=submit&utm_term=t3_a7nk3l](https://www.reddit.com/user/doBETacceptBET/comments/a7nk3l/attention_rebranding/?utm_content=post&utm_medium=twitter&utm_source=share&utm_name=submit&utm_term=t3_a7nk3l)
