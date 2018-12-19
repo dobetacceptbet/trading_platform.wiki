@@ -529,12 +529,14 @@ Ilya studies mathematics, programming at the Faculty of Mathematics and Informat
 
 We do not try to change the systems that have developed over the decades, we want to supplement them. With the advent of blocking technology and the ability to write tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. Adding elements of decentralization and withdrawal of the bidder from under the central administration. Closing the interests of players on each other on the principle "Nobody trusts anyone."
 ## Current development and roadmap
-* October 2017 the development of a trading platform with the circulation of internal crypto currency
-* January 2018 release of the token ERC 20 DCA
-* January 2018 - June 2018: ICO doBETacceptBET
-* February 2018 - launch of a marketing campaign
-* August 2018 - October 2018: test launch of the trading platform with circulation of the domestic currency DCA
-* Q1 2019: Completion of testing of a decentralized trading platform
+* October 2017 the beginning of the development of a trading platform with the circulation of internal cryptocurrency
+* January 2018 ERC 20 DCA token release
+* January 2018 - June 2018 .: ICO doBETacceptBET
+* February 2018 - launch marketing campaign
+* November 2018 - rebranding. Changing the name of the project DoBEtacceptBET to STIGAMMA
+* December 2018 - launch of the demo version of the trading platform
+* Q4 2018 - development of a trading platform with circulation of local currency DCA
+* Q1 2019: completion of testing of the options trading platform
 ## RISK FACTORS 
 
 1. Risk of software weaknesses: because DCA, the Smart Contract System and the Trading Platform are based on the Ethereum protocol, any malfunction, breakdown or abandonment of the Ethereum protocol may have a material adverse effect on DCA, the Smart Contract System and/or the Trading Platform. Moreover, advances in cryptography, or technical advances such as the development of quantum computing, could present risks to the DCA (including the utility of DCA for obtaining services), the Smart Contract System and/or the Trading Platform, by rendering ineffective the cryptographic consensus mechanism that underpins the Ethereum protocol. The Smart Contract System concept, the underlying software application and software platform (i.e. the Ethereum blockchain) is still in an early development stage and unproven. There is no warranty or assurance that the process for creating DCA will be uninterrupted or error-free and why there is an inherent risk that the software could contain defects, weaknesses, vulnerabilities, viruses or bugs causing, inter alia, the complete loss of contributions and/or DCA.
