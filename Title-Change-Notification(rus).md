@@ -16,6 +16,8 @@ DoBETacceptBET уведомляет Вас, что в связи с тем, чт
 
 Ссылки в социальных сетях:
 
+[https://twitter.com/stigamma/status/1070552814588452864](https://twitter.com/stigamma/status/1070552814588452864)
+
 [https://www.facebook.com/groups/stigamma/permalink/218045009108048/](https://www.facebook.com/groups/stigamma/permalink/218045009108048/)
 
 [https://vk.com/dobetvk](https://vk.com/dobetvk)
