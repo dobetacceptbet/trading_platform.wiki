@@ -13,3 +13,7 @@ We do this for the opportunity to scale our project, and are grateful that you a
 CEO STIGAMMA
 
 Shikhalev Dmitry
+
+Post in social networks:
+https://www.facebook.com/groups/stigamma/permalink/218045009108048/
+https://vk.com/dobetvk
