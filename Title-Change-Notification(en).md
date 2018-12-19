@@ -14,6 +14,8 @@ CEO STIGAMMA
 
 Shikhalev Dmitry
 
+
+
 Post in social networks:
 
 [https://www.facebook.com/groups/stigamma/permalink/218045009108048/](https://www.facebook.com/groups/stigamma/permalink/218045009108048/)
