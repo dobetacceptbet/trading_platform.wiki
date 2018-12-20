@@ -215,8 +215,8 @@ https://iccwbo.org/dispute-resolution-services/arbitration/rules-of-arbitration.
 * 20.8. The parties unreservedly agree that the courts of the Russian Federation have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with these TK and their subject or entity (including non-contractual disputes and claims).
 # SCHEDULE 1
 ## INTENDED FUNCTIONALITY OF DCA ON TRADING PLATFORM
-The DoBETacceptBET tokens (“DCA”) are utility tokens to be used on the Trading Platform. DCA are not securities.
-DCA are not intended for speculative investment. DoBETacceptBET makes no promises of future performance or future value of DCA. Holding DCA is in no way the equivalent of holding a share in the Company: it does not allow the token holder to participate in Company decision making, profits, revenue share, or otherwise, and DCA or holders of DCA (“DCA Tokenholders”) have no rights in the Company, implied or otherwise.
+The STIGAMMA tokens (“DCA”) are utility tokens to be used on the Trading Platform. DCA are not securities.
+DCA are not intended for speculative investment. STIGAMMA makes no promises of future performance or future value of DCA. Holding DCA is in no way the equivalent of holding a share in the Company: it does not allow the token holder to participate in Company decision making, profits, revenue share, or otherwise, and DCA or holders of DCA (“DCA Tokenholders”) have no rights in the Company, implied or otherwise.
 
 Importantly, DCA Tokenholders should have no expectation of profiting from their purchase of DCA. DCA are sold as a functional good and all proceeds received by the Company in connection with the operation of its business, including without limitation developing and deploying the Trading Platform, as well as all proceeds received by the Company in connection with the sale of DCA may be spent freely by Company, absent any conditions or restrictions.
 
