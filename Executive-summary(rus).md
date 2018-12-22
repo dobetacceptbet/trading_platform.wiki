@@ -45,7 +45,7 @@
 Продавец опциона Вам выплатит деньги если Вы выиграете или попадете в неприятность!
 
 
-![shapka](https://user-images.githubusercontent.com/36295395/50374836-53150380-0605-11e9-9b95-fff51fa2e1a8.jpg)
+![shapka1](https://user-images.githubusercontent.com/36295395/50374926-59f04600-0606-11e9-9403-a6de0a5a1437.jpg)
 
 ## Vision
 Торговать Биткоином можно несколькими способами:
