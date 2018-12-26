@@ -399,7 +399,7 @@ STIGAMMA опционы ограничили прибыль трейдеру к�
 Аналитика проведена [Alex Kazakov](https://www.facebook.com/kazaligor?__tn__=%2CdC-R-R&eid=ARC6dpuZq-QzLg2Ew6MpLTWkit22K_EleVxvwT3UO7H5dmdG6NCTnO3RlnJ2176ytSNc0DbVbsWmDc35&hc_ref=ARRq5qaExW7MenKbcgTMZulSueD4db1alMpaADfye1NjoVBKtsMxnXp3rt9mOURE4JA&fref=nf) данные аналитики [здесь](https://drive.google.com/file/d/1CcsJe0o-tP98-PsZ-BWdNBDiSLexTk08/view). Целевая аудитория торговой платформы это криптовалютные трейдеры.
 ![auditoria](https://user-images.githubusercontent.com/36295395/50449030-afde2a00-0935-11e9-8d28-dcc35f0d9135.jpg)
 
-Согласно аналитике: 
+Согласно аналитике([источник](https://bitinfocharts.com/top-100-richest-bitcoin-addresses.html)): 
 * Пользователей: 23,93 миллиона. 
 * Активных пользователей: 4,91 миллиона человек.
 * Средний оборот на пользователя: 1138$
