@@ -442,6 +442,7 @@ STIGAMMA опционы ограничили прибыль трейдеру к�
 ### Медийные рекламные сети, для платной рекламы.
 PopAds.net, Adf.ly, ClixSense, A-ADS, Infolinks, widerplanet.com, criteo.com, google display network(huobi-75%), adbtc.top
 ### Социальные сети(по приоритетам).
+![smm](https://user-images.githubusercontent.com/36295395/50475244-15352800-09d5-11e9-8803-594b17f64940.jpg)
 Youtube(50% трафика), Facebook(20% трафика), Twitter (10% трафика), Vkontakte (10% трафика), Weibo, 4chan, Reddit, Rocket? WatsappWebap(10% трафика).
 ### Реферальные программы
 coinmarketcap.com, feixiaohao.com, start.me, coingeko.com, coinsutra, githab, adbtc.top, coincodex.com, worldcoinindex.com
