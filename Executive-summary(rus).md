@@ -439,7 +439,7 @@ Youtube(50% трафика), Facebook(20% трафика), Twitter (10% траф
 PopAds.net, Adf.ly, ClixSense, A-ADS, Infolinks, widerplanet.com, criteo.com, google display network(huobi-75%), adbtc.top.
 ### Реферальные программы.
 coinmarketcap.com, feixiaohao.com, start.me, coingeko.com, coinsutra, githab, adbtc.top, coincodex.com, worldcoinindex.com
-### Маркетинговая компания. 
+### Наши шаги по продвижению. 
 * Соревнования трейдеров за огромные! призы в криптовалюте;
 * Комиссии по рефералке выше рынка! С целью превратить пользователей в Брокеров;
 * Освещение возможности платформы, через видео-контент. Краткие гайды по работе с биржей. Примеры того, как с помощью имеющихся инструментов получить результат в +%%. ;
