@@ -642,9 +642,9 @@ STIGAMMA options были первоначально задуманы как у�
 
 [6] Опционный калькулятор: https://doption.ru/
 
-[7] Описание стратегий DoBETacceptBET https://vk.com/dobetvk
+[7] Описание стратегий STIGAMMA https://vk.com/dobetvk
 
-[8] Смарт контракт DoBETacceptBEt: https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416
+[8] Смарт контракт DCA(DoBETacceptBEt): https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416
 
 [9] Bitcoin white paper https://bitcoin.org/bitcoin.pdf
 
