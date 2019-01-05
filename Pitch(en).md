@@ -38,53 +38,60 @@ If in his trade a trader makes a forecast the basis of the result - he often los
 ### 1. BINARY OPTIONS are a gamble!
 The name may be different, but the principle is always the same: You always get less money than you risk.
 
+![binarka_enpng](https://user-images.githubusercontent.com/36295395/50727710-ca7f8280-112f-11e9-82b7-4f4fe32406f3.png)
 
+**Never! In no case do not trade binary options. Their principle is to take all the money from you.**
 
-Never! In no case do not trade binary options. Their principle is to take all the money from you.
-Remember! Playing for a long time will always lose. Expectation is against you.
+**Remember! Playing for a long time will always lose. Expectation is against you.**
 
-2. STOP-LOSS.
-Stop order is an application with a loss fixation. Why can't a trader trading futures make stable earnings? - This is the use of STOP-LOSS. 
-Vulnerable to loss traders who expose short, and even worse, long stop-loss.
+### 2. STOP-LOSS.
+Stop order is an application with a loss fixation. Why can't a trader trading futures make stable earnings? - This is the use of STOP-LOSS. Vulnerable to loss traders who expose short, and even worse, long stop-loss.
 
-Trader! When trading futures, never spend the whole amount of money that you have. 
-Enter a small part of the deposit, never use Stop Loss. Stop loss is a deal at a loss.
+![stoploss_enpng](https://user-images.githubusercontent.com/36295395/50727720-f0a52280-112f-11e9-87f2-b55586a091b8.png)
 
-3. USE OPTIONS FOR MULTIPLICATION AND INSURANCE DEPOSIT.
-The STIGAMMA option is a kind of game to raise or lower the fixed price of Bitcoin. Profit ratio is ALWAYS! more than 1. 
-If the probability is 50/50, then the profit ratio is 2.
+**Trader! When trading futures, never spend the whole amount of money that you have.**
+**Enter a small part of the deposit, never use Stop Loss. Stop loss is a deal at a loss.**
 
-MULTIPLE deposit! Buy STIGAMMA Options - Multiply your Bitcoins by the profit ratio.
+### 3. USE OPTIONS FOR MULTIPLICATION AND INSURANCE DEPOSIT.
+The STIGAMMA option is a kind of game to raise or lower the fixed price of Bitcoin. Profit ratio is ALWAYS! more than 1. If the probability is 50/50, then the profit ratio is 2.
 
-Insure a deposit! Buy STIGAMMA Options - Insure your Bitcoins against falling prices.
+![options_enpng](https://user-images.githubusercontent.com/36295395/50727736-26e2a200-1130-11e9-9334-75433879f933.png)
 
-Act boldly, but at the same time prudently. A successful trader acts according to the principle: either I multiply or lose money. 
-Therefore, you need to be careful and enter positions not with all deposits.
+**MULTIPLE deposit! Buy STIGAMMA Options - Multiply your Bitcoins by the profit ratio.**
 
-4. PROFIT RATIO
-Обратное значение вероятности того, что событие произойдет.
-Trader! When buying an option, calculate your profit like this: Get the amount you invested - multiplied by the coefficient. 
-Selling an option: You will only receive what the Seller paid you. 
-The seller will give the amount that he took from the Buyer multiplied by the profit ratio.
+**Insure a deposit! Buy STIGAMMA Options - Insure your Bitcoins against falling prices.**
 
-5. OPTION ON UP BITСOIN PRICES (Option UP).
+> Act boldly, but at the same time prudently. A successful trader acts according to the principle: either I multiply or lose money. Therefore, you need to be careful and enter positions not with all deposits.
+
+### 4. PROFIT RATIO
+The inverse of the probability that an event will occur.
+
+![ratio_enpng](https://user-images.githubusercontent.com/36295395/50727767-ac665200-1130-11e9-9b00-0df2a0c6538d.png)
+
+**Trader! When buying an option, calculate your profit like this: Get the amount you invested - multiplied by the coefficient. Selling an option: You will only receive what the Seller paid you. The seller will give the amount that he took from the Buyer multiplied by the profit ratio.**
+
+### 5. OPTION ON UP BITСOIN PRICES (Option UP).
 The condition for winning the game is that the price will rise above the fixed price of Bitcoin.
 
-Buy Option UP: If you think that the price of Bitcoin will go UP.
+![optionsup_enpng](https://user-images.githubusercontent.com/36295395/50727783-d7e93c80-1130-11e9-94bc-125483b70f10.png)
 
-Sell the Option UP: If you think that the price WILL NOT RISE until the fixed price of the option and the option is not exercised.
+**Buy Option UP: If you think that the price of Bitcoin will go UP.**
 
-Be careful, the higher the ratio that the Seller promises you, the less likely the price will go there. 
+**Sell the Option UP: If you think that the price WILL NOT RISE until the fixed price of the option and the option is not exercised.**
+
+> Be careful, the higher the ratio that the Seller promises you, the less likely the price will go there. 
 Watch the price, you always have the opportunity to roll your position and if everything is against you, GO TO ZERO!
 
-6. OPTION ON DOWN BITСOIN PRICES (Option DOWN).
+### 6. OPTION ON DOWN BITСOIN PRICES (Option DOWN).
 The condition for winning the game is that the price drops below the fixed Bitcoin price.
 
-Buy Option DOWN: If you think that the price of Bitcoin will go down.
+![optiondown_enpng](https://user-images.githubusercontent.com/36295395/50727799-0d8e2580-1131-11e9-9e87-1313175fb37f.png)
 
-Sell an Option DOWN: If you think that the price will NOT decrease to the fixed price of the option and the option will not be exercised.
+**Buy Option DOWN: If you think that the price of Bitcoin will go down.**
 
-TRADER!
+**Sell an Option DOWN: If you think that the price will NOT decrease to the fixed price of the option and the option will not be exercised.**
+
+### TRADER!
 If you have mastered the methods of trading options - you are stronger than the market. 
 Only cold-blooded and accurate actions can count on success trading in the market. 
 With all the means you have, withdraw money from the market and use your advantage - trade options STIGAMMA.
