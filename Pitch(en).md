@@ -17,7 +17,7 @@ Well, if you have extra income.
 In case of failures, you want to win back. Do not follow the rules - constantly increase the risk! The human factor plays a cruel joke with you. 
 Oh, then for sure - goodbye deposit! -And it means - goodbye quiet measured life!
 
-## STIGAMMA OFFERS A CHOICE - SOLVE
+## || STIGAMMA OFFERS A CHOICE - SOLVE ||
 You will lose the entire deposit if you do not do anything.
 ### You deposit even more money, take an even bigger shoulder with a long stop-loss. Give money to robots and big players.
 ## Or you START TRADING STIGAMMA OPTIONS, calm down and earn money.
