@@ -590,41 +590,47 @@ Our Goal - The price of the token should be stable !!! With the increase in pric
 Exit on the stock exchanges almost took place, we are represented on three exchanges, one DEX and two others centralized. 
 One Russian second Chinese. We are planning on several DEX and taking into account the crypto-winter, there are very good offers from first-class exchanges!
 
-## our team
+## OUR TEAM
 A team of professional traders managing financial markets. 
-We are sometimes bulls, sometimes bears, but we always trade! Having many years of experience in successful portfolio management and investment in the derivatives market, we daily analyze instruments that are by their nature non-linear and poorly predictable. 
-Building strategies is our job.
+We are sometimes bulls, sometimes bears, but we always trade! Having many years of experience in successful portfolio management and investment in the derivatives market, we daily analyze instruments that are by their nature non-linear and poorly predictable. Building strategies is our job.
 
 ![foto_shikhalev](https://user-images.githubusercontent.com/36295395/50735045-378b2a80-11b9-11e9-916f-49423fb245d9.png)
 
-CEO & Founder STIGAMMA: **[Dmitry Shikhalev](https://www.linkedin.com/in/dmitry-shihalev-802959120)**
+### CEO & Founder STIGAMMA: **[Dmitry Shikhalev](https://www.linkedin.com/in/dmitry-shihalev-802959120)**
 Bitcoin enthusiast - Moscow Exchange trader since 2009
 
 Dmitry is a structured specialist in options exchange; I started trading Bitcoin for the first time in the winter of 2013 and immediately hooked. I started buying bitcoins and trading them on several exchanges. With the advent of the opportunity to create your own cryptocurrency, in early 2017, the idea arose to create a platform for trading futures and options with cryptocurrency. But he realized that cryptocurrencies make it possible to introduce modified forms of options. He met Igor (see below), and immediately realized that it was technically possible to create a new barrier type option. It turned into a project called STIGAMMA.
+
 > Dmitry: “The market needs a new option, without variation margin and with a constant guarantee coverage. Maximum protecting the interests of bidders. ”
 
 ![foto_vorchuk](https://user-images.githubusercontent.com/36295395/50735293-c0a46080-11bd-11e9-8548-59e2987e9f4c.png)
 
-CTO STIGAMMA: **[Ilya Vorchuk](http://vorchuk.ru/)**
-
+### CTO STIGAMMA: **[Ilya Vorchuk](http://vorchuk.ru/)**
 Programmer, Mathematician.
 
 Ilya is studying mathematics, programming at the Faculty of Mathematics in Tver. It is also important that in 2015 in Montenegro at the symposium NEC2015, took 1st place in the presentation of works, for which he was noted on the portal Pride of Russia.
+
 > Ilya: "I am writing for Android and Java. Also, in HTML / CSS / PHP and a bit in web design. A large project is always interesting. I believe that the cryptoindustry is the future!"
+
 
 ![foto_titov](https://user-images.githubusercontent.com/36295395/50735773-16303b80-11c5-11e9-9dc3-430a08e2d4fc.jpg)
 
-Lead Developer: Igor Titov Programmer - Cryptographic Enthusiast
+### Lead Developer: **[Igor Titov](https://vk.com/id8192454)** 
+Programmer - Cryptographic Enthusiast
 
 Igor challenges the complex tasks and has already developed the most complex programs based on neural networks before being sucked into the STIGAMMA project. It is entirely dedicated to the development of the STIGAMMA Trading platform.
+
 > Igor: “Cryptography and, in particular, cryptoconversion, more and more advance modern world progress. Crypto enthusiasts are changing the history of the derivatives market. ”
+
 
 ![foto_tarabanov](https://user-images.githubusercontent.com/36295395/50735346-a6b74d80-11be-11e9-8092-9ee960238a14.jpg)
 
-CMO: - Alexey Tarabanov Crypto enthusist - Crypto trader
+### CMO: - **[Alexey Tarabanov](https://vk.com/id415796677)** 
+Crypto enthusist - Crypto trader
 
 He became interested in Bitcoin in 2016, and soon after that he began trading on cryptographic currency exchanges. 
 While many of his friends who trade on classical exchanges, Alexey has been trading cryptocurrencies daily since the beginning of 2017. Mostly market and arbitrage. At the same time he taught a cryptocurrency trading course. As an experienced crypto trader, Alexey is closely associated with the development of the trading platform. In 2017, he joined STIGAMMA.
+
 > Alexey: "I really like working on this project. We do everything differently compared to other exchanges, and it is really interesting to see how this will develop. I can't wait to see how the trading platform works! We offer a new financial tool for the whole community of bitcoin traders around the world "
 
 We are not trying to change the systems that have evolved over decades, we want to supplement them. With the advent of blockchain technology and the possibility of writing tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. introducing elements of decentralization and withdrawal of a bidder from under a single central administration. Close the interests of players on each other on the principle of "No one trusts anyone."
