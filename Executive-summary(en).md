@@ -398,7 +398,7 @@ Provides not only their own interests. Responsible to their customers. It can ac
 ## Trading platform
 The advantages of the platform STIGAMMA.
 
-картинка платформы
+![preimuchestva](https://user-images.githubusercontent.com/36295395/50736038-afad1c80-11c8-11e9-920c-de6ec031402d.jpg)
 
 ### Disadvantages of the STIGAMMA platform.
 Does not support fiat.
@@ -480,7 +480,7 @@ Direct visits up to 50%, Referral traffic up to 25%, Search engines up to 10%, S
 Social networks.
 Youtube (50% of traffic), Facebook (20% of traffic), Twitter (10% of traffic), Vkontakte (10% of traffic), Weibo, 4chan, Reddit, Rocket, WatsappWebap (10% of traffic). 
 
-
+![traffik_smm](https://user-images.githubusercontent.com/36295395/50735986-d3239780-11c7-11e9-95f9-0b351aeed87e.jpg)
 
 ### Media advertising networks for paid advertising.
 PopAds.net, Adf.ly, ClixSense, A-ADS, Infolinks, widerplanet.com, criteo.com, google display network (huobi-75%), adbtc.top.
