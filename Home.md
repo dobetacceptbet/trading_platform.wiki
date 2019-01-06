@@ -17,6 +17,8 @@ If you want to briefly get acquainted with our project [Executive summary](https
 
 For a more formal review, read [OnePage](https://github.com/dobetacceptbet/trading_platform/wiki/OnePage(en)).
 
-If you want a deeper understanding, start by reading the [White paper](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper). 
+If you want a deeper understanding, start by reading the [White paper](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper).
+
+Terms and Condition Relating to Token DCA Sale [T&Cs tokens DCA](https://github.com/dobetacceptbet/trading_platform/wiki/T&Cs-tokens-DCA) 
 
 If you are interested in being a developer, please contact us at support@stigamma.com. 
