@@ -23,7 +23,7 @@ But, all when never ends!
 After rapid growth, the market came to a stable, as it should be the market, unpredictable state. 
 The strategy “bought - will still grow” has come to an end.
 
-But, in this sea of ??cryptocurrency assets, a lot of people became involved - cryptocurrency traders. 
+But, in this sea of cryptocurrency assets, a lot of people became involved - cryptocurrency traders. 
 Who, like after a storm, who is on the ship, who is on the boat, who is on the log, 
 and those who were on the log at the moment were on the yacht! Nobody thought that a cryptocurrency could be cheaper even faster than it would go up.
 
