@@ -11,7 +11,7 @@ This is a community-supported wiki that covers all types of information on the S
 ## Beginning
 To get the basic concepts of the STIGAMMA trading platform, visit [http://stigamma.com](http://stigamma.com). 
 
-Here is our loud call and [options STIGAMMA manual](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)).
+This is our Pitch and the [STIGAMMA options manual](https://github.com/dobetacceptbet/trading_platform/wiki/Pitch(en)).
 
 If you want to briefly get acquainted with our project [Executive summary](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en))
 
