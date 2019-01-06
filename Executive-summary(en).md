@@ -403,187 +403,183 @@ The advantages of the platform STIGAMMA.
 ### Disadvantages of the STIGAMMA platform.
 Does not support fiat.
 
-All technical solutions of the trading platform are described in the White Paper. 
-All regulations on issuing applications (of all types), making transactions, maintaining the register (transactions, applications) are approved by the STIGAMMA foundation published on the website www.stigamma.com and in social networks.
+All technical solutions of the trading platform are described in the [White Paper](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper). All regulations on issuing applications (of all types), making transactions, maintaining the register (transactions, applications) are approved by the STIGAMMA foundation published on the website [www.stigamma.com](www.stigamma.com) and in social networks.
 
 ## Road map
 Hi, I am Ilya Vorchuk, CTO project STIGAMMA. Let's start with the technical part!
-картинка ворчука
 
-In January 2019 we are launching the Demo version of the Trading Platform, thanks to which the trader will be able to study all the features of the STIGAMMA options market. 
-Coins on this account will not be real, but virtual. The trader will be able to buy and sell options without worrying about real spending.
+![foto_vorchuk](https://user-images.githubusercontent.com/36295395/50735293-c0a46080-11bd-11e9-8548-59e2987e9f4c.png)
 
-Demo version of the Trading Platform
-картинка демки
+In January 2019 we are launching the Demo version of the Trading Platform, thanks to which the trader will be able to study all the features of the STIGAMMA options market. Coins on this account will not be real, but virtual. The trader will be able to buy and sell options without worrying about real spending.
+
+### Demo version of the Trading Platform
+
+![demoversia](https://user-images.githubusercontent.com/36295395/50735299-f3e6ef80-11bd-11e9-8916-680112d82126.jpg)
 
 The main objectives of the demo platform:
+* Familiarity with the market options STIGAMMA. An opportunity for a trader to see how the trading platform works, what basic mechanisms lie in changing profit ratios. Learn the principles of opening and closing positions.
+* Training. The demo version will allow the trader to learn more about how the STIGAMMA options market works. Terms of trade will not differ from the real ones.
+* To debug working strategies. This is a testing ground for the test of trading systems.
+* Involvement. Traders who successfully trade on a demo platform will be credited with real DCA coins.
 
-Familiarity with the market options STIGAMMA. An opportunity for a trader to see how the trading platform works, what basic mechanisms lie in changing profit ratios. Learn the principles of opening and closing positions.
-Training. The demo version will allow the trader to learn more about how the STIGAMMA options market works. Terms of trade will not differ from the real ones.
-To debug working strategies. This is a testing ground for the test of trading systems.
-Involvement. Traders who successfully trade on a demo platform will be credited with real DCA coins.
-
-Launch of the trading platform
+### Launch of the trading platform
 Test trading platform is scheduled for March 2019.
 
 The purpose of testing is to check the performance and stability of the platform, speed and optimization of processes. 
 The trading platform is being finalized, so the main task of the trader-tester is to actively trade on the platform and create load. Our task is to continuously monitor the platform in order to detect errors in its work. 
 We invite third-party traders to test the trading platform.
 
-
 The tester has the right to dispose of coins at its discretion until full expenditure, exit from the testing program or end of the testing program. The income received in trading sessions is credited to the tester's wallet. The tester has the right to withdraw the income received in trading sessions.
 
 In case of detection of errors in the platform, we reserve the right to suspend or extend the session to determine the causes and eliminate errors while preserving the income received by the tester. We are entitled to make adjustments to the current regulations during the period of testing the site.
 
-The date of putting the trading platform into operation is officially published on the website www.stigamma.com 
-Trader-tester does not bear any costs, we credit the tester to his wallet 1'000 DCA.
+The date of putting the trading platform into operation is officially published on the website [www.stigamma.com](www.stigamma.com) Trader-tester does not bear any costs, we credit the tester to his wallet 1'000 DCA.
 
 Hi, I'm Alexei Tarabanov, CMO project STIGAMMA. I will describe the promotion of the project!
-картинка тарабанова
+
+![foto_tarabanov](https://user-images.githubusercontent.com/36295395/50735346-a6b74d80-11be-11e9-8092-9ee960238a14.jpg)
+
 Let's start by defining the target audience (CA) and studying the User.
-
-The target audience.
+### The target audience.
 The key interest is real cryptocurrency traders who trade almost daily.
-картинка ЦА
 
-We study our user.
-According to analytics (source):
+![interest](https://user-images.githubusercontent.com/36295395/50735373-1594a680-11bf-11e9-97fc-1ab091889de2.jpg)
 
-Number of users: 23.93 million. Active users: 4.91 million people. Average turnover per user: $ 1138
-GEOGRAPHY. Fixed interest: USA, China, Russia, Brazil. Provide market growth: Vietnam, Indonesia, Malaysia, Thailand, Singapore. Exaggerated expectations: Germany, France, UK.
-картинка головы
-Men traders 77%.
-The age of 25-34 years (37%), age 18-24 (28%). Surprisingly, at the age of 34-44 years, the number of men and women is the same. After 44 years, the number of women are twice as interested in cryptocurrency than men.
-Single / married - 50/50.
-Education is above average, the level of graduate students and masters. IT professionals and mathematics. Dominated by managers, admin. staff specials sales and production workers. The highest interest is Finance and investment, computers and electronics, software, Internet and communications.
+### We study our user.
+According to analytics ([sourcev](https://bitinfocharts.com/top-100-richest-bitcoin-addresses.html)):
+* Number of users: 23.93 million. Active users: 4.91 million people. Average turnover per user: $ 1138
+* GEOGRAPHY. Fixed interest: USA, China, Russia, Brazil. Provide market growth: Vietnam, Indonesia, Malaysia, Thailand, Singapore. Exaggerated expectations: Germany, France, UK.
+![golova](https://user-images.githubusercontent.com/36295395/50735392-6ad0b800-11bf-11e9-9db9-7b5cafa3fb1d.png)
+* Men traders 77%.
+* The age of 25-34 years (37%), age 18-24 (28%). Surprisingly, at the age of 34-44 years, the number of men and women is the same. After 44 years, the number of women are twice as interested in cryptocurrency than men.
+* Single / married - 50/50.
+* Education is above average, the level of graduate students and masters. IT professionals and mathematics. Dominated by managers, admin. staff specials sales and production workers. The highest interest is Finance and investment, computers and electronics, software, Internet and communications.
 
-Triggers attract traders
-картинка
-Active traders. Motive:
-Vanity. Trigger: traders competition. Prove that you can trade more successfully than others and get a prize. And recognition.
-Large holder. Motive:
-Reliability. Trigger: the most hated exchange for hackers. PR-move with unsuccessful hacks exchange.
-Individual approach. Trigger: a royal contribution. From a certain amount receives a VIP-status with privileges higher than on ordinary exchanges.
-Cryptophanate. Motive: Greed.
-Trigger 1: draw a new interesting coin;
-Trigger 2: referral with a steep percentage;
-Trigger 3: First Deposit Bonus.
-Beginning. Motive:
-Do not think (easy money). Trigger: earn the first BTC in 5 minutes. Extremely simple entry system and an attractive bonus at the start. For example, doubling the first deposit (with reservations and reasonable limits). Gradual transition from a demo account to the first replenishment in the simplest way.
-Institutional.
-Motive 1: Reliability
-Motive 2: an individual approach Similar to a large holder.
+### Triggers attract traders
 
-Каналы продвижения
-План наполнения трафика платформы STIGAMMA.
-Прямые заходы до 50%, Трафик рефералов до 25%, Поисковики до 10%, SMM до 5%, Рассылка по электронной почте 5%, Платная реклама 5%.
+![holder](https://user-images.githubusercontent.com/36295395/50735530-9eacdd00-11c1-11e9-8694-d77c05e15e87.jpg)
+1. Active traders. Motive:
+* Vanity. Trigger: traders competition. Prove that you can trade more successfully than others and get a prize. And recognition.
+2. Large holder. Motive:
+* Reliability. Trigger: the most hated exchange for hackers. PR-move with unsuccessful hacks exchange.
+* Individual approach. Trigger: a royal contribution. From a certain amount receives a VIP-status with privileges higher than on ordinary exchanges.
+3. Crypto fanat. Motive: Greed.
+* Trigger 1: draw a new interesting coin;
+* Trigger 2: referral with a steep percentage;
+* Trigger 3: First Deposit Bonus.
+4. Beginning. Motive:
+* Do not think (easy money). Trigger: earn the first BTC in 5 minutes. Extremely simple entry system and an attractive bonus at the start. For example, doubling the first deposit (with reservations and reasonable limits). Gradual transition from a demo account to the first replenishment in the simplest way.
+5. Institutional.
+* Motive 1: Reliability
+* Motive 2: an individual approach Similar to a large holder.
 
-Социальные сети.
-Youtube(50% трафика), Facebook(20% трафика), Twitter (10% трафика), Vkontakte (10% трафика), Weibo, 4chan, Reddit, Rocket, WatsappWebap(10% трафика). 
-картинка СММ
+Promotion channels
+Plan for filling the traffic platform STIGAMMA.
+Direct visits up to 50%, Referral traffic up to 25%, Search engines up to 10%, SMM up to 5%, Email distribution 5%, Paid advertising 5%.
 
-Media advertising networks for paid advertising.
+Social networks.
+Youtube (50% of traffic), Facebook (20% of traffic), Twitter (10% of traffic), Vkontakte (10% of traffic), Weibo, 4chan, Reddit, Rocket, WatsappWebap (10% of traffic). 
+
+
+
+### Media advertising networks for paid advertising.
 PopAds.net, Adf.ly, ClixSense, A-ADS, Infolinks, widerplanet.com, criteo.com, google display network (huobi-75%), adbtc.top.
-
-Referral programs.
+### Referral programs.
 coinmarketcap.com, feixiaohao.com, start.me, coingeko.com, coinsutra, githab, adbtc.top, coincodex.com, worldcoinindex.com
-
-Our steps.
-Competitions for huge traders! cryptocurrency prizes;
-Referral commission above the market! In order to turn users into brokers;
-Lighting platform capabilities, through video content. Brief guides to work with the platform. Examples of how using the available tools to get the result in + %%, in X! ;
-Mandatory presence on cionmarketcap and Asian counterparts + similar distribution of information using budget methods;
-Attack the current leaders, selecting the liquidity of traders;
-Attract new players. Work with negative and questions. Development of working trading strategies and their publication;
-Traffic arbitration;
-By all means, increase the volume of trades, which directly contributes to the manifestation of interest in the platform.
-Information about listings New features on the platform information about events, contests, promotions.
+### Our steps.
+* Competitions for huge traders! cryptocurrency prizes;
+* Referral commission above the market! In order to turn users into brokers;
+* Lighting platform capabilities, through video content. Brief guides to work with the platform. Examples of how using * the available tools to get the result in + %%, in X! ;
+* Mandatory presence on cionmarketcap and Asian counterparts + similar distribution of information using budget methods;
+* Attack the current leaders, selecting the liquidity of traders;
+* Attract new players. Work with negative and questions. Development of working trading strategies and their publication;
+* Traffic arbitration;
+* By all means, increase the volume of trades, which directly contributes to the manifestation of interest in the platform.
+* Information about listings New features on the platform information about events, contests, promotions.
 Reddit, Medium, Bitcointalk, articles with direct repositioning of competitors. On vivid examples, show and reveal the benefits of option trading.
-A good example of a working option strategy, a successful trader's case with the possibility of repetition.
-Comparison of the same situations of futures and option trading and demonstration of advantages in favor of STIGAMMA options. The advantage is expressed in the money in the end.
-get recognition of the Nerd traders. They should feel that with less effort they get more results. To show that options trading is not a routine watch procession, but creative, quick work for experts.
-Highly professional semi-automated tools - helping to build strategies in 5 minutes.
+* A good example of a working option strategy, a successful trader's case with the possibility of repetition.
+Comparison of the same situations of futures and option trading and demonstration of advantages in favor of STIGAMMA options. The advantage is expressed in the money in the end. 
+* Get recognition of the Nerd traders. They should feel that with less effort they get more results. To show that options trading is not a routine watch procession, but creative, quick work for experts.
+* Highly professional semi-automated tools - helping to build strategies in 5 minutes.
 
-Paid advertising
-
-In conditionally prohibited sources (GA, FB, Youtube) - advertising guide of advanced tools of the option trader (guide leads to the platform)
-In collaborations and other sites (Youtube, telegram) - information about traders' contests, live shows.
-In full-size collaborations special projects.
-Purpose.
+### Paid advertising
+* In conditionally prohibited sources (GA, FB, Youtube) - advertising guide of advanced tools of the option trader (guide leads to the platform)
+* In collaborations and other sites (Youtube, telegram) - information about traders' contests, live shows.
+* In full-size collaborations special projects.
+### Purpose.
 Create a user base through broad media presence and community management. Provide the platform with a constant flow of high-quality referral traffic from the CMC. Minimize the cost of paid advertising and PR.
 
-DCA Token
+## DCA Token
 And again I, Shikhalev Dmitry. CEO & Founder of the project STIGAMMA.
 
-140_140
+![foto_shikhalev](https://user-images.githubusercontent.com/36295395/50735045-378b2a80-11b9-11e9-916f-49423fb245d9.png)
 
 But now we will determine the DCA token. At what price it is offered now, how much it will cost when the trading platform is launched. How many tokens are in circulation and how many are frozen! What will be the profit of the platform? We will talk about all this and not only now!
 
-DCA Token was created on the Ethereum ERC20 platform contract number: 0x386Faa4703a34a7Fdb19Bec2e14Fd427C9638416
+DCA Token was created on the Ethereum ERC20 platform contract number: [0x386Faa4703a34a7Fdb19Bec2e14Fd427C9638416](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416)
 
-Token Holder: 0x7dbb125435e98518154804911a42d8f8771ca5cd
+Token Holder: [0x7dbb125435e98518154804911a42d8f8771ca5cd](https://etherscan.io/address/0x7dbb125435e98518154804911a42d8f8771ca5cd)
 
-Number of tokens issued: 200 million DCA
-Number of offered for sale TOTAL: - 20 million DCA
-The number of tokens "frozen" under the Hold options DCA: - 180 million DCA
-Price for initial investors: $ 0.01
-The price offered to bidders after the launch of the trading platform $ 0.10
+* Number of tokens issued: 200 million DCA
+* Number of offered for sale TOTAL: - 20 million DCA
+* The number of tokens "frozen" under the Hold options DCA: - 180 million DCA
+* Price for initial investors: $ 0.01
+* The price offered to bidders after the launch of the trading platform $ 0.10
 
-DCA price
+### DCA price
 Price for initial investors: $ 0.01. The total coin supply is limited to 20 million DCA, minus sold coins. 
 More detailed statistics offered for sale of coins before the introduction of the platform in operation here.
 
-picture
+![holderdca](https://user-images.githubusercontent.com/36295395/50735683-c8ff9a00-11c3-11e9-8f2d-957d463bad53.jpg)
 
-Ico
+### Ico
 For ICO, 20,000,000 DCA tokens were reserved. 
 ICO starts at 08:00:00 UTC 01.22.2018 and ended 08:00:00 07/01/2018 The period of the ICO from 08:00:00 UTC 01.22.2018 before 08:00:00 UTC 01.07.2018 price $ 0.01. 
 We sold 12,500,000 tokens for a total of $ 161,000. For investors worth more than 10% of the total ICO, we offered a separate 25% discount.
 
-
-Primary demand and supply.
+### Primary demand and supply.
 At the initial stage, we introduce three expiration dates for Bitcoin options, weekly, monthly and quarterly:
+* On one expiration date, there are about 10 strikes.
+* On one strike - two events (UP / DOWN option).
 
-On one expiration date, there are about 10 strikes.
-On one strike - two events (UP / DOWN option).
 Total, at least 60 events. For each event, we lay down about 20'000 DCA among the participants and the market-maker program.
 
 The required amount of DCA at the initial stage is 60 * 20'000 DCA = 1'200'000 DCA.
 
-In dollars = 1'200'000 / 0.1 = $ 120'000
-With an average turnover per user $ 100 = 120'000 / 100 = 1'200 users.
+* In dollars = 1'200'000 / 0.1 = $ 120'000
+* With an average turnover per user $ 100 = 120'000 / 100 = 1'200 users.
+
 The potential number of option trading clients starts from 0.1% of active traders. What is 4'900 early users. With a minimum deposit of $ 100 and one transaction per month will amount to $ 400'900 per month.
 
-
-Profit trading platform.
-The profit percentage is established by the Rules of the STIGAMMA Foundation and is published on the website www.stigamma.com
+### Profit trading platform.
+> The profit percentage is established by the Rules of the STIGAMMA Foundation and is published on the website [www.stigamma.com](www.stigamma.com)
 
 The commission is 5%. If all participants made only one transaction per month, then the minimum profit per month will be $ 20'045 in DCA tokens.
 
-Economy Tokaen DCA
+### Economy Tokaen DCA
 The DCA token is an internal token of the STIGAMMA platform. That is, you want to trade options - you need to buy a DCA token. We did not run Bounty programs and do not run AirDrop. We believe that these are not subscribers and not early users - those who will aggressively sell tokens at the time of entering the stock exchange. We are well aware of all our major buyers, so we are confident that the price on the exchange will be stable at the time of entering the exchange.
 
-Hold options DCA
+### Hold options DCA
 We release a special token - Hold option DCA. This is a separate token on the Ethereum ERC20 platform, which has the following characteristics: Hold option DCA gives the RIGHT to purchase DCA coins at a price higher than the current price, at the strike price. Inside the smart contract, there are as many DCA coins reserved as Hold option DCA tokens and a Hold option DCA expiration date when it burns and all non-purchased DCA coins return to the holder who created the DCA contract.
 
 Distribution: Strike Price, Redemption Date, Number of Reserved DCA
+* $ 0.2, December 31, 2019, 3.5 million
+* $ 0.3, May 31, 2020, 3.5 million
+* $ 0.4, July 31, 2020, 7 million
+* $ 0.5, September 31, 2020, 10.5 million
+* $ 0.6, December 31, 2020, 17.5 million
+* $ 0.7, May 31, 2021, 28 million
+* $ 0.8, July 31, 2021, 45.5 million
+* $ 0.9, December 31, 2021, 74.5 million
 
-$ 0.2, December 31, 2019, 3.5 million
-$ 0.3, May 31, 2020, 3.5 million
-$ 0.4, July 31, 2020, 7 million
-$ 0.5, September 31, 2020, 10.5 million
-$ 0.6, December 31, 2020, 17.5 million
-$ 0.7, May 31, 2021, 28 million
-$ 0.8, July 31, 2021, 45.5 million
-$ 0.9, December 31, 2021, 74.5 million
 When the Hold options DCA expire in time, all non-purchased DCA tokens are returned to the contract holder. STIGAMMA fund within three days releases a new Hold options DCA with features:
 
-Quantity - all DCA tokens not purchased by the burnt Hold options DCA.
-Option Combustion Date - 60 days after the release date.
-Strike price - the strike price of the burnt-out Hold options DCA plus the strike price of the next strike-level strike options DCA split in half.
+* Quantity - all DCA tokens not purchased by the burnt Hold options DCA.
+* Option Combustion Date - 60 days after the release date.
+* Strike price - the strike price of the burnt-out Hold options DCA plus the strike price of the next strike-level strike options DCA split in half.
 
-Why the price of the token will grow?
-картинка
+### Why the price of the token will grow?
+![dca_strike](https://user-images.githubusercontent.com/36295395/50735607-0a437a00-11c3-11e9-83b0-ae36eced8e55.jpg)
 
 90% of tokens are frozen in Hold options DCA. The condition for defrosting options is to increase the price from 20 cents to 90 cents. The number of tokens within the trading platform is limited to 20 million pieces. We know the number of events, and we know how many tokens are needed for trading and market-making one event.
 
@@ -594,50 +590,46 @@ Our Goal - The price of the token should be stable !!! With the increase in pric
 Exit on the stock exchanges almost took place, we are represented on three exchanges, one DEX and two others centralized. 
 One Russian second Chinese. We are planning on several DEX and taking into account the crypto-winter, there are very good offers from first-class exchanges!
 
-
-our team
+## our team
 A team of professional traders managing financial markets. 
 We are sometimes bulls, sometimes bears, but we always trade! Having many years of experience in successful portfolio management and investment in the derivatives market, we daily analyze instruments that are by their nature non-linear and poorly predictable. 
 Building strategies is our job.
 
-картинка Шихалев
-CEO & Founder STIGAMMA: Dmitry Shikhalev
+![foto_shikhalev](https://user-images.githubusercontent.com/36295395/50735045-378b2a80-11b9-11e9-916f-49423fb245d9.png)
+
+CEO & Founder STIGAMMA: **[Dmitry Shikhalev](https://www.linkedin.com/in/dmitry-shihalev-802959120)**
 Bitcoin enthusiast - Moscow Exchange trader since 2009
 
-Dmitry is a structured specialist in options exchange; I started trading Bitcoin for the first time in the winter of 2013 and immediately hooked. 
-I started buying bitcoins and trading them on several exchanges. With the advent of the opportunity to create your own cryptocurrency, in early 2017, the idea arose to create a platform for trading futures and options with cryptocurrency. 
-But he realized that cryptocurrencies make it possible to introduce modified forms of options. He met Igor (see below), and immediately realized that it was technically possible to create a new barrier type option. It turned into a project called STIGAMMA.
+Dmitry is a structured specialist in options exchange; I started trading Bitcoin for the first time in the winter of 2013 and immediately hooked. I started buying bitcoins and trading them on several exchanges. With the advent of the opportunity to create your own cryptocurrency, in early 2017, the idea arose to create a platform for trading futures and options with cryptocurrency. But he realized that cryptocurrencies make it possible to introduce modified forms of options. He met Igor (see below), and immediately realized that it was technically possible to create a new barrier type option. It turned into a project called STIGAMMA.
+> Dmitry: “The market needs a new option, without variation margin and with a constant guarantee coverage. Maximum protecting the interests of bidders. ”
 
-Dmitry: “The market needs a new option, without variation margin and with a constant guarantee coverage. Maximum protecting the interests of bidders. ”
+![foto_vorchuk](https://user-images.githubusercontent.com/36295395/50735293-c0a46080-11bd-11e9-8548-59e2987e9f4c.png)
 
-CTO: Ilya Vorchuk
-140_140
+CTO STIGAMMA: **[Ilya Vorchuk](http://vorchuk.ru/)**
 
 Programmer, Mathematician.
 
 Ilya is studying mathematics, programming at the Faculty of Mathematics in Tver. It is also important that in 2015 in Montenegro at the symposium NEC2015, took 1st place in the presentation of works, for which he was noted on the portal Pride of Russia.
+> Ilya: "I am writing for Android and Java. Also, in HTML / CSS / PHP and a bit in web design. A large project is always interesting. I believe that the cryptoindustry is the future!"
 
-Ilya: "I am writing for Android and Java. Also, in HTML / CSS / PHP and a bit in web design. A large project is always interesting. I believe that the cryptoindustry is the future!"
+![foto_titov](https://user-images.githubusercontent.com/36295395/50735773-16303b80-11c5-11e9-9dc3-430a08e2d4fc.jpg)
 
-картинка Титова
 Lead Developer: Igor Titov Programmer - Cryptographic Enthusiast
 
 Igor challenges the complex tasks and has already developed the most complex programs based on neural networks before being sucked into the STIGAMMA project. It is entirely dedicated to the development of the STIGAMMA Trading platform.
+> Igor: “Cryptography and, in particular, cryptoconversion, more and more advance modern world progress. Crypto enthusiasts are changing the history of the derivatives market. ”
 
-Igor: “Cryptography and, in particular, cryptoconversion, more and more advance modern world progress. Crypto enthusiasts are changing the history of the derivatives market. ”
+![foto_tarabanov](https://user-images.githubusercontent.com/36295395/50735346-a6b74d80-11be-11e9-8092-9ee960238a14.jpg)
 
-картинка Тарабанова
 CMO: - Alexey Tarabanov Crypto enthusist - Crypto trader
 
 He became interested in Bitcoin in 2016, and soon after that he began trading on cryptographic currency exchanges. 
-While many of his friends who trade on classical exchanges, Alexey has been trading cryptocurrencies daily since the beginning of 2017. 
-Mostly market and arbitrage. At the same time he taught a cryptocurrency trading course. As an experienced crypto trader, Alexey is closely associated with the development of the trading platform. In 2017, he joined STIGAMMA.
-
-Alexey: "I really like working on this project. We do everything differently compared to other exchanges, and it is really interesting to see how this will develop. I can't wait to see how the trading platform works! We offer a new financial tool for the whole community of bitcoin traders around the world "
+While many of his friends who trade on classical exchanges, Alexey has been trading cryptocurrencies daily since the beginning of 2017. Mostly market and arbitrage. At the same time he taught a cryptocurrency trading course. As an experienced crypto trader, Alexey is closely associated with the development of the trading platform. In 2017, he joined STIGAMMA.
+> Alexey: "I really like working on this project. We do everything differently compared to other exchanges, and it is really interesting to see how this will develop. I can't wait to see how the trading platform works! We offer a new financial tool for the whole community of bitcoin traders around the world "
 
 We are not trying to change the systems that have evolved over decades, we want to supplement them. With the advent of blockchain technology and the possibility of writing tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. introducing elements of decentralization and withdrawal of a bidder from under a single central administration. Close the interests of players on each other on the principle of "No one trusts anyone."
 
-Conclusion
+## Conclusion
 STIGAMMA options were originally conceived as a simplified version of stock options, providing access to their use by non-professional traders in the trading of classic stock options.
 
 Our concept of brokerage provides a trading platform with unique potential, instead of being closed by a cryptocurrency exchange, we give everyone who wants to use the potential of the trading platform to have their own earnings. STIGAMMA Foundation is open to all constructive proposals for the development of a trading platform.
