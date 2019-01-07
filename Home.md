@@ -1,4 +1,5 @@
-![glavnay](https://user-images.githubusercontent.com/36295395/50734624-b16be580-11b2-11e9-8467-93b5aeaeda49.jpg)
+![stigamma_na_raznix_yzikax](https://user-images.githubusercontent.com/36295395/50784919-2842d480-12c0-11e9-930d-2bcdc651ba78.jpg)
+
 
 Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))
 ### **STIGAMMA - the name of our project.**
