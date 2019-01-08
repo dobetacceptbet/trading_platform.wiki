@@ -69,9 +69,7 @@ There are several ways to trade Bitcoins:
 Let's take a closer look at these methods. But, so that everything is understandable language, I suggest to look at it on the example of driving a car!
 
 Go!
-
-![mashini](https://user-images.githubusercontent.com/36295395/50734815-eded1080-11b5-11e9-82a6-ae54ff881f6e.jpg)
-
+![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 ### The first way.
 Buying Bitcoin can be compared to riding a small car. Sat down and went. 
 It can be overclocked, but it is unpredictable. Constantly breaks. 
