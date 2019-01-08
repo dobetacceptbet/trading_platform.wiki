@@ -1,4 +1,4 @@
-![stigamma_black_white](https://user-images.githubusercontent.com/36295395/50854075-2434b680-1395-11e9-835a-0dcdb978eda2.jpg)
+![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 > В связи с тем, что наш сервис никоим образом не является организатором азартных игр, мы проводим ребрендинг и изменяем имя проекта.
 > ### STIGAMMA - это наше новое имя.
 > Изменилось только имя. Все обязательства и предложения, сделанные от старого имени DoBETacceptBET, остаются в силе.
