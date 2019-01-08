@@ -1,5 +1,4 @@
 Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))
-### **STIGAMMA - the name of our project.**
 
 ![vseyaziki_logo_png](https://user-images.githubusercontent.com/36295395/50852942-044fc380-1392-11e9-94ae-c74620f8bbf9.png)
 
