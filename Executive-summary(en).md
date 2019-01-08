@@ -58,9 +58,8 @@ And then ... about Bitcoin, he heard, and the stakes do it not to him.
 This is possible only by trading options. 
 To conclude any dispute, the subject of which will be "What price of Bitcoin will be in a week, month or quarter," 
 is possible only through trading options STIGAMMA.
-
+![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 ## Vision
-
 There are several ways to trade Bitcoins:
 * Buy BTCUSD and hold, this is called spot trading.
 * To trade futures on BTCUSD, this is called trading with leverage.
@@ -69,7 +68,6 @@ There are several ways to trade Bitcoins:
 Let's take a closer look at these methods. But, so that everything is understandable language, I suggest to look at it on the example of driving a car!
 
 Go!
-![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 ### The first way.
 Buying Bitcoin can be compared to riding a small car. Sat down and went. 
 It can be overclocked, but it is unpredictable. Constantly breaks. 
