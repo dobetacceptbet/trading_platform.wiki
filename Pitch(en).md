@@ -1,3 +1,4 @@
+![stigamma_black_white](https://user-images.githubusercontent.com/36295395/50854075-2434b680-1395-11e9-835a-0dcdb978eda2.jpg)
 > Death to binary options!
 # TRADER STOP!
 WHAT'S HAPPENING? The fact that the market is falling or standing still does not mean that you have to trade at a loss! HOW ARE YOU TRADING? Do you want to lose your deposit by trading with one hundredth leverage? Fix a loss and be left without money?
