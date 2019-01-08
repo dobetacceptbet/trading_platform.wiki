@@ -1,3 +1,4 @@
+![stigamma_black_white](https://user-images.githubusercontent.com/36295395/50854075-2434b680-1395-11e9-835a-0dcdb978eda2.jpg)
 > Смерть бинарным опционам!
 ***
 # ТРЕЙДЕР СТОП !
