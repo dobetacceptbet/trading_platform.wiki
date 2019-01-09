@@ -1,1 +1,1 @@
-![v2cyt_croper_ru](https://user-images.githubusercontent.com/36295395/49154277-05b8b580-f329-11e8-953b-f34a272f3727.jpeg)
+![onepage_en](https://user-images.githubusercontent.com/36295395/50907679-06b92880-1439-11e9-9378-7bc470ffa6a5.jpeg)
