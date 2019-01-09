@@ -1,6 +1,6 @@
-![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 > Смерть бинарным опционам!
 ***
+![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 # ТРЕЙДЕР СТОП !
 ЧТО ПРОИСХОДИТ? То, что рынок падает или стоит на месте не означает, что надо торговать в убыток!
 
