@@ -233,7 +233,9 @@ STIGAMMA опционы ограничили прибыль трейдеру к�
 ## Опционы STIGAMMA
 Опционы (STIGAMMA options) — представляют собой опционы, условием выполнения которых является достижения ценой Биткоина цены страйк. Размер (модуль) положительного результата всегда выше, чем отрицательного.
 
+![optionspng](https://user-images.githubusercontent.com/36295395/50959468-1174cb80-14d4-11e9-90b9-4be6a4aaf52e.png)
 ![obchee](https://user-images.githubusercontent.com/36295395/50633202-863b8900-0f5b-11e9-89d4-8c58c1f23c1d.jpg)
+
 ## Какие основные функции опционов?
 * Первая функция - это возможность умножить свой капитал.
 * Вторая - это застраховать открытую позицию на рынке от негативного сценария.
@@ -297,13 +299,15 @@ STIGAMMA опционы ограничили прибыль трейдеру к�
 ### Option UP
 Условием исполнения является то, что цена поднимается выше цены страйк опциона. 
 
-![optionup](https://user-images.githubusercontent.com/36295395/50405558-adf65880-07c7-11e9-9034-94d10086aa53.jpg)
 ![optionsuppng](https://user-images.githubusercontent.com/36295395/50953988-1d599100-14c6-11e9-9ab2-70294b835253.png)
+![optionup](https://user-images.githubusercontent.com/36295395/50405558-adf65880-07c7-11e9-9034-94d10086aa53.jpg)
+
 ### Option DOWN
 Условием исполнения является то, что цена опускается ниже цены страйк опциона. 
 
-![optiondown](https://user-images.githubusercontent.com/36295395/50405426-7a1a3380-07c5-11e9-939f-a76965a1a36b.jpg)
 ![optiondownpng](https://user-images.githubusercontent.com/36295395/50953997-22b6db80-14c6-11e9-8ad6-69adaa4dab2b.png)
+![optiondown](https://user-images.githubusercontent.com/36295395/50405426-7a1a3380-07c5-11e9-939f-a76965a1a36b.jpg)
+
 ### Характеристики Опционов
 
 ![price_strikepng](https://user-images.githubusercontent.com/36295395/50399460-a1a2d900-0790-11e9-9817-11c993441e5d.png)
