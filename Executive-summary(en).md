@@ -120,7 +120,7 @@ For example:
 
 There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. 
 Compare in an accessible form the Exchange, Binary and STIGAMMA options.
-
+![kolichestvotraders](https://user-images.githubusercontent.com/36295395/51026654-10a96b80-15a0-11e9-8dd2-e20d43927ed3.jpg)
 ## The condition for the option is ...
 * Vanilla options - Bitcoin delivery at strike price.
 * Binary options - getting a win when reaching a predetermined specific price for Bitcoin.
