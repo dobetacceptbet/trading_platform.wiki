@@ -1,9 +1,9 @@
-## Decentralized exchange for options trading of a new type
->Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))
->### **STIGAMMA - the name of our project.**
->Therefore, we changed the name in all documents. All commitments and offers made from the old name STIGAMMA remain valid.
+## Decentralized exchange for options trading
+Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))
+### STIGAMMA - the name of our project.
+Therefore, we changed the name in all documents. All commitments and offers made from the old name STIGAMMA remain valid.
 
-> An introductory paper to STIGAMMA, introduced before launch, which is maintained.
+An introductory paper to STIGAMMA, introduced before launch, which is maintained.
 
 ![glavnaypng](https://user-images.githubusercontent.com/36295395/51089627-7a34a000-1781-11e9-8a3f-b081f20699d8.png)
 
