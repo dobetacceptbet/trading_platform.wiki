@@ -96,7 +96,7 @@ For example:
 * Option UP(STIGAMMA) - Call Option
 * Option DOWN(STIGAMMA) - Put Option
 
-Types of options
+### Types of options
 There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. Binary options vary by:
 
 traded on the stock exchange (trading mainly between large funds)
