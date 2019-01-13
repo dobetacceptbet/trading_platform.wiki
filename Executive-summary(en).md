@@ -95,9 +95,18 @@ For example:
 * UP Option (STIGAMMA) - Call Option
 * DOWN Option (STIGAMMA) - Put Option
 
-There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. 
-Compare in an accessible form the Exchange, Binary and STIGAMMA options.
+Types of options
+There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. Binary options vary by:
+
+traded on the stock exchange (trading mainly between large funds)
+gaming - which are mainly offered by Forex companies. They are the most affordable options for the consumer.
+Compare, in an accessible form, the Exchange, Binary (gaming) and STIGAMMA options.
+
+THE NUMBER OF TRADERS trading in binary options is more than 95% of the total number of all those who trade options!
+
 ![kolichestvotraders](https://user-images.githubusercontent.com/36295395/51026654-10a96b80-15a0-11e9-8dd2-e20d43927ed3.jpg)
+
+But the amount of money they trade less than 5% of the total options market!
 ## The condition for the option is ...
 * Vanilla options - Bitcoin delivery at strike price.
 * Binary options - getting a win when reaching a predetermined specific price for Bitcoin.
