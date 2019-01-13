@@ -518,7 +518,7 @@ He was interested in Bitcoin in 2016, and soon after that he started trading on 
 
 > Alexey: "I really like to work on this project, we do everything differently compared to other exchanges, and it's really interesting to see how this will evolve, I can not wait to see how the trading platform will work!" We propose a new financial tool to the entire community of bitcoin traders around the world "
 
-![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/45427753-557fcd00-b6a8-11e8-9af5-47a3da4adee5.png)
+![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/51089479-f083d300-177e-11e9-8d91-6e6adfecf84e.jpeg)
 
 ### CTO:  Ilya Varchuk
 Mathematician
