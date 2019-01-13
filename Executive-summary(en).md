@@ -209,6 +209,7 @@ The Seller has as many coins as is enough to fulfill all obligations to the Sell
 And the most important! If the Seller has bought the same option, only the amount of the loss (if any) is frozen, 
 if it is in profit, then all the money on the sold options is unfrozen.
 
+With the description of the market finished, go to our project!
 ## Project Description
 Options, at an early stage, were perceived as a radical development in finance, being the first example of trade in promises / obligations for money. In the financial world, any obligation is worth the money. The main difficulty is how to guarantee their execution. With the arrival of the exchanges, a controller / guarantor appeared who controls the fulfillment of the obligations assumed by the participants. The higher the volume of options trading, the more reliable the institution of guaranteed payments to all participants should be. Options have been transformed, and today - option pricing has multidimensional nonlinearity.
 
