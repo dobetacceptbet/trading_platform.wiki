@@ -4,7 +4,9 @@
 >Therefore, we changed the name in all documents. All commitments and offers made from the old name STIGAMMA remain valid.
 
 > An introductory paper to STIGAMMA, introduced before launch, which is maintained.
+
 ![glavnaypng](https://user-images.githubusercontent.com/36295395/51089627-7a34a000-1781-11e9-8a3f-b081f20699d8.png)
+
 Options, at an early stage, were perceived as a radical development in finance, being the first example of trading promises / commitments for money. In the financial world, any commitment is worth the money. The main difficulty is how to guarantee their execution. With the arrival of stock exchanges, a controller / guarantor has appeared that controls the fulfillment by participants of their obligations. The higher the volume of options trading, the more reliable is the institution of guaranteed payments to all participants. Options have been transformed, and today - options pricing has a multidimensional nonlinearity.
 
 Crypto currency options exist and are also exposed to the risk of "non-payment under existing obligations".
