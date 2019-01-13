@@ -5,45 +5,19 @@
 >When you do not trading, you don’t do mining, you don’t take cryptocurrency in management, but you can punish if these bastards done wrong - you are the Creator Ethereum!
 # Executive summary
 ![stigamma_kartina](https://user-images.githubusercontent.com/36295395/51088744-a39aff00-1774-11e9-8c02-ef4bfa0bc8b7.jpg)
-## Table of contents
-This is a real story. The events of which are described occurred on our planet in the last hundreds of years. 
-At the request of the fabulously enriched Traders, the names of the characters have been changed. 
-Out of respect for traders who have lost all the money on the stock exchange, everything is shown as it really was.
+## We are all Traders!
+### We, or:
+**Active traders.** - Professionals who have made trading their work. Speculators, hedgers, arbitrageurs. With its trading tools. Accustomed to schedules and considering themselves to be a special intellectual caste (many of us are specialists in IT and in analytical fields).
 
-500 years ago, when the first exchanges arose, traders did not know anything about cryptocurrencies. 
-But they knew what stocks, bonds, futures, forwards, options are. 
-They were professional traders and knew how to speculate, hedge risks, conduct arbitrage transactions. 
-Earned on everything. Access to trading was available to people with wealth and knowledge of trading principles. 
-These people have always had a fundamental analysis of what they trade in their heads, then they came up with a technical analysis.
+**Large holders.** Weighted investors. We prefer long positions and long term. We invest deliberately, only through a trusted authority.
 
-And it lasted until the last time.
+**Crypto enthusiasts.** We ourselves participate in the project or enter an interesting currency in a timely manner. We follow the news from the world of crypto, we collect a portfolio and periodically rebalance.
 
-The cryptocurrency market has changed a lot. Cryptocurrencies showed people that it is possible to buy assets even without analyzing what lies behind this asset. 
-The price went up on everything! Access to the market is open to one and all, regardless of knowledge of trade and the amount of the deposit.
+**Beginners.** Our desire to earn money is what always and everywhere moves. We are a welcome person both from brokers and in any story “How to make money at home on the couch from the Internet ...”. We are looking for quick earnings and small efforts.
 
-But, all when never ends!
+**Institutional.** We provide not only our own interests, but the interests of our customers. We can act as a cryptographic fund.
 
-After rapid growth, the market came to a stable, as it should be the market, unpredictable state. 
-The strategy “bought - will still grow” has come to an end.
-
-But, in this sea of cryptocurrency assets, a lot of people became involved - cryptocurrency traders. 
-Who, like after a storm, who is on the ship, who is on the boat, who is on the log, 
-and those who were on the log at the moment were on the yacht! Nobody thought that a cryptocurrency could be cheaper even faster than it would go up.
-
-The market for cryptocurrency begins to form a demand for professional traders. 
-But professional traders are not only knowledge of how to trade, but also trading experience, 
-and here it is not important whether it is successful or not successful, the main thing is long-term experience.
-
-And the crypt boom is only two years old. The crypt has not had time to raise long-term traders. 
-But the enthusiasm did not fade, but on the contrary - everyone began to learn trading.
-
-And as a result, demand for derivatives and futures and options appeared on the cryptocurrency market in order to be able to speculate with the maximum leverage and / or hedge their positions.
-
-The problem is that trading stock options requires exceptional professional skills. 
-Pricing of stock options has multidimensional nonlinearity (the “Greeks” of the first and second orders must be taken into account).
-
-The presence of a variable variation margin, a non-permanent guarantee coverage and the absence of a guarantee of the payment of profits make trading stock options for a crypt a real piece of jewelry. 
-And those who trade in them can be compared with rope-walkers!
+If you find yourself, then our offer will interest you. STIGAMMA options are the possibility of margin trading in cryptocurrency without leverage.
 
 ## Where to begin?
 Call your insurance company and ask ... Can I insure my purchased Bitcoins from falling prices? 
