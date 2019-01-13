@@ -91,10 +91,10 @@ For example:
 
 * Bitcoin - BTCUSD - an asset trader trades.
 * Expiration - the end date of the life of any option.
-* Profit Ratio (STIGAMMA) - Formula Profit Ratio - R = 1 / Delta
-* Delta (STIGAMMA) - shows the likelihood of an event
-* UP Option (STIGAMMA) - Call Option
-* DOWN Option (STIGAMMA) - Put Option
+* Profit Ratio(STIGAMMA) - Formula Profit Ratio - R = 1 / Delta
+* Delta(STIGAMMA) - shows the likelihood of an event
+* Option UP(STIGAMMA) - Call Option
+* Option DOWN(STIGAMMA) - Put Option
 
 Types of options
 There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. Binary options vary by:
