@@ -1,9 +1,10 @@
+# Executive summary
 > Cryptocurrency trading, do mining, conduct an ICO - you are a trader!
 >
 >When you trade a cryptocurrency, do mining, conduct an ICO, manage the clients' cryptocurrency - you are a CryptoFund!
 >
 >When you do not trading, you don’t do mining, you don’t take cryptocurrency in management, but you can punish if these bastards done wrong - you are the Creator Ethereum!
-# Executive summary
+
 ![stigamma_kartina](https://user-images.githubusercontent.com/36295395/51088744-a39aff00-1774-11e9-8c02-ef4bfa0bc8b7.jpg)
 ## We are all Traders!
 ### We, or:
