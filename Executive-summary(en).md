@@ -367,18 +367,7 @@ Here is the construction of
 Having made such a construction, the trader plans that in March 2019. Bitcoin will be either above $ 5000 or below $ 4000. If the price is in the "unprofitable" range for the trader, he does not pay for the position and can always rally it.
 > When trading options, each of your bets is not finite, but always extended in TIME and at the same time - stock fluctuations are always amplitude!
 
-## Who are our bidders.
-### Active traders.
-Professionals who have made trading their work. Speculators options. Hedger traders. Arbitrators Many of them came from classic investments with working tools. Accustomed to charts, lines and other pribludam with Forex interfaces. 
-Some create their own trading robots. They consider themselves to be a special intellectual caste (many are specialists in IT and in analytical fields).
-### Large holder.
-Weighted investor. Prefers long positions and long term. Uses the purchase of an option to insure its open position on the cryptocurrency exchange. Injects deliberately, only through a proven authority. Insures loans issued in cryptocurrency.
-### Crypto fanat.
-Earn mainly on the timely entry into an interesting currency. Follow the news from the world of crypto, gaining a portfolio and periodically rebalance.
-### Beginners.
-The desire to make money is what always and everywhere moves. This is a welcome face both from brokers and in any story “How to make money at home on the couch from the Internet ...”. Quick earnings and little friction are key to attracting success.
-### Institutional.
-Provides not only their own interests. Responsible to their customers. It can act as a cryptographic fund, insuring depositors' money through the options trading platform.
+
 ## Trading platform
 The advantages of the platform STIGAMMA.
 
