@@ -410,7 +410,7 @@ In January 2019 we are launching the Demo version of the Trading Platform, thank
 
 ### Demo version of the Trading Platform
 
-![demoversia](https://user-images.githubusercontent.com/36295395/50735299-f3e6ef80-11bd-11e9-8916-680112d82126.jpg)
+![demoversia](https://user-images.githubusercontent.com/36295395/51086741-68400680-175b-11e9-84db-9c837bff4846.jpg)
 
 The main objectives of the demo platform:
 * Familiarity with the market options STIGAMMA. An opportunity for a trader to see how the trading platform works, what basic mechanisms lie in changing profit ratios. Learn the principles of opening and closing positions.
