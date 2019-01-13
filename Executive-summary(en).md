@@ -1,7 +1,9 @@
+> Cryptocurrency trading, do mining, conduct an ICO - you are a trader!
+>
+>When you trade a cryptocurrency, do mining, conduct an ICO, manage the clients' cryptocurrency - you are a CryptoFund!
+>When you do not trading, you don’t do mining, you don’t take cryptocurrency in management, but you can punish if these bastards done wrong - you are the Creator Ethereum!
 # Executive summary
-
-![glavnay](https://user-images.githubusercontent.com/36295395/50734624-b16be580-11b2-11e9-8467-93b5aeaeda49.jpg)
-
+![stigamma_kartina](https://user-images.githubusercontent.com/36295395/51088744-a39aff00-1774-11e9-8c02-ef4bfa0bc8b7.jpg)
 ## Table of contents
 This is a real story. The events of which are described occurred on our planet in the last hundreds of years. 
 At the request of the fabulously enriched Traders, the names of the characters have been changed. 
