@@ -392,7 +392,7 @@ All technical solutions of the trading platform are described in the [White Pape
 ## Road map
 Hi, I am Ilya Vorchuk, CTO project STIGAMMA. Let's start with the technical part!
 
-![foto_vorchuk](https://user-images.githubusercontent.com/36295395/50735293-c0a46080-11bd-11e9-8548-59e2987e9f4c.png)
+![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/51089479-f083d300-177e-11e9-8d91-6e6adfecf84e.jpeg)
 
 In January 2019 we are launching the Demo version of the Trading Platform, thanks to which the trader will be able to study all the features of the STIGAMMA options market. Coins on this account will not be real, but virtual. The trader will be able to buy and sell options without worrying about real spending.
 
