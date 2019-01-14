@@ -552,7 +552,7 @@ More detailed statistics offered for sale of coins before the introduction of th
 
 ![holderdca](https://user-images.githubusercontent.com/36295395/50735683-c8ff9a00-11c3-11e9-8f2d-957d463bad53.jpg)
 
-### Ico
+### ICO
 For ICO, 20,000,000 DCA tokens were reserved. 
 ICO starts at 08:00:00 UTC 01.22.2018 and ended 08:00:00 07/01/2018 The period of the ICO from 08:00:00 UTC 01.22.2018 before 08:00:00 UTC 01.07.2018 price $ 0.01. 
 We sold 12,500,000 tokens for a total of $ 161,000. For investors worth more than 10% of the total ICO, we offered a separate 25% discount.
@@ -576,7 +576,7 @@ The potential number of option trading clients starts from 0.1% of active trader
 
 The commission is 5%. If all participants made only one transaction per month, then the minimum profit per month will be $ 20'045 in DCA tokens.
 
-### Economy Tokaen DCA
+### Economy Token DCA
 The DCA token is an internal token of the STIGAMMA platform. That is, you want to trade options - you need to buy a DCA token. We did not run Bounty programs and do not run AirDrop. We believe that these are not subscribers and not early users - those who will aggressively sell tokens at the time of entering the stock exchange. We are well aware of all our major buyers, so we are confident that the price on the exchange will be stable at the time of entering the exchange.
 
 ### Hold options DCA
@@ -654,7 +654,7 @@ While many of his friends who trade on classical exchanges, Alexey has been trad
 > Alexey: "I really like working on this project. We do everything differently compared to other exchanges, and it is really interesting to see how this will develop. I can't wait to see how the trading platform works! We offer a new financial tool for the whole community of bitcoin traders around the world "
 
 We are not trying to change the systems that have evolved over decades, we want to supplement them. With the advent of blockchain technology and the possibility of writing tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. introducing elements of decentralization and withdrawal of a bidder from under a single central administration. Close the interests of players on each other on the principle of "No one trusts anyone."
-
+## [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#risk-factors)
 ## Conclusion
 STIGAMMA options were originally conceived as a simplified version of stock options, providing access to their use by non-professional traders in the trading of classic stock options.
 
