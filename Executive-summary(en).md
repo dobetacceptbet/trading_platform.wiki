@@ -304,7 +304,7 @@ This is a fair argument! The smaller the probability of making an event, the gre
 ### Bitcoin insurance.
 Again to the cars.
 
-картинка страховки
+![strachovka](https://user-images.githubusercontent.com/36295395/51110718-9f212580-180a-11e9-80c1-aa2d71a18fb8.jpg)
 
 You bought a car and insured it against an accident. What does it mean?
 
