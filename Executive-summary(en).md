@@ -3,7 +3,7 @@
 >
 >When you trade a cryptocurrency, do mining, conduct an ICO, manage the clients' cryptocurrency - you are a CryptoFund!
 >
->When you do not trading, you don’t do mining, you don’t take cryptocurrency in management, but you can criticize if those bitches did wrong - you are the Creator Ethereum!
+>When you do not trading, you don’t do mining, you don’t conduct an ICO, but you can criticize if those bitches did wrong - you are the Creator Ethereum!
 
 ![kartinka2](https://user-images.githubusercontent.com/36295395/51108967-cc6ad500-1804-11e9-858a-feab5e76a037.jpg)
 ## We are all Traders!
