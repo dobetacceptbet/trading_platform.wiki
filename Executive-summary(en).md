@@ -98,10 +98,8 @@ For example:
 
 ### Types of options
 There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. Binary options vary by:
-
-traded on the stock exchange (trading mainly between large funds)
-gaming - which are mainly offered by Forex companies. They are the most affordable options for the consumer.
-Compare, in an accessible form, the Exchange, Binary (gaming) and STIGAMMA options.
+* traded on the stock exchange (trading mainly between large funds)
+* gaming - which are mainly offered by Forex companies. They are the most affordable options for the consumer.
 
 THE NUMBER OF TRADERS trading in binary options is more than 95% of the total number of all those who trade options!
 
