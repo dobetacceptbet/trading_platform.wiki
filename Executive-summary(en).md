@@ -108,6 +108,8 @@ THE NUMBER OF TRADERS trading in binary options is more than 95% of the total nu
 ![kolichestvotraders](https://user-images.githubusercontent.com/36295395/51026654-10a96b80-15a0-11e9-8dd2-e20d43927ed3.jpg)
 
 But the amount of money they trade less than 5% of the total options market!
+
+## Compare Vanilla, Binary and STIGAMMA options.
 ## The condition for the option is ...
 * Vanilla options - Bitcoin delivery at strike price.
 * Binary options - getting a win when reaching a predetermined specific price for Bitcoin.
