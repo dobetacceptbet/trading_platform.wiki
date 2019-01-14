@@ -266,6 +266,53 @@ Options (STIGAMMA options) - these are options, the condition of which is whethe
 
 ![optionlevopravo](https://user-images.githubusercontent.com/36295395/50735060-74572180-11b9-11e9-86f4-f829066c39e9.jpg)
 ![options_enpng](https://user-images.githubusercontent.com/36295395/50735082-eb8cb580-11b9-11e9-8031-b57bdebe1685.png)
+### What are the main functions of options?
+* The first function is the ability to multiply your capital.
+* The second is to insure an open market position against a negative scenario.
+
+And now we will describe everything in detail!
+
+### Multiply capital.
+Imagine two debaters. The first, Vova, claims that the price of Bitcoin in a month will be above $ 7,000 (now $ 4,000). The second, Donald, says that the price will be below $ 7,000? But Vova is not a fool, and putting on an argument $ 100 asks - And how much, Donald, will you bet? And here is the question! If now the price would be $ 7,000 and they would argue, then the probability would be 50/50. And now the price is $ 4000 and up to $ 7000 she still has to go and go!
+
+картинка спорщиков
+
+Therefore, we need to calculate the probability with which in a month the price will be above $ 7000.
+
+What does it depend on?
+
+* From the price of Bitcoin - once.
+
+If now the price was $ 6000 with a similar dispute, it is clear that the probability would be HIGHER than with the current $ 4000. The closer the current price to the price of the dispute, the higher the probability that in a month we will be higher than the price of the dispute. And vice versa: The further the current price from the price of the dispute, the probability is BELOW!
+
+* From the time left to the end of the dispute - two.
+
+If the dispute ended tomorrow, it is clear that the probability of reaching $ 7,000 is LOWER than in a month. And vice versa: If the dispute ended in six months, then the probability that the price will reach $ 7000 is ABOVE!
+
+* And the third is the volatility of the bitcoin price change.
+
+It is also called - the range of prices in a certain period of time. If the price of Bitcoin changed by 10-15% per day, then the probability that in a month we will reach $ 7000 HIGHER than now, when we are "treading water"
+
+Let us return to our debaters.
+
+Vova calculated that the probability that in a month the price of Bitcoin will be above $ 7,000 is 20%. It divides the unit by 0.2 (in shares) and calculates the profit ratio. He is equal to 5. And so he makes a proposal to Donald. I bet $ 100 on the argument that in a month the price will be above $ 7000, if I win, then you pay me 100 * 5 (profit ratio) = $ 500
+
+This is a fair argument! The smaller the probability of making an event, the greater the gain and vice versa, the higher the probability - the smaller the profit.
+
+**In this way, Vova can increase his amount fivefold (if Donald agrees).**
+
+### Bitcoin insurance.
+Again to the cars.
+
+картинка страховки
+
+You bought a car and insured it against an accident. What does it mean?
+
+If nothing happens, then you are fine. You operate the car and everything is fine. But, if an accident happens, the insurance will pay you a loss. You did not think that insuring a car, in fact, you made a bet that you will make an accident! Yes, you do not want this, but you have bet on it. And if you have an accident, you have a gain in the form of insurance compensation.
+
+Similarly, with the purchase of Bitcoin. You bought it and if the price rises, then you are fine. For you, an accident, this is when the price went down! Therefore, you need to bet on the price drop. The deeper you bet, the higher the profit ratio (for you refund) will be!
+
+**Thus, you insure your purchased Bitcoin from falling prices. Insurance compensation will cover you for the loss of Bitcoin.**
 
 ## Duties and Rights of the Buyer and the Seller STIGAMMA options
 The option buyer, when fulfilling the conditions of the option, has the right to demand the amount in the amount of the amount spent multiplied by the profit ratio, which was fixed at the time of the option purchase. 
