@@ -158,7 +158,7 @@ This is what the Binary Options terminal looks like.
 
 ![terminal_binarny](https://user-images.githubusercontent.com/36295395/50734917-79b36c80-11b7-11e9-992b-413ba44e6f37.jpg)
 
-Two buttons - Buy and Sell! And the size of the payment. You invest $ 1 - you win, you get $ 1.75, you lose - $ 0. Player expectation is negative. In the long run, the player loses all his money.
+Two buttons - Buy and Sell! And the size of the payment. You invest $ 1 - you win, you get $ 1.75, you lose - $ 1. Player expectation is negative. In the long run, the player loses all his money.
 
 **STIGAMMA options**
 * Delta - shows the probability of the event.
