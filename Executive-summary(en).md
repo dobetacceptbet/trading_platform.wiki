@@ -275,7 +275,7 @@ And now we will describe everything in detail!
 ### Multiply capital.
 Imagine two debaters. The first, Vova, claims that the price of Bitcoin in a month will be above $ 7,000 (now $ 4,000). The second, Donald, says that the price will be below $ 7,000? But Vova is not a fool, and putting on an argument $ 100 asks - And how much, Donald, will you bet? And here is the question! If now the price would be $ 7,000 and they would argue, then the probability would be 50/50. And now the price is $ 4000 and up to $ 7000 she still has to go and go!
 
-картинка спорщиков
+![spor](https://user-images.githubusercontent.com/36295395/51111405-05a74300-180d-11e9-9ce9-671baf29ba6e.jpg)
 
 Therefore, we need to calculate the probability with which in a month the price will be above $ 7000.
 
