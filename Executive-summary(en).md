@@ -51,6 +51,8 @@ Margin trading is:
 But, so that everything is understandable language, I suggest to look at it on the example of driving a car!
 
 Go!
+
+![shema](https://user-images.githubusercontent.com/36295395/50374596-82297600-0601-11e9-95f3-d83d84beb170.jpg)
 ### The easiest. Bitcoin trading.
 Buying Bitcoin can be compared to riding a small car. Sat down and went. 
 It can be overclocked, but it is unpredictable. Constantly breaks. 
