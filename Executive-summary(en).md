@@ -37,7 +37,7 @@ You need to decide who you are for your purposes, the insurance company or its c
 ### AND...
 Conclude a contract, the subject of which will be "Changing the price of Bitcoin in a week, month or quarter", through STIGAMMA options.
 
-![shema](https://user-images.githubusercontent.com/36295395/50374596-82297600-0601-11e9-95f3-d83d84beb170.jpg)
+![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 ## As we see the crypt trading market!
 > The root of successful trading lies not in the ability to correctly predict the market, but in the sequence of the correct actions of the trader, both when the forecast has come true and when it has failed.
 
