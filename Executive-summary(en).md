@@ -18,41 +18,46 @@
 
 **Institutional.** We provide not only our own interests, but the interests of our customers. We can act as a cryptographic fund.
 
-If you find yourself, then our offer will interest you. STIGAMMA options are the possibility of margin trading in cryptocurrency without leverage.
+### What unites us?
+Receiving a profit. And what if I bought Bitcoin at $ 20,000 or $ 10,000?
 
-## Where to begin?
-Call your insurance company and ask ... Can I insure my purchased Bitcoins from falling prices? 
-For this, I will pay you a small insurance premium, and if the price falls, you will compensate me for all my losses! 
-What will answer you from the insurance company? Or rude or hang up.
+Unfortunately, there are indeed quite a large number of traders and investors who bought Bitcoins for exactly $ 20,000, but who have not dared to part with them until today, hoping that sooner or later it will cost much more.
 
-But, in the world of options, this is a completely normal question. 
-Just do not need to call anyone, you just need to open the terminal trading options STIGAMMA.
+### Hence the question!
+How to trade without predicting future price quotes, but to have a tool through which you can insure purchased Bitcoin against a price drop.
 
-## And all?
-No, and now, set the goal to ACCEPT the bet that the price of Bitcoin in a month will be below $ 10,000. 
-The bookmaker will tell you that you can only make a bet with him. 
-And then ... about Bitcoin, he heard, and the stakes do it not to him.
+### Where to begin?
+Call your insurance company and ask ... Can I insure my purchased Bitcoins from falling prices? For this, I will pay you a small insurance premium, and if the price falls, you will compensate me for all my losses! What will answer you from the insurance company? Or rude or hang up.
 
-This is possible only by trading options. 
-To conclude any dispute, the subject of which will be "What price of Bitcoin will be in a week, month or quarter," 
-is possible only through trading options STIGAMMA.
+But, in the world of options, this is a completely solvable question. Just do not need to call anyone, you just need to open the terminal trading options STIGAMMA.
+
+### And then what?
+You need to decide who you are for your purposes, the insurance company or its client?
+
+### AND...
+Conclude a contract, the subject of which will be "Changing the price of Bitcoin in a week, month or quarter", through STIGAMMA options.
+
 ![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
-## Vision
-There are several ways to trade Bitcoins:
-* Buy BTCUSD and hold, this is called spot trading.
-* To trade futures on BTCUSD, this is called trading with leverage.
-* Trade options on the platform STIGAMMA.
+## As we see the crypt trading market!
+> The root of successful trading lies not in the ability to correctly predict the market, but in the sequence of the correct actions of the trader, both when the forecast has come true and when it has failed.
 
-Let's take a closer look at these methods. But, so that everything is understandable language, I suggest to look at it on the example of driving a car!
+Margin trading is:
+* BTCUSD futures trading, this is called trading with leverage.
+* Trading options on the platform STIGAMMA.
+
+> Bitcoin trading is not margin trading, it's just ... Bitcom trading!
+
+### Let's take a closer look at these methods. 
+But, so that everything is understandable language, I suggest to look at it on the example of driving a car!
 
 Go!
-### The first way.
+### The easiest. Bitcoin trading.
 Buying Bitcoin can be compared to riding a small car. Sat down and went. 
 It can be overclocked, but it is unpredictable. Constantly breaks. 
 Only the rear speed can stop and turn on. Twitches, but goes. 
 And the driver realizes that sooner or later he will come somewhere!
 
-### The second way.
+### Increase the complexity, take leverage. We trade Bitcoin futures.
 Imagine that you put a v-eight with a capacity of 1500 hp on a small car. 
 And a gearbox that drives both back and forth at the same speed. 
 The driver is ecstatic, now he will drive from point A to point B in 5 seconds. But....
@@ -62,7 +67,7 @@ Because, in the small car, neither the suspension nor the steering equipment nor
 
 The same is true with Bitcoin futures traders with the 100th leverage. A small price movement against the trend - everything, a trader without money.
 
-### Third way
+### Third way. Trading options STIGAMMA.
 You are on a car with the same 1500 hp, but not on a small car, but on a comfortable SUV. 
 Both the brakes and the suspension and steering wheel completely control the wild speed and back and forth. 
 And you do not need to be a Formula 1 driver to drive this car. Sat down and went.
@@ -74,9 +79,10 @@ Stop loss is not needed here, you completely control your position wherever the 
 
 The answer to the question, How is this possible? will be described in detail in the following text!
 
-## Details
-Now there will be a lot of technical terms that we can decode for you.
-### Key concepts:
+### Let's start with common terms.
+And we will decode them as much as possible.
+
+### Important key concepts:
 * An option is an AGREEMENT. The buyer has the right, and the seller is obliged to do what is specified in the conditions for exercising the option.
 * In finance, the condition for exercising an option is if the price is above or below a certain strike price. 
 But it can be any. Come somewhere. Buy something. Get somewhere. Send somewhere. Order ... and much more.
@@ -96,26 +102,32 @@ For example:
 * Option UP(STIGAMMA) - Call Option
 * Option DOWN(STIGAMMA) - Put Option
 
-### Types of options
-There are options for stock (Vanilla) and Exotic. The most famous Exotic options are Binary options. Binary options vary by:
-* traded on the stock exchange (trading mainly between large funds)
-* gaming - which are mainly offered by Forex companies. They are the most affordable options for the consumer.
+### In the financial world, options vary by:
+Exchange (Vanilla) and Exotic.
 
-THE NUMBER OF TRADERS trading in binary options is more than 95% of the total number of all those who trade options!
+The most famous exotic options are Binary Options.
+> Binary options are those who advertise everywhere? - Yes, it is them!; D
+
+Binary options are:
+* traded funds (they are mostly out of exchange);
+* gaming - which offer Forex companies and other organizers of binary options. They are the most affordable options for the consumer.
+
+Interesting, but true! The number of traders who trade binary options (gaming) is more than 95% of the total number of all those who trade options! The amount of money they trade less than 5% of the total options market!
 
 ![kolichestvotraders](https://user-images.githubusercontent.com/36295395/51026654-10a96b80-15a0-11e9-8dd2-e20d43927ed3.jpg)
 
-But the amount of money they trade less than 5% of the total options market!
+## Let's compare Vanilla, Binary and STIGAMMA options.
+The first and most important
 
-## Compare Vanilla, Binary and STIGAMMA options.
-## The condition for the option is ...
+### What is the condition to exercise the option!
 * Vanilla options - Bitcoin delivery at strike price.
 * Binary options - getting a win when reaching a predetermined specific price for Bitcoin.
 * STIGAMMA options - making a profit when the strike price for Bitcoin is reached.
 
 Yes, STIGAMMA Options are very similar to Binary Options, only Binary winnings, and STIGAMMA Profit, then we will understand why ...
 
-## Options apply to:
+### And why, in general, we need options!
+They are used for:
 * Vanilla options - trading, risk hedging prices for Bitcoin.
 * Binary options - Gambling (you can not trade, just buy), the beneficiary of the game is the organizer of binary options.
 * STIGAMMA option - trading, hedging risks for Bitcoin prices.
@@ -123,28 +135,26 @@ Yes, STIGAMMA Options are very similar to Binary Options, only Binary winnings, 
 Binary options is a gamble. I made a bet and have to wait for what will happen. 
 Vanilla and STIGAMMA options are financial instruments for trading and hedging risks!
 
-## Options classified on the rise and fall in prices for Bitcoin:
+### And options, among themselves, as it is divided?
+Yes, the option owner is counting on either a rise or fall in the price of Bitcoin:
 * Vanilla options
-  * Call options (up) - The buyer has the right to buy Bitcoin at the strike price.
-  * Put options (down) - The buyer has the right to sell Bitcoin at the strike price.
+Call options (growth) / Put options (fall)
 * Binary options
-  * Call options (up) - The buyer has the right to get a win if the price is higher than the fixed price.
-  * Put options (down) - The buyer has the right to receive a win if the price is below the fixed price.
+Call options (growth) / Put options (fall)
 * STIGAMMA options
-  * options UP - The buyer has the right to make a profit if the price is higher than the strike price.
-  * Options DOWN - The buyer has the right to make a profit if the price is below the strike price.
+options UP (growth) / options DOWN (fall)
 
 STIGAMMA options differ by name, but this is because we do not adjust to anyone. 
 But technically our UP is Call and DOWN is Put.
 
-## The main characteristics of options (Greeks):
-**Vanilla options:**
-* Delta shows how much the option price will change if the price of Bitcoin changes by one dollar.
-* Gamma shows how much the delta will change when the Bitcoin price changes by one dollar.
-* Tetta shows how many dollars the option price looses in one day.
-* Vega shows how the option price changes when volatility changes.
-* Ro shows how much the price will change if the interest rate changes.
-* Second order Greeks show how one Greek depends on another (Whole Greek Wedding): Vomma, Vanna, etc.
+### What does option prices depend on?
+The price of options is calculated using the Black-Scholes formula. And through this formula, the basic parameters are derived (they are called Greeks):
+### Vanilla options:
+* Delta shows how much the price of an option changes when the price of a Bitcoin changes;
+* Gamma shows how much the delta changes;
+* Tetta shows how much an option loses every day;
+* Vega shows how the price changes when volatility changes;
+* There are also Ro (depending on the interest rate), Greeks of the second order (Whole Greek wedding): Vomma, Vanna, etc.
 
 This is what the trader terminal Vanilla Options looks like.
 
@@ -152,15 +162,13 @@ This is what the trader terminal Vanilla Options looks like.
 
 It's simple, Call left, Put right, in the center of Strike. How do you? Want to trade - Go! It’s not too late to learn!
 
-**Binary options** - no characteristics (Greeks).
-
+### Binary options - no characteristics (Greeks).
 This is what the Binary Options terminal looks like.
 
 ![terminal_binarny](https://user-images.githubusercontent.com/36295395/50734917-79b36c80-11b7-11e9-992b-413ba44e6f37.jpg)
 
 Two buttons - Buy and Sell! And the size of the payment. You invest $ 1 - you win, you get $ 1.75, you lose - $ 1. Player expectation is negative. In the long run, the player loses all his money.
-
-**STIGAMMA options**
+### STIGAMMA options
 * Delta - shows the probability of the event.
 * Gamma - shows how much the delta will change when the Bitcoin price changes by one dollar.
 * Tetta - shows how much to change Delta in one day.
@@ -175,7 +183,7 @@ The Greeks in Vanilla Options were singled out because option pricing is calcula
 Basically, this is the Black-Scholes-Merton formula. 
 Since STIGAMMA options are an optional construction from Vanilla options, we also have Greeks, but their number and influence is greatly reduced.
 
-## Maximum Risks:
+### Well, what risks do I incur when buying and selling options?
 * Vanilla options - for Buyers of options - the premium paid upon purchase. For option sellers, the risk is unlimited.
 * Binary options - for Buyers of options - the amount paid for the purchase. The seller can only be the Organizer of binary options!
 * STIGAMMA options - for Buyers of options - the premium paid upon purchase. For option sellers - the risk is limited to the amount reserved for the Buyer (the amount spent by the Buyer multiplied by the profit ratio).
@@ -185,7 +193,8 @@ The buyer, in all cases, can only lose the amount spent. And the seller? Look, i
 When trading STIGAMMA options, the Seller can lose only a reserved amount equal to the amount received 
 (from the Buyer) multiplied by the profit ratio.
 
-## The profit potential of options:
+### I must understand how much profit I will get!
+> In vanilla it is unlimited !:
 * Vanilla options - at Buyers - is not limited by anything. For Sellers - limited to the amount paid by the Buyer.
 * Binary options - for Buyers - is limited to the amount of winnings, which is less than the rate. (At a rate of $ 1, a profit of $ 0.75)
 * STIGAMMA option - for Buyers - is limited by the profit ratio. The profit is equal to the purchase amount multiplied by the profit ratio. For Sellers - limited to the amount paid by the Buyer.
@@ -196,7 +205,8 @@ For each day of owning an option you have to pay. For low volatility in the mark
 STIGAMMA options have limited the profit to the trader by the profit ratio, but for this, the trader can leave the position without a loss if the price went not in his direction. 
 He does not have to pay for owning an option. He almost does not notice the change in volatility and the most important thing is that he does not have a variation margin, which reflects the financial result of vanilla options! The STIGAMMA options trader at any moment knows how much he paid and how much he will receive, this is very Important!
 
-## The amount that should be on the account:
+### How does the amount on my account change when I trade options?
+This is called margin, we have margin trading:
 * Vanilla options - For buyers - the purchase amount (+ commission) is debited from the account, For sellers - in most cases it is equal to the current position margin (calculated by the exchange and the broker, it may be different for different brokers).
 * Binary options - For buyers - the amount spent on the purchase of an option (+ commission).
 * STIGAMMA options - For buyers - the purchase amount is frozen, For sellers - the amount that must reimburse all expenses is frozen, under unfavorable conditions for the Seller. Equal to the value of the purchase multiplied by the profit ratio.
