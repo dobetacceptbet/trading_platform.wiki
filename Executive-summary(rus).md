@@ -40,6 +40,22 @@
 
 ### И...
 Заключить контракт, предметом которого будет "Изменение цены на Биткоин через неделю, месяц или квартал", через опционы STIGAMMA. 
+
+### Содержание
+* [Начнем с общих терминов](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#lets-start-with-common-terms)
+* [Давайте сравним Ванильные, Бинарные и опционы STIGAMMA.](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#lets-compare-vanilla-binary-and-stigamma-options)
+* [Описание проекта](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#project-description)
+* [Опционы STIGAMMA](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#stigamma-options-1)
+  * [Какие основные функции опционов?](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#what-are-the-main-functions-of-options)
+  * [Калькулятор опционов](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#options-calculator)
+  * [Опционные конструкции](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#optional-designs)
+* [Торговая платформа](
+* [Целевая аудитория](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#the-target-audience)
+* [Токен DCA](
+* [Почему цена на токен будет расти?](
+* [Наша команда](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#our-team)
+* [Вывод](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#conclusion)
+
 ![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 ## Как мы видим рынок торговли крипты!
 > Корень успешной торговли заключен не в умении правильно прогнозировать рынок, а в последовательности правильных действий трейдера как при сбывшемся прогнозе, так и при несбывшемся.
