@@ -19,7 +19,7 @@
 **Institutional.** We provide not only our own interests, but the interests of our customers. We can act as a cryptographic fund.
 
 ### What unites us?
-Receiving a profit. And what if I bought Bitcoin at $ 20,000 or $ 10,000?
+Receiving a profit. And what if I bought Bitcoin at $ 15,000 or $ 10,000?
 
 Unfortunately, there are indeed quite a large number of traders and investors who bought Bitcoins for exactly $ 20,000, but who have not dared to part with them until today, hoping that sooner or later it will cost much more.
 
