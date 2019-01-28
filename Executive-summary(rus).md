@@ -49,12 +49,14 @@
   * [Какие основные функции опционов?](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#what-are-the-main-functions-of-options)
   * [Калькулятор опционов](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#options-calculator)
   * [Опционные конструкции](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#optional-designs)
-* [Торговая платформа](
+* [Торговая платформа](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#trading-platform)
+* [Дорожная карта](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#road-map)
 * [Целевая аудитория](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#the-target-audience)
-* [Токен DCA](
-* [Почему цена на токен будет расти?](
+* [Токен DCA](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#dca-token)
+* [Почему цена на токен будет расти?](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#why-the-price-of-the-token-will-grow)
 * [Наша команда](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#our-team)
 * [Вывод](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#conclusion)
+* [Дополнительные источники информации](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(rus)#additional-sources-of-information)
 
 ![stigamma_black_white_png_new](https://user-images.githubusercontent.com/36295395/50854890-5e06bc80-1397-11e9-9c16-2f3c32d51152.png)
 ## Как мы видим рынок торговли крипты!
@@ -635,10 +637,6 @@ Token Holder: [0x7dbb125435e98518154804911a42d8f8771ca5cd](https://etherscan.io/
 Игорь бросает вызов сложным задачам и уже разработал сложнейшие программы основанные на нейронных сетях, прежде чем его втянули в проект STIGAMMA. Он полностью посвящен разработке STIGAMMA Trading platform.
 
 > Игорь: «Криптография и, в частности, криптоконверсии, все больше и больше продвигают современный мировой прогресс. Крипто-энтузиасты меняют историю рынка деривативов».
-
-![1](https://user-images.githubusercontent.com/36295395/50635204-4deb7900-0f62-11e9-85a0-4538c440fc27.jpg)
-
-
 
 МЫ не пытаемся изменить системы, которые складывались десятилетиями, мы хотим их дополнить. С приходом технологии блокчейн и возможность написания токенов с собственными правилами все изменилось. Мы можем предложить трейдерам усовершенствованный аналог существующей реальности. внеся в нее элементы децентрализации и вывода участника торгов из-под единого центрального управления. Замкнуть интересы игроков друг на друга по принципу «Никто не доверяет никому».
 ## [Факторы Риска](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper(rus)#%D0%A4%D0%90%D0%9A%D0%A2%D0%9E%D0%A0%D0%AB-%D0%A0%D0%98%D0%A1%D0%9A%D0%90)
