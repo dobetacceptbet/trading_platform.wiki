@@ -36,7 +36,7 @@ You need to decide who you are for your purposes, the insurance company or its c
 
 ### AND...
 Conclude a contract, the subject of which will be "Changing the price of Bitcoin in a week, month or quarter", through STIGAMMA options.
-### The content of our Executive Summory
+### If at all very quickly!
 * [Let's start with common terms.](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#lets-start-with-common-terms)
 * [Let's compare Vanilla, Binary and STIGAMMA options.](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#lets-compare-vanilla-binary-and-stigamma-options)
 * [Project Description](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#project-description)
