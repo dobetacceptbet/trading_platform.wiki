@@ -52,6 +52,24 @@ But, so that everything is understandable language, I suggest to look at it on t
 
 Go!
 
+### Content
+### Содержание
+* [Let's start with common terms.](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#lets-start-with-common-terms)
+* [Let's compare Vanilla, Binary and STIGAMMA options.](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#lets-compare-vanilla-binary-and-stigamma-options)
+* [Project Description](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#project-description)
+* [STIGAMMA Options](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#stigamma-options-1)
+  * [https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#what-are-the-main-functions-of-options)
+  * [Options Calculator](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#options-calculator)
+  * [Optional designs](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#optional-designs)
+* [Trading platform](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#trading-platform)
+* [Road map](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#road-map)
+* [The target audience.](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#the-target-audience)
+* [DCA Token](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#dca-token)
+* [Why the price of the token will grow?](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#why-the-price-of-the-token-will-grow)
+* [OUR TEAM](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#our-team)
+* [Conclusion](https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#conclusion)
+
+
 ![shema](https://user-images.githubusercontent.com/36295395/50374596-82297600-0601-11e9-95f3-d83d84beb170.jpg)
 ### The easiest. Bitcoin trading.
 Buying Bitcoin can be compared to riding a small car. Sat down and went. 
