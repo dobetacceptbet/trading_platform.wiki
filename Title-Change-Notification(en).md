@@ -1,3 +1,5 @@
+![verchniy_logo](https://user-images.githubusercontent.com/36295395/52111940-301f3b80-2616-11e9-921f-48eb1025b67d.jpg)
+
 26.11.2018г.
 
 DoBETacceptBET notifies you that due to the fact that our project is not aimed at organizing gambling and we are not an organizer of gambling, It was decided to change the name of the project.
