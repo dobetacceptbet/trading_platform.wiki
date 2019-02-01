@@ -1,4 +1,4 @@
-![verchniy_logo](https://user-images.githubusercontent.com/36295395/52111745-99527f00-2615-11e9-97e8-5c6ef8b077d1.jpg)
+![verchniy_logo](https://user-images.githubusercontent.com/36295395/52111940-301f3b80-2616-11e9-921f-48eb1025b67d.jpg)
 
 ## Добро пожаловать в Stigamma.
 Stigamma - веб-сервис для торговли опционами. 
