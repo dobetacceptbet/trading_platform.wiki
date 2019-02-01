@@ -1,4 +1,4 @@
-![verchniy_logo](https://user-images.githubusercontent.com/36295395/52111940-301f3b80-2616-11e9-921f-48eb1025b67d.jpg)
+![stigamma_black_full](https://user-images.githubusercontent.com/36295395/52117207-34eaec00-2624-11e9-9d9c-b94758fd5c65.png)
 
 ## Добро пожаловать в Stigamma.
 Stigamma - веб-сервис для торговли биржевыми опционами. Это не бинарные опционы. 
