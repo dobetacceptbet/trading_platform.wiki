@@ -1,4 +1,4 @@
-![glavnaypng](https://user-images.githubusercontent.com/36295395/50996059-ffc21100-1531-11e9-915f-01d1ff6ab780.png)
+![belay_na_cinem_orang](https://user-images.githubusercontent.com/36295395/52168131-1295c300-2737-11e9-9998-7dd9f63fe81a.jpg)
 >Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))
 >### **STIGAMMA - the name of our project.**
 >Therefore, we changed the name in all documents. All commitments and offers made from the old name DoBETacceptBET remain valid.
