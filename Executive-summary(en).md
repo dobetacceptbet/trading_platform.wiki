@@ -5,7 +5,7 @@
 >
 >When you do not trading, you don’t do mining, you don’t manage the clients, but you can criticize if those bitch..s did wrong - you are the Creator Ethereum!
 
-![kartinka2](https://user-images.githubusercontent.com/36295395/51108967-cc6ad500-1804-11e9-858a-feab5e76a037.jpg)
+![treydery](https://user-images.githubusercontent.com/36295395/52168225-82587d80-2738-11e9-993e-54e5727908d5.jpg)
 ## We are all Traders!
 ### We, or:
 **Active traders.** - Professionals who have made trading their work. Speculators, hedgers, arbitrageurs. With its trading tools. Accustomed to schedules and considering themselves to be a special intellectual caste (many of us are specialists in IT and in analytical fields).
