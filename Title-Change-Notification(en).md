@@ -1,4 +1,4 @@
-![verchniy_logo](https://user-images.githubusercontent.com/36295395/52111940-301f3b80-2616-11e9-921f-48eb1025b67d.jpg)
+![stigamma_black_full](https://user-images.githubusercontent.com/36295395/52167967-cf3a5500-2734-11e9-99e7-89fc60659366.png)
 
 26.11.2018г.
 
