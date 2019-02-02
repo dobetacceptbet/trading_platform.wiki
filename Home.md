@@ -1,5 +1,6 @@
 Due to the fact that our service is not in any way the organizer of gambling, we are rebranding and [change the name of our project.](https://github.com/dobetacceptbet/trading_platform/wiki/Title-Change-Notification(en))!
-![stigamma_black_full](https://user-images.githubusercontent.com/36295395/52117207-34eaec00-2624-11e9-9d9c-b94758fd5c65.png)
+![stigamma_black](https://user-images.githubusercontent.com/36295395/52167947-5fc46580-2734-11e9-953a-986415bb071b.png)
+
 ## Beginning
 To get the basic concepts of the STIGAMMA trading platform, visit [http://stigamma.com](http://stigamma.com). 
 
