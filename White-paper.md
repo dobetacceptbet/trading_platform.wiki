@@ -3,7 +3,7 @@ Due to the fact that our service is not in any way the organizer of gambling, we
 ### STIGAMMA - the name of our project.
 Therefore, we changed the name in all documents. All commitments and offers made from the old name STIGAMMA remain valid.
 
-![glavnaypng](https://user-images.githubusercontent.com/36295395/51089627-7a34a000-1781-11e9-8a3f-b081f20699d8.png)
+![belay_na_cinem_orang](https://user-images.githubusercontent.com/36295395/52168131-1295c300-2737-11e9-9998-7dd9f63fe81a.jpg)
 
 Options, at an early stage, were perceived as a radical development in finance, being the first example of trading promises / commitments for money. In the financial world, any commitment is worth the money. The main difficulty is how to guarantee their execution. With the arrival of stock exchanges, a controller / guarantor has appeared that controls the fulfillment by participants of their obligations. The higher the volume of options trading, the more reliable is the institution of guaranteed payments to all participants. Options have been transformed, and today - options pricing has a multidimensional nonlinearity.
 
