@@ -482,10 +482,6 @@ In case of detection of errors in the platform, we reserve the right to suspend 
 
 The date of putting the trading platform into operation is officially published on the website [www.stigamma.com](www.stigamma.com) Trader-tester does not bear any costs, we credit the tester to his wallet 1'000 DCA.
 
-Hi, I'm Alexei Tarabanov, CMO project STIGAMMA. I will describe the promotion of the project!
-
-![foto_tarabanov](https://user-images.githubusercontent.com/36295395/50735346-a6b74d80-11be-11e9-8092-9ee960238a14.jpg)
-
 Let's start by defining the target audience (CA) and studying the User.
 ### The target audience.
 The key interest is real cryptocurrency traders who trade almost daily.
