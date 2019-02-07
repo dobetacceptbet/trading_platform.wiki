@@ -509,8 +509,6 @@ Igor challenges complex tasks and has already gotten worked out the most complic
 
 > Igor: "Cryptography and, in particular, cryptoconversion, are increasingly promoting modern world progress. Crypto enthusiasts are changing the history of the derivatives market. "
 
-![tarabanov_140_140](https://user-images.githubusercontent.com/36295395/45426988-64fe1680-b6a6-11e8-9dd9-a0591cbf9628.jpeg)
-
 ![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/51089479-f083d300-177e-11e9-8d91-6e6adfecf84e.jpeg)
 
 ### CTO:  Ilya Varchuk
