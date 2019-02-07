@@ -665,9 +665,6 @@ Igor challenges the complex tasks and has already developed the most complex pro
 
 > Igor: “Cryptography and, in particular, cryptoconversion, more and more advance modern world progress. Crypto enthusiasts are changing the history of the derivatives market. ”
 
-
-![foto_tarabanov](https://user-images.githubusercontent.com/36295395/50735346-a6b74d80-11be-11e9-8092-9ee960238a14.jpg)
-
 We are not trying to change the systems that have evolved over decades, we want to supplement them. With the advent of blockchain technology and the possibility of writing tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. introducing elements of decentralization and withdrawal of a bidder from under a single central administration. Close the interests of players on each other on the principle of "No one trusts anyone."
 ## [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#risk-factors)
 ## Conclusion
