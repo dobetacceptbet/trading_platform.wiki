@@ -511,13 +511,6 @@ Igor challenges complex tasks and has already gotten worked out the most complic
 
 ![tarabanov_140_140](https://user-images.githubusercontent.com/36295395/45426988-64fe1680-b6a6-11e8-9dd9-a0591cbf9628.jpeg)
 
-### CMO:  Alexey Tarabanov
-CryptoEnthusiast - Crypto trader
-
-He was interested in Bitcoin in 2016, and soon after that he started trading on crypto currency exchanges. While many of his friends, trading on classic exchanges, Alexey daily traded crypto-currencies in early 2017. Mainly the market and arbitration. At the same time he taught the course of trading in crypto currency. As an experienced crypto trader, Alexey is closely connected with the development of the trading platform. In 2017, he joined the STIGAMMA.
-
-> Alexey: "I really like to work on this project, we do everything differently compared to other exchanges, and it's really interesting to see how this will evolve, I can not wait to see how the trading platform will work!" We propose a new financial tool to the entire community of bitcoin traders around the world "
-
 ![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/51089479-f083d300-177e-11e9-8d91-6e6adfecf84e.jpeg)
 
 ### CTO:  Ilya Varchuk
