@@ -668,14 +668,6 @@ Igor challenges the complex tasks and has already developed the most complex pro
 
 ![foto_tarabanov](https://user-images.githubusercontent.com/36295395/50735346-a6b74d80-11be-11e9-8092-9ee960238a14.jpg)
 
-### CMO: - **[Alexey Tarabanov](https://vk.com/id415796677)** 
-Crypto enthusist - Crypto trader
-
-He became interested in Bitcoin in 2016, and soon after that he began trading on cryptographic currency exchanges. 
-While many of his friends who trade on classical exchanges, Alexey has been trading cryptocurrencies daily since the beginning of 2017. Mostly market and arbitrage. At the same time he taught a cryptocurrency trading course. As an experienced crypto trader, Alexey is closely associated with the development of the trading platform. In 2017, he joined STIGAMMA.
-
-> Alexey: "I really like working on this project. We do everything differently compared to other exchanges, and it is really interesting to see how this will develop. I can't wait to see how the trading platform works! We offer a new financial tool for the whole community of bitcoin traders around the world "
-
 We are not trying to change the systems that have evolved over decades, we want to supplement them. With the advent of blockchain technology and the possibility of writing tokens with their own rules, everything has changed. We can offer traders an improved analogue of the existing reality. introducing elements of decentralization and withdrawal of a bidder from under a single central administration. Close the interests of players on each other on the principle of "No one trusts anyone."
 ## [RISK FACTORS](https://github.com/dobetacceptbet/trading_platform/wiki/White-paper#risk-factors)
 ## Conclusion
