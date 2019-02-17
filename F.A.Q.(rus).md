@@ -16,7 +16,7 @@
 * [Что такое опционы UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-are-options-up)
 * [Что такое опционы DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-are-options-down)
 * [Что такое коэффициент Ratio?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-is-ratio-ratio)
-* [Зачем нужны опционы STIGAMMA?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#%D0%97%D0%B0%D1%87%D0%B5%D0%BC-%D0%BD%D1%83%D0%B6%D0%BD%D1%8B-%D0%91%D0%B0%D1%80%D1%8C%D0%B5%D1%80%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BF%D1%86%D0%B8%D0%BE%D0%BD%D1%8B-dobetacceptbet)
+* [Зачем нужны опционы STIGAMMA?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#why-do-we-need-stigamma-options)
 * [Чем гарантируется выплаты прибыли Покупателю барьерных опционов?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-is-guaranteed-payment-of-profits-to-the-buyer-of-options)
 * [Как мы используем блокчейн в проекте?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#how-do-we-use-blockchain-in-a-project)
 * [Какая плата взимается с участников торгов?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-are-the-fees-charged-to-bidders)
