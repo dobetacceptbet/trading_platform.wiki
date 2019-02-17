@@ -6,6 +6,26 @@
 > An introductory paper to STIGAMMA, introduced before launch, which is maintained.
 
 ## Content
+* [Briefly describe the essence of your project.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#briefly-describe-the-essence-of-your-project)
+* [What is your project business model?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-your-project-business-model)
+* [Problem. And the solution.](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#problem-and-the-solution)
+* [Who is your target audience?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#who-is-your-target-audience)
+* [Name competitors](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#name-competitors)
+* [What are your advantages?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-your-advantages)
+* [What are STIGAMMA options?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-stigamma-options)
+* [Why do we need STIGAMMA options?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#why-do-we-need-stigamma-options)
+* [What are options UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-up)
+* [What are options DOWN?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-are-options-down)
+* [What is the Ratio?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-the-ratio)
+* [What is guaranteed payment of profits to the buyer of options?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-is-guaranteed-payment-of-profits-to-the-buyer-of-options)
+* [How do we use blocking in the project?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#how-do-we-use-blocking-in-the-project)
+* [What payment is charged to bidders?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-payment-is-charged-to-bidders)
+* [Can I deposit currency fiat, for example USD, EUR, etc.?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#can-i-deposit-currency-fiat-for-example-usd-eur-etc)
+* [Can I trade Bitcoin or Ether on the STIGAMMA trading platform?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#can-i-trade-bitcoin-or-ether-on-the-stigamma-trading-platform)
+* [What liquidity will be on the exchange? Why do you think that there will be willing to take risks on payments with an increased ratio?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#what-liquidity-will-be-on-the-exchange-why-do-you-think-that-there-will-be-willing-to-take-risks-on-payments-with-an-increased-ratio)
+* [If I lost two-factor authentication (2FA), how can I access my account?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#if-i-lost-two-factor-authentication-2fa-how-can-i-access-my-account)
+* [Is trading open 24 hours a day and 7 days a week?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#is-trading-open-24-hours-a-day-and-7-days-a-week)
+* [If I want to delete my account, can I do this?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(en)#if-i-want-to-delete-my-account-can-i-do-this)
 
 ## Briefly describe the essence of your project.
 STIGAMMA is a trading platform. For trading obligations or in the financial world, this is called Options. The option buyer takes a promise from the Seller. The seller guarantees the fulfillment of the conditions of the option. P2P platform. The smart contract guarantees the fulfillment of the obligations of the bidders. STIGAMMA does not offer a classic vanilla option, but an option construction. In which the buyer of the option expects either a price increase or a decrease, and the profit may exceed several times the amount of the purchase. This way of trading vanilla options is created for beginners and active traders.
