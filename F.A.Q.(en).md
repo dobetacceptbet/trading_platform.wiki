@@ -61,36 +61,43 @@ STIGAMMA answers these questions by offering options, without a variation margin
 
 Read more here: https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#what-are-the-main-functions-of-options
 ## What are options UP?
-Option UP is the type of the Option, payment of which depends on the price reaching the underlying asset that occurred during the existence of the option. The option takes effect when the price rises to the specified level. The Option holder is entitled to demand payment of the amount in DCA tokens in the amount of the amount in DCA paid for the option multiplied by ratio;
+The condition for execution is that the price rises above the strike price of the option.
+
+Read more here: https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#option-up
 ## What are options DOWN?
-Option DOWN is a type of Option in which the payoff depends on the price of the underlying asset during the lifetime of the option. The option comes into effect when the price falls to the specified level the Option Holder is entitled to demand payment of the amount in DCA tokens in the amount of the amount in DCA paid for the option multiplied by the ratio;
+The condition of execution is that the price falls below the strike price of the option.
+
+Read more here: https://github.com/dobetacceptbet/trading_platform/wiki/Executive-summary(en)#option-down
 ## What is the Ratio?
-The settlement value determined by the Exchange on the basis of the price and volatility of the b / a Option during the Trades. The procedure for calculating the Ratio Ratio is approved by the Fund STIGAMMA and published on the STIGAMMA website;
-## What is a options desk?
-The option Board consists of strikes closest to the price of the underlying asset. 
-![desk](https://user-images.githubusercontent.com/36295395/45690328-a71fd000-bb5e-11e8-8545-2882bc50e1d6.jpg)
-## Why Do Barrier Options STIGAMMA?
-This is a complete analog of the stock option, but,
-* No variation margin.
-* With an understandable, unchanged Warranty.
-* With maximum protection on the principle of "Nobody - does not trust anyone."
+The profit ratio reflects the inverse ratio of the probability of making an event. The calculated value determined by the trading platform on the basis of the price, the volatility of the Option w / o, the lifetime of the option during trading. The procedure for calculating the profit ratio of an Option is approved by Fund STIGAMMA and published on the website www.stigamma.com;
+
+## What is guaranteed payment of profits to the buyer of options?
+At the time of the conclusion of the transaction (purchase / sale) of the option, the trading platform automatically locks the collateral for the obligations of participants.
+
+Guarantee security for each participant is:
+* For the buyer, this is the amount for which he bought the options,
+* For the seller, this is the amount he undertakes to pay in the event of a positive outcome for the option buyer (amount * Ratio coefficient).
+
+By clearing through the blockchain, we guarantee payment to all bidders.
+
 ## How do we use blocking in the project?
-Not all bids submitted and not all transactions are recorded in the block. Because it is very expensive for bidders. We plan to clear twice a day (24 hours). Information on the blocking of coins DCA for each participant is changed in a blockage twice a day.
+Not all submitted orders and not all completed transactions are recorded in the blockchain. Because it is very expensive for bidders. We plan to conduct clearing twice a day (24 hours). Information on blocking DCA coins for each participant changes on the blockchain twice a day.
+
 ## What payment is charged to bidders?
-The fee for using the service is collected only from the participant who has received a profit from trading options. And it is from 3% of the profit amount.
+The fee for the use of the service is charged only to the participant who has gained profit from trading options. And published separately on the site www.stigamma.com. At the time of launch commission will be 2%.
+
 ## Can I deposit currency fiat, for example USD, EUR, etc.?
-No, on the platform it is possible to trade only with the domestic currency of the [DCA](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416) exchange. You can buy it on the exchange or inside your personal cabinet. When we can receive cash, it will be announced later.
+No, on the platform it is possible to trade only cryptocurrency. When we can accept cash, this will be announced later.
+
 ## Can I trade Bitcoin or Ether on the STIGAMMA trading platform?
-No. Trade takes place only in the inner coin of [DCA](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416)
+Да. Для торговли Биткоином будет создана специальная опционная доска. Единственное, Вы не сможете продавать опционы, только покупать. STIGAMMA выступит контрагентом по Вашим сделкам. Вы всегда сможете купить и продать опционы в нашей внутренней валюте [DCA](https://etherscan.io/address/0x386faa4703a34a7fdb19bec2e14fd427c9638416)
+
 ## What liquidity will be on the exchange? Why do you think that there will be willing to take risks on payments with an increased ratio?
 At the initial stage, FundSTIGAMMA will keep bids for the sale of options in an amount sufficient to meet the needs of customers. And this is not a gesture of charity. We have enough tools to hedge positions in the open market.
 
-In the future, other participants will be selling the marshalling options.
 ## If I lost two-factor authentication (2FA), how can I access my account?
 Send an email to support@stigamma.com, and we will begin the procedure.
 ## Is trading open 24 hours a day and 7 days a week?
 Yes. Options trading will occur on 24/7. So, as part of the information is processed on the servers, we do not exclude short-term failures in the work, and the work will be stopped during the system update.
 ## If I want to delete my account, can I do this?
-No. Since your account is tied to your e-wallet ETH, we can not delete accounts, but we can put your account in a "lock" state so that trading and withdrawals are impossible. Please send us an e-mail at support@dobet.info if you want to block your account.
-## What do you mean by Brokerage?
-Brokerage is an opportunity for each participant to receive additional profit through a dedicated terminal. By signing an agreement with FundSTIGAMMA and receiving a terminal (web application), the participant becomes a broker. The broker, connecting bidders, through the terminal provided by FundSTIGAMMA, may issue a commission of its own that will be collected from the bidders connected to this Broker. The commission is exposed in percentage of profit, loss, from the turnover of bidders. Commission Exchange is already built into the terminal, its broker can not change. And also, the broker has the opportunity to conduct his own referral programs, assigning referrals an agreed percentage of profits, thereby increasing the number of bidders.
+No. Since your account is tied to your e-wallet ETH, we can not delete accounts, but we can put your account in a "lock" state so that trading and withdrawals are impossible. Please send us an e-mail at support@stigamma.com if you want to block your account.
