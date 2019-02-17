@@ -10,7 +10,7 @@
 * [Какую проблему должен решить Ваш проект?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#problem-and-the-solution)
 * [Какая целевая аудитория Вашего проекта?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#who-is-your-target-audience)
 * [Назовите своих конкурентов](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#name-your-competitors)
-* [Какие Ваши преимущества?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5-%D0%92%D0%B0%D1%88%D0%B8-%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0)
+* [Какие Ваши преимущества?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-are-your-advantages)
 * [Что такое опционы STIGAMMA?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-are-stigamma-options)
 * [Кейс продукта](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#stigamma-cases)
 * [Что такое опционы UP?](https://github.com/dobetacceptbet/trading_platform/wiki/F.A.Q.(rus)#what-are-options-up)
