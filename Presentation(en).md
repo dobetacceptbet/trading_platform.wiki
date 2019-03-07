@@ -18,8 +18,8 @@ An option is a contract in which the buyer requests the right to make a profit a
 Binary options lead the advertising market. They are not suitable for traders. A bet on an increase or decrease for a short period of time with a negative expected value. Essentially - the game.
 The STIGAMMA project is used by traders and hedge funds to protect their positions and to increase capital.* For traders: With the right vision of the market, it is possible to multiply profits.
 * For hedgers: The bundle between buying an option and Bitcoin gives an advantage:    
-   * If the price falls, the trader / fund receives an option compensation and sells Bitcoin at a loss. As a result, he is in "zero".    
-   * If the price rises, the trader / fund loses on the option, but it makes a profit by guessing with the growth of Bitcoin. In the end - profit.
+  * If the price falls, the trader / fund receives an option compensation and sells Bitcoin at a loss. As a result, he is in "zero".    
+  * If the price rises, the trader / fund loses on the option, but it makes a profit by guessing with the growth of Bitcoin. In the end - profit.
 * For participants in crypto-Lombard transactions, a decrease in the price of cryptocurrency is a decrease in the amount of collateral, as a result of forced sales. STIGAMMA provides a tool to protect pledges when the cryptocurrency price falls.
 
 ## Why now?
