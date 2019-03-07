@@ -12,18 +12,24 @@ We are not binary options. Binary options offer people to "play guessing game wh
 The expiration dates of options until 2020, the number of strikes more than 20. A trader can learn to trade on a special platform. In essence, this is a demo platform for options trading. The demo platform calculates and transmits the same coefficients as the "combat" platform STIGAMMA.
 
 ## How it works?
-An option is a contract in which the buyer requests the right to make a profit and does not bear any obligations. The condition for exercising an option in the financial world is the price above or below a fixed value by the expiration date of the contract. Two bidders argue about a change in the price of an asset by the end of the dispute. For this, they both risk the amount invested. The price is frozen and as a result, the winner receives his funds and the opponent's funds.STIGAMMA binds these people and receives a commission for the transaction.
+An option is a contract in which the buyer requests the right to make a profit and does not bear any obligations. The condition for exercising an option in the financial world is the price above or below a fixed value by the expiration date of the contract. 
+![opton_kak_eto_rabotaet](https://user-images.githubusercontent.com/36295395/53951059-acf27900-40de-11e9-8cf5-9fdea748d09d.jpg)
+Two bidders argue about a change in the price of an asset by the end of the dispute. For this, they both risk the amount invested. The price is frozen and as a result, the winner receives his funds and the opponent's funds.STIGAMMA binds these people and receives a commission for the transaction.
 
 ## Who needs it?
 Binary options lead the advertising market. They are not suitable for traders. A bet on an increase or decrease for a short period of time with a negative expected value. Essentially - the game.
 The STIGAMMA project is used by traders and hedge funds to protect their positions and to increase capital.* For traders: With the right vision of the market, it is possible to multiply profits.
+![chart](https://user-images.githubusercontent.com/36295395/53950473-46b92680-40dd-11e9-8cb3-274b43ccb988.jpg)
+
 * For hedgers: The bundle between buying an option and Bitcoin gives an advantage:    
   * If the price falls, the trader / fund receives an option compensation and sells Bitcoin at a loss. As a result, he is in "zero".    
   * If the price rises, the trader / fund loses on the option, but it makes a profit by guessing with the growth of Bitcoin. In the end - profit.
 * For participants in crypto-Lombard transactions, a decrease in the price of cryptocurrency is a decrease in the amount of collateral, as a result of forced sales. STIGAMMA provides a tool to protect pledges when the cryptocurrency price falls.
 
 ## Why now?
-We are present at the event that will remain in history. In countries with developed financial markets, the process of legalization and regulation of cryptocurrency is underway. In Russia, laws will be adopted before the end of 2019. Today, cryptocurrency capitalization is $ 130 billion. The capitalization of the world currency market is 7.5 trillion dollars, which is 57 times higher. After the adoption of laws regulating the circulation of cryptocurrency in the world, capitalization will increase significantly.
+We are present at the event that will remain in history. In countries with developed financial markets, the process of legalization and regulation of cryptocurrency is underway. In Russia, laws will be adopted before the end of 2019. 
+![curriency](https://user-images.githubusercontent.com/36295395/53948272-829dbd00-40d8-11e9-9d31-afefcd765afd.jpg)
+Today, cryptocurrency capitalization is $ 130 billion. The capitalization of the world currency market is 7.5 trillion dollars, which is 57 times higher. After the adoption of laws regulating the circulation of cryptocurrency in the world, capitalization will increase significantly.
 
 ## Team
 The team has experienced participants in options and currencies trading in the financial market.
