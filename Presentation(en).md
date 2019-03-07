@@ -29,10 +29,13 @@ We are present at the event that will remain in history. In countries with devel
 The team has experienced participants in options and currencies trading in the financial market.
 
 ### CEO & Founder: Dmitry Shikhalev
+![140_140](https://user-images.githubusercontent.com/36295395/53939684-e1f1d200-40c4-11e9-894f-e84c3b1200f8.png)
 Trader Moscow Exchange since 2009. Trading in Bitcoin since 2013. Since 2017 he has been working on a project to create a platform for trading options with cryptocurrencies.
 
 ### Lead Developer: Igor Titov.
+![titov140_140](https://user-images.githubusercontent.com/36295395/53939751-11084380-40c5-11e9-9547-052dff133eea.jpg)
 Igor develops programs on neural networks.
 
 ### CTO: Ilya Vorchuk
+![140_140](https://user-images.githubusercontent.com/36295395/53939728-fafa8300-40c4-11e9-9802-9192d78a397f.png)
 Mathematician, programmerHe studies higher mathematics, in the magistracy of the Faculty of Mathematics. In 2015, in Montenegro at the symposium NEC2015, took 1st place, marked on the portal Pride of Russia. In 2018, the winner of the competition "A dozen of the best students in Russia."
