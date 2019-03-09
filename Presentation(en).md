@@ -25,14 +25,14 @@ The STIGAMMA project is used by traders and hedge funds to protect their positio
   * If the price falls, the trader / fund receives an option compensation and sells Bitcoin at a loss. As a result, he is in "zero".    
   * If the price rises, the trader / fund loses on the option, but it makes a profit by guessing with the growth of Bitcoin. In the end - profit.
 
-![seo_grafik](https://user-images.githubusercontent.com/36295395/54070831-4607c800-4276-11e9-8016-8aaf9bbff548.jpg)
+![v-ruke](https://user-images.githubusercontent.com/36295395/54071398-21631e80-427d-11e9-88db-ca343c48aa9e.jpg)
 
 * For participants in crypto-Lombard transactions, a decrease in the price of cryptocurrency is a decrease in the amount of collateral, as a result of forced sales. STIGAMMA provides a tool to protect pledges when the cryptocurrency price falls.
 
 ## Why now?
 We are present at the event that will remain in history. In countries with developed financial markets, the process of legalization and regulation of cryptocurrency is underway. In Russia, laws will be adopted before the end of 2019. 
 
-![v-ruke](https://user-images.githubusercontent.com/36295395/54071398-21631e80-427d-11e9-88db-ca343c48aa9e.jpg)
+![vse_dengi_mira](https://user-images.githubusercontent.com/36295395/54069730-38991080-426b-11e9-81ab-d3664350c299.jpg)
 
 Today, cryptocurrency capitalization is $ 130 billion. The capitalization of the world currency market is 7.5 trillion dollars, which is 57 times higher. After the adoption of laws regulating the circulation of cryptocurrency in the world, capitalization will increase significantly.
 
