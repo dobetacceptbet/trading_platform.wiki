@@ -12,8 +12,10 @@ We are not binary options. Binary options offer people to "play guessing game wh
 The expiration dates of options until 2020, the number of strikes more than 20. A trader can learn to trade on a special platform. In essence, this is a demo platform for options trading. The demo platform calculates and transmits the same coefficients as the "combat" platform STIGAMMA.
 
 ## How it works?
-An option is a contract in which the buyer requests the right to make a profit and does not bear any obligations. The condition for exercising an option in the financial world is the price above or below a fixed value by the expiration date of the contract. 
-![kak_eto_rabotaet](https://user-images.githubusercontent.com/36295395/54070014-e1943b00-426c-11e9-8b99-5862a3cb58a3.jpg)
+An option is a contract in which the buyer requests the right to make a profit and does not bear any obligations. The condition for exercising an option in the financial world is the price above or below a fixed value by the expiration date of the contract.
+ 
+![kak_eto_rabotaet](https://user-images.githubusercontent.com/36295395/54070265-de01b380-426e-11e9-839c-7ae688be1898.jpg)
+
 Two bidders argue about a change in the price of an asset by the end of the dispute. For this, they both risk the amount invested. The price is frozen and as a result, the winner receives his funds and the opponent's funds.STIGAMMA binds these people and receives a commission for the transaction.
 
 ## Who needs it?
@@ -28,7 +30,9 @@ The STIGAMMA project is used by traders and hedge funds to protect their positio
 
 ## Why now?
 We are present at the event that will remain in history. In countries with developed financial markets, the process of legalization and regulation of cryptocurrency is underway. In Russia, laws will be adopted before the end of 2019. 
+
 ![vse_dengi_mira](https://user-images.githubusercontent.com/36295395/54069730-38991080-426b-11e9-81ab-d3664350c299.jpg)
+
 Today, cryptocurrency capitalization is $ 130 billion. The capitalization of the world currency market is 7.5 trillion dollars, which is 57 times higher. After the adoption of laws regulating the circulation of cryptocurrency in the world, capitalization will increase significantly.
 
 ## Team
