@@ -13,7 +13,7 @@ The expiration dates of options until 2020, the number of strikes more than 20. 
 
 ## How it works?
 An option is a contract in which the buyer requests the right to make a profit and does not bear any obligations. The condition for exercising an option in the financial world is the price above or below a fixed value by the expiration date of the contract. 
-![opton_kak_eto_rabotaet](https://user-images.githubusercontent.com/36295395/53951059-acf27900-40de-11e9-8cf5-9fdea748d09d.jpg)
+![kak_eto_rabotaet](https://user-images.githubusercontent.com/36295395/54070014-e1943b00-426c-11e9-8b99-5862a3cb58a3.jpg)
 Two bidders argue about a change in the price of an asset by the end of the dispute. For this, they both risk the amount invested. The price is frozen and as a result, the winner receives his funds and the opponent's funds.STIGAMMA binds these people and receives a commission for the transaction.
 
 ## Who needs it?
