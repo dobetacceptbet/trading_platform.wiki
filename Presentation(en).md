@@ -24,7 +24,9 @@ The STIGAMMA project is used by traders and hedge funds to protect their positio
 * For hedgers: The bundle between buying an option and Bitcoin gives an advantage:    
   * If the price falls, the trader / fund receives an option compensation and sells Bitcoin at a loss. As a result, he is in "zero".    
   * If the price rises, the trader / fund loses on the option, but it makes a profit by guessing with the growth of Bitcoin. In the end - profit.
+
 ![grafik_pokupri](https://user-images.githubusercontent.com/36295395/54070447-42be0d80-4271-11e9-815a-fa7684019d71.jpg)
+
 * For participants in crypto-Lombard transactions, a decrease in the price of cryptocurrency is a decrease in the amount of collateral, as a result of forced sales. STIGAMMA provides a tool to protect pledges when the cryptocurrency price falls.
 
 ## Why now?
