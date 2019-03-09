@@ -28,7 +28,7 @@ The STIGAMMA project is used by traders and hedge funds to protect their positio
 
 ## Why now?
 We are present at the event that will remain in history. In countries with developed financial markets, the process of legalization and regulation of cryptocurrency is underway. In Russia, laws will be adopted before the end of 2019. 
-![curriency](https://user-images.githubusercontent.com/36295395/53948272-829dbd00-40d8-11e9-9d31-afefcd765afd.jpg)
+![vse_dengi_mira](https://user-images.githubusercontent.com/36295395/54069668-efe15780-426a-11e9-835d-c662e7b28a2b.jpg)
 Today, cryptocurrency capitalization is $ 130 billion. The capitalization of the world currency market is 7.5 trillion dollars, which is 57 times higher. After the adoption of laws regulating the circulation of cryptocurrency in the world, capitalization will increase significantly.
 
 ## Team
