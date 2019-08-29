@@ -431,14 +431,14 @@ And on our platform, you can allow yourself to build complex optional constructi
 
 Here is the construction of
 
-* Buy Option UP 03.29.2019 strike 6000 4500DCA Ratio 6.45
-* Sell Option UP 03/29/2019 strike 7000 1000DCA Ratio 12.92
-* Sell Option DOWN 03.29.2019 strike 4000 1000DCA Ratio 2.09
-* Buy Option DOWN 03.29.2019 strike 3000 1500DCA Ratio 4.82
+* Buy Option UP 03.29.2020 strike 6000 4500DCA Ratio 6.45
+* Sell Option UP 03/29/2020 strike 7000 1000DCA Ratio 12.92
+* Sell Option DOWN 03.29.2020 strike 4000 1000DCA Ratio 2.09
+* Buy Option DOWN 03.29.2020 strike 3000 1500DCA Ratio 4.82
 
 ![optioncalculater](https://user-images.githubusercontent.com/36295395/50735194-d0bb4080-11bb-11e9-9d81-d90e34ed4db6.jpg)
 
-Having made such a construction, the trader plans that in March 2019. Bitcoin will be either above $ 5000 or below $ 4000. If the price is in the "unprofitable" range for the trader, he does not pay for the position and can always rally it.
+Having made such a construction, the trader plans that in March 2020. Bitcoin will be either above $ 5000 or below $ 4000. If the price is in the "unprofitable" range for the trader, he does not pay for the position and can always rally it.
 > When trading options, each of your bets is not finite, but always extended in TIME and at the same time - stock fluctuations are always amplitude!
 
 
@@ -457,7 +457,7 @@ Hi, I am Ilya Vorchuk, CTO project STIGAMMA. Let's start with the technical part
 
 ![vorchuk_140_140](https://user-images.githubusercontent.com/36295395/51089479-f083d300-177e-11e9-8d91-6e6adfecf84e.jpeg)
 
-In January 2019 we are launching the Demo version of the Trading Platform, thanks to which the trader will be able to study all the features of the STIGAMMA options market. Coins on this account will not be real, but virtual. The trader will be able to buy and sell options without worrying about real spending.
+In January 2020 we are launching the Demo version of the Trading Platform, thanks to which the trader will be able to study all the features of the STIGAMMA options market. Coins on this account will not be real, but virtual. The trader will be able to buy and sell options without worrying about real spending.
 
 ### Demo version of the Trading Platform
 
@@ -470,7 +470,7 @@ The main objectives of the demo platform:
 * Involvement. Traders who successfully trade on a demo platform will be credited with real DCA coins.
 
 ### Launch of the trading platform
-Test trading platform is scheduled for March 2019.
+Test trading platform is scheduled for March 2020.
 
 The purpose of testing is to check the performance and stability of the platform, speed and optimization of processes. 
 The trading platform is being finalized, so the main task of the trader-tester is to actively trade on the platform and create load. Our task is to continuously monitor the platform in order to detect errors in its work. 
