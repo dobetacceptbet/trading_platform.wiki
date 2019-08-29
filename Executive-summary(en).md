@@ -431,14 +431,14 @@ And on our platform, you can allow yourself to build complex optional constructi
 
 Here is the construction of
 
-* Buy Option UP 03.29.2020 strike 6000 4500DCA Ratio 6.45
-* Sell Option UP 03/29/2020 strike 7000 1000DCA Ratio 12.92
-* Sell Option DOWN 03.29.2020 strike 4000 1000DCA Ratio 2.09
-* Buy Option DOWN 03.29.2020 strike 3000 1500DCA Ratio 4.82
+* Buy Option UP 03.29.2019 strike 6000 4500DCA Ratio 6.45
+* Sell Option UP 03/29/2019 strike 7000 1000DCA Ratio 12.92
+* Sell Option DOWN 03.29.2019 strike 4000 1000DCA Ratio 2.09
+* Buy Option DOWN 03.29.2019 strike 3000 1500DCA Ratio 4.82
 
 ![optioncalculater](https://user-images.githubusercontent.com/36295395/50735194-d0bb4080-11bb-11e9-9d81-d90e34ed4db6.jpg)
 
-Having made such a construction, the trader plans that in March 2020. Bitcoin will be either above $ 5000 or below $ 4000. If the price is in the "unprofitable" range for the trader, he does not pay for the position and can always rally it.
+Having made such a construction, the trader plans that in March 2019. Bitcoin will be either above $ 5000 or below $ 4000. If the price is in the "unprofitable" range for the trader, he does not pay for the position and can always rally it.
 > When trading options, each of your bets is not finite, but always extended in TIME and at the same time - stock fluctuations are always amplitude!
 
 
